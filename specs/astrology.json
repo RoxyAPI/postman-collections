@@ -7717,7 +7717,7 @@
 					"Western Astrology"
 				],
 				"summary": "Get current moon phase - Lunar phase calculator with zodiac sign",
-				"description": "Get current moon phase with illumination percentage, lunar age (days since new moon), zodiac sign, and distance from Earth. Returns phase name (New Moon, Waxing Crescent Moon, First Quarter Moon, Waxing Gibbous Moon, Full Moon, Waning Gibbous Moon, Last Quarter Moon, Waning Crescent Moon) plus exact lunar position. Perfect for moon tracking apps, lunar calendars, astrology widgets, and gardening by moon phase tools.",
+				"description": "Get current moon phase with illumination percentage, lunar age (days since new moon), zodiac sign, and distance from Earth. Returns phase name (New Moon, Waxing Crescent Moon, First Quarter Moon, Waxing Gibbous Moon, Full Moon, Waning Gibbous Moon, Last Quarter Moon, Waning Crescent Moon) plus exact lunar position, a reading of the phase in the Moon sign, and a daily interpretation with the next primary phase and its date. Perfect for moon tracking apps, lunar calendars, astrology widgets, and gardening by moon phase tools.",
 				"security": [
 					{
 						"apiKey": []
@@ -7833,7 +7833,7 @@
 												"name": {
 													"type": "string",
 													"example": "Waxing Gibbous Moon",
-													"description": "Moon phase display name."
+													"description": "Display name of the phase the reading covers, translated to the requested language: on the date a New Moon, First Quarter Moon, Full Moon or Last Quarter Moon is exact, that phase; otherwise the phase in progress. The canonical English value for logic is phase."
 												},
 												"symbol": {
 													"type": "string",
@@ -7842,8 +7842,8 @@
 												},
 												"description": {
 													"type": "string",
-													"description": "Astrological interpretation of this lunar phase and its influence on activities, emotions, and intentions.",
-													"example": "The waxing gibbous moon is there when we are close to our goals..."
+													"description": "Reading of this lunar phase with the Moon in its current sign: what the day favors, its gift, and its strain with the way through. Written to the reader in the second person; consecutive days in the same phase and sign read different text.",
+													"example": "Space to breathe feels welcome under the Waning Crescent Moon in Sagittarius. Perspective tends to widen when the schedule loosens. If a book, a deep talk or an unhurried walk has been calling to you, letting your thoughts roam there may be well worth it."
 												},
 												"keywords": {
 													"type": "array",
@@ -7883,6 +7883,26 @@
 												"illumination"
 											],
 											"description": "Moon phase meaning and astrological interpretation. Includes energy direction, keywords, and guidance for this lunar phase."
+										},
+										"interpretation": {
+											"type": "object",
+											"properties": {
+												"summary": {
+													"type": "string",
+													"description": "One sentence naming the phase and the Moon sign and what the day favors. On the day a primary phase is exact, it names that primary.",
+													"example": "The Waning Crescent Moon in Sagittarius: big questions about what matters to you make good company."
+												},
+												"detailed": {
+													"type": "string",
+													"description": "Daily moon phase reading: the gift and strain of the phase in the Moon sign; the primary phase (New Moon, First Quarter Moon, Full Moon or Last Quarter Moon) when it is exact today or tomorrow, otherwise how far the phase has run between two primaries; the next primary phase and its date in the request timezone; and a closing line for the day, written with its reading. Paragraphs are separated by blank lines; the same request inputs read the same text.",
+													"example": "Chasing a conclusion can scare it off, like a bird approached too fast. Curiosity left to wander often finds more.\n\nNear its end, the cycle is almost spent. On December 20, the New Moon opens a fresh cycle for beginnings.\n\nPonder the unanswerable, and savor the view from there."
+												}
+											},
+											"required": [
+												"summary",
+												"detailed"
+											],
+											"description": "Moon phase interpretation for the requested date, time and timezone, composed from the phase, the Moon sign and the coming primary phase."
 										}
 									},
 									"required": [
@@ -7892,7 +7912,8 @@
 										"age",
 										"sign",
 										"degree",
-										"distance"
+										"distance",
+										"interpretation"
 									]
 								}
 							}
@@ -8138,7 +8159,7 @@
 					"Western Astrology"
 				],
 				"summary": "Get upcoming moon phases - Next new moon, full moon, quarters",
-				"description": "Get upcoming moon phase transitions (New Moon, First Quarter Moon, Full Moon, Third Quarter Moon) for the next weeks/months. Returns dates and phase names for each lunar quarter. Perfect for lunar event calendars, moon phase widgets, and astrology planning tools.",
+				"description": "Get upcoming moon phase transitions (New Moon, First Quarter Moon, Full Moon, Last Quarter Moon) for the next weeks/months. Returns dates and canonical English phase names for each lunar quarter. Perfect for lunar event calendars, moon phase widgets, and astrology planning tools.",
 				"security": [
 					{
 						"apiKey": []
@@ -8217,7 +8238,7 @@
 													"phase": {
 														"type": "string",
 														"example": "New Moon",
-														"description": "Lunar phase name (New Moon, First Quarter Moon, Full Moon, Third Quarter Moon)."
+														"description": "Lunar phase name, canonical English in every language: New Moon, First Quarter Moon, Full Moon or Last Quarter Moon."
 													}
 												},
 												"required": [
@@ -8569,7 +8590,7 @@
 													"phase": {
 														"type": "string",
 														"example": "Waxing Crescent Moon",
-														"description": "Lunar phase name for this date."
+														"description": "Lunar phase name for this date, canonical English in every language. A quarter day carries New Moon, First Quarter Moon, Full Moon or Last Quarter Moon; other days Waxing Crescent Moon, Waxing Gibbous Moon, Waning Gibbous Moon or Waning Crescent Moon."
 													},
 													"illumination": {
 														"type": "number",
@@ -17839,7 +17860,7 @@
 										},
 										"health": {
 											"type": "string",
-											"example": "Your limits deserve some love once methodical Saturn moves through your domain of identity and presence. Meanwhile, your solitude domain holds your sign ruler Mars until April 9, fueling a bold urge to get stronger. Tending to your wellbeing may be turning into a firmer habit; call this a sign of good self-care. If tension seems to hum louder than usual, try to sip herbal tea. Saying yes to each favor leaves few hours just for you, yet a polite no is perfectly fine. Never forget that listening to your body is wise care.",
+											"example": "Your limits deserve some love once methodical Saturn moves through your domain of identity and presence. Meanwhile, your solitude domain holds your sign ruler Mars until April 9, fueling a bold urge to get stronger. Tending to your well-being may be turning into a firmer habit; call this a sign of good self-care. If tension seems to hum louder than usual, try to sip herbal tea. Saying yes to each favor leaves few hours just for you, yet a polite no is perfectly fine. Never forget that listening to your body is wise care.",
 											"description": "Health, energy, and wellness guidance, read into the whole-sign houses of this sign. It opens on the event of the day that most reaches health, or on a quiet day a standing planet, naming the bodies, the aspect and the life area and what it stirs, then a human situation of this topic with a way through it, a conditional with a few options, and a close; the topic named in focus opens on the same event as column. Every named event is in events, with each participant sign and whole-sign house in placements at the event time. This section reads whichever participant house carries health; the aggregate event house remains the leading body house. Typically 80 to 120 words. Render it alone for a single-topic page, or alongside the other five sections for a general reading; column is a separate piece of its own. Deterministic: the same sign and period always returns the same text."
 										},
 										"finance": {
@@ -18627,7 +18648,7 @@
 										},
 										"health": {
 											"type": "string",
-											"example": "Wise Jupiter stays in your zone of home and roots until June 2026, gently brightening your hopes for wellbeing. Meanwhile, the generous Sun travels through your domain of identity and presence until April 20, reviving a lively urge to stretch. A soothing ritual would delight you since Venus in your domain of money and personal worth steps into square with empowering Pluto on Friday: momentum earned through effort. Attending to your wellbeing may be settling into habit. If self-care keeps slipping further down your list, you might choose to visit a park. Rest tends to get squeezed out first if busy days crowd the calendar, yet a kinder pace suits you just fine. Most likely, fresh air and stillness renew you nicely.",
+											"example": "Wise Jupiter stays in your zone of home and roots until June 2026, gently brightening your hopes of well-being. Meanwhile, the generous Sun travels through your domain of identity and presence until April 20, reviving a lively urge to stretch. A soothing ritual would delight you since Venus in your domain of money and personal worth steps into square with empowering Pluto on Friday: momentum earned through effort. Attending to your well-being may be settling into habit. If self-care keeps slipping further down your list, you might choose to visit a park. Rest tends to get squeezed out first if busy days crowd the calendar, yet a kinder pace suits you just fine. Most likely, fresh air and stillness renew you nicely.",
 											"description": "Weekly health, energy, and wellness guidance, read into the whole-sign houses of this sign. It opens on the event of the week that most reaches health, dated by its day, or on a quiet week a standing planet, naming the bodies, the aspect and the life area and what it stirs, then a human situation of this topic with a way through it, a conditional with a few options, and a close; the topic named in focus opens on the same event as column. Every named event is in events, with each participant sign and whole-sign house in placements at the event time. This section reads whichever participant house carries health; the aggregate event house remains the leading body house. Typically 120 to 160 words. Render it alone for a single-topic page, or alongside the other five sections for a general reading; column is a separate piece of its own. Deterministic: the same sign and period always returns the same text."
 										},
 										"finance": {

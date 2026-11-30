@@ -13810,6 +13810,14 @@
 				"requestBody": {
 					"content": {
 						"application/json": {
+							"example": {
+								"date": "1990-07-04",
+								"time": "10:12:00",
+								"latitude": 28.6139,
+								"longitude": 77.209,
+								"timezone": 5.5,
+								"datetime": "2026-08-23T13:47:46Z"
+							},
 							"schema": {
 								"type": "object",
 								"properties": {
@@ -14040,8 +14048,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "Between August 27, 2023, and August 27, 2030, your Ketu mahadasha is the backdrop of your life, rooted in your house of retreat. Expenses and isolation can creep in, so balancing quiet study with time among people keeps your inner life whole and nourished.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -14203,9 +14211,17 @@
 												"planet",
 												"startDate",
 												"endDate",
-												"durationYears"
+												"durationYears",
+												"interpretation"
 											],
-											"description": "Mahadasha (major planetary period) in the 120-year Vimshottari dasha cycle. Start and end dates are determined by Moon nakshatra at birth."
+											"description": "Mahadasha (major planetary period) in the 120-year Vimshottari dasha cycle. Start and end dates are determined by Moon nakshatra at birth.",
+											"example": {
+												"planet": "Ketu",
+												"startDate": "2023-08-27T10:12:00",
+												"endDate": "2030-08-27T10:12:00",
+												"durationYears": 7,
+												"interpretation": "Between August 27, 2023, and August 27, 2030, your Ketu mahadasha is the backdrop of your life, rooted in your house of retreat. Expenses and isolation can creep in, so balancing quiet study with time among people keeps your inner life whole and nourished."
+											}
 										},
 										"antardasha": {
 											"type": "object",
@@ -14248,8 +14264,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "The months from July 27, 2026, to August 15, 2027, belong to your Rahu antardasha, its planet seated in your house of daily work. Impulses can feel urgent yet poorly aimed, which makes testing each plan against plain facts the way to avoid moves you would regret.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -14419,7 +14435,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												}
 											},
@@ -14428,9 +14444,18 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord"
 											],
-											"description": "Antardasha (bhukti), sub-period within a Mahadasha. Each Mahadasha contains 9 Antardashas proportional to the Vimshottari years of each planet."
+											"description": "Antardasha (bhukti), sub-period within a Mahadasha. Each Mahadasha contains 9 Antardashas proportional to the Vimshottari years of each planet.",
+											"example": {
+												"planet": "Rahu",
+												"startDate": "2026-07-27T20:12:00",
+												"endDate": "2027-08-15T09:24:00",
+												"durationYears": 1.0501026694045175,
+												"mahadashaLord": "Ketu",
+												"interpretation": "The months from July 27, 2026, to August 15, 2027, belong to your Rahu antardasha, its planet seated in your house of daily work. Impulses can feel urgent yet poorly aimed, which makes testing each plan against plain facts the way to avoid moves you would regret."
+											}
 										},
 										"pratyantardasha": {
 											"type": "object",
@@ -14473,8 +14498,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "Your Rahu pratyantardasha spans July 27, 2026, to September 23, 2026, and touches your house of daily work. This sub-period belongs to Rahu itself, so its themes arrive concentrated and undiluted.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -14644,7 +14669,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												},
 												"antardashaLord": {
@@ -14660,7 +14685,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Saturn",
+													"example": "Rahu",
 													"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 												}
 											},
@@ -14669,10 +14694,20 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord",
 												"antardashaLord"
 											],
-											"description": "Pratyantardasha (sub-sub-period), the third level of the Vimshottari dasha hierarchy, Provides finer timing within each Antardasha for event prediction."
+											"description": "Pratyantardasha (sub-sub-period), the third level of the Vimshottari dasha hierarchy, Provides finer timing within each Antardasha for event prediction.",
+											"example": {
+												"planet": "Rahu",
+												"startDate": "2026-07-27T20:12:00",
+												"endDate": "2026-09-23T08:59:00",
+												"durationYears": 0.15751540041067763,
+												"mahadashaLord": "Ketu",
+												"antardashaLord": "Rahu",
+												"interpretation": "Your Rahu pratyantardasha spans July 27, 2026, to September 23, 2026, and touches your house of daily work. This sub-period belongs to Rahu itself, so its themes arrive concentrated and undiluted."
+											}
 										},
 										"sookshmaDasha": {
 											"type": "object",
@@ -14715,8 +14750,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "The Mercury sookshma, running to August 30, 2026, sets a short accent on your house of gains. Reach out to your network, because a contact has something for you.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -14886,7 +14921,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												},
 												"antardashaLord": {
@@ -14902,7 +14937,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Saturn",
+													"example": "Rahu",
 													"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 												},
 												"pratyantardashaLord": {
@@ -14927,11 +14962,22 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord",
 												"antardashaLord",
 												"pratyantardashaLord"
 											],
-											"description": "Sookshma dasha (sookshma antardasha), the fourth level of the Vimshottari dasha hierarchy. Each Pratyantardasha divides into 9 Sookshma periods running roughly 3 to 30 days each, used for day-level event timing and muhurta style selection."
+											"description": "Sookshma dasha (sookshma antardasha), the fourth level of the Vimshottari dasha hierarchy. Each Pratyantardasha divides into 9 Sookshma periods running roughly 3 to 30 days each, used for day-level event timing and muhurta style selection.",
+											"example": {
+												"planet": "Mercury",
+												"startDate": "2026-08-22T06:03:00",
+												"endDate": "2026-08-30T09:39:00",
+												"durationYears": 0.022314681724845995,
+												"mahadashaLord": "Ketu",
+												"antardashaLord": "Rahu",
+												"pratyantardashaLord": "Rahu",
+												"interpretation": "The Mercury sookshma, running to August 30, 2026, sets a short accent on your house of gains. Reach out to your network, because a contact has something for you."
+											}
 										},
 										"pranaDasha": {
 											"type": "object",
@@ -14974,8 +15020,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "Your Ketu prana, ending on August 23, 2026, brings an accent to your house of retreat. Forgive a small hurt and feel lighter.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -15145,7 +15191,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												},
 												"antardashaLord": {
@@ -15161,7 +15207,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Saturn",
+													"example": "Rahu",
 													"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 												},
 												"pratyantardashaLord": {
@@ -15193,7 +15239,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Mercury",
 													"description": "Parent Sookshma dasha lord under which this Prana dasha runs."
 												}
 											},
@@ -15202,12 +15248,48 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord",
 												"antardashaLord",
 												"pratyantardashaLord",
 												"sookshmaLord"
 											],
-											"description": "Prana dasha (praana antardasha), the fifth and finest level of the Vimshottari dasha hierarchy. Each Sookshma dasha divides into 9 Prana periods, running from about 20 minutes inside a Sun Mahadasha to about 4 days inside a Saturn one. This is the level that takes Vimshottari from day-level to hour-level timing, used for muhurta selection and pinpointing the trigger inside an already identified window."
+											"description": "Prana dasha (praana antardasha), the fifth and finest level of the Vimshottari dasha hierarchy. Each Sookshma dasha divides into 9 Prana periods, running from about 20 minutes inside a Sun Mahadasha to about 4 days inside a Saturn one. This is the level that takes Vimshottari from day-level to hour-level timing, used for muhurta selection and pinpointing the trigger inside an already identified window.",
+											"example": {
+												"planet": "Ketu",
+												"startDate": "2026-08-23T09:45:00",
+												"endDate": "2026-08-23T21:10:00",
+												"durationYears": 0.001301689767282683,
+												"mahadashaLord": "Ketu",
+												"antardashaLord": "Rahu",
+												"pratyantardashaLord": "Rahu",
+												"sookshmaLord": "Mercury",
+												"interpretation": "Your Ketu prana, ending on August 23, 2026, brings an accent to your house of retreat. Forgive a small hurt and feel lighter."
+											}
+										},
+										"interpretation": {
+											"type": "object",
+											"properties": {
+												"summary": {
+													"type": "string",
+													"description": "Overview of the running Mahadasha and Antardasha at datetime, or now when omitted, with the approaching major transition when applicable.",
+													"example": "The long cycle you are in is your Ketu mahadasha, and the shorter cycle inside it is your Rahu antardasha: swinging between craving everything and wanting nothing, you find sensible middle ground with the help of a trusted adviser."
+												},
+												"detailed": {
+													"type": "string",
+													"description": "Chart-based reading of the current Vimshottari period, its progress at the reading instant, the finer timing and the next period. Paragraphs are separated by blank lines.",
+													"example": "Angular to Ketu and neutral, Rahu brings events into the open and asks for decisions.\n\nYou are in the first stretch of your Rahu antardasha, which lasts until August 15, 2027, with most of it still ahead.\n\nNext comes the Ketu sookshma on August 30, 2026, touching your house of retreat. Your Venus sookshma opens on September 2, 2026, bringing your house of career to the fore. On September 12, 2026, the Sun sookshma begins and turns to your house of gains.\n\nNext, the Jupiter antardasha begins on August 15, 2027. Honor and success in work arrive more readily, at their most rewarding when you ground them in principle rather than display.\n\nTreat the pressure as training, and the skills it builds will outlast the period."
+												}
+											},
+											"required": [
+												"summary",
+												"detailed"
+											],
+											"description": "Composed Vimshottari reading of the current life phase and what comes next, based on the birth chart in the selected ayanamsa.",
+											"example": {
+												"summary": "The long cycle you are in is your Ketu mahadasha, and the shorter cycle inside it is your Rahu antardasha: swinging between craving everything and wanting nothing, you find sensible middle ground with the help of a trusted adviser.",
+												"detailed": "Angular to Ketu and neutral, Rahu brings events into the open and asks for decisions.\n\nYou are in the first stretch of your Rahu antardasha, which lasts until August 15, 2027, with most of it still ahead.\n\nNext comes the Ketu sookshma on August 30, 2026, touching your house of retreat. Your Venus sookshma opens on September 2, 2026, bringing your house of career to the fore. On September 12, 2026, the Sun sookshma begins and turns to your house of gains.\n\nNext, the Jupiter antardasha begins on August 15, 2027. Honor and success in work arrive more readily, at their most rewarding when you ground them in principle rather than display.\n\nTreat the pressure as training, and the skills it builds will outlast the period."
+											}
 										},
 										"commonHouses": {
 											"type": "object",
@@ -15417,6 +15499,7 @@
 										"pratyantardasha",
 										"sookshmaDasha",
 										"pranaDasha",
+										"interpretation",
 										"remainingInMahadasha",
 										"remainingInAntardasha",
 										"remainingInPratyantardasha",
@@ -15976,8 +16059,8 @@
 													},
 													"interpretation": {
 														"type": "string",
-														"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-														"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+														"example": "Between August 27, 2023, and August 27, 2030, your Ketu mahadasha is the backdrop of your life, rooted in your house of retreat. Expenses and isolation can creep in, so balancing quiet study with time among people keeps your inner life whole and nourished.",
+														"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 													},
 													"significators": {
 														"type": "object",
@@ -16139,9 +16222,17 @@
 													"planet",
 													"startDate",
 													"endDate",
-													"durationYears"
+													"durationYears",
+													"interpretation"
 												],
-												"description": "Mahadasha (major planetary period) in the 120-year Vimshottari dasha cycle. Start and end dates are determined by Moon nakshatra at birth."
+												"description": "Mahadasha (major planetary period) in the 120-year Vimshottari dasha cycle. Start and end dates are determined by Moon nakshatra at birth.",
+												"example": {
+													"planet": "Ketu",
+													"startDate": "2023-08-27T10:12:00",
+													"endDate": "2030-08-27T10:12:00",
+													"durationYears": 7,
+													"interpretation": "Between August 27, 2023, and August 27, 2030, your Ketu mahadasha is the backdrop of your life, rooted in your house of retreat. Expenses and isolation can creep in, so balancing quiet study with time among people keeps your inner life whole and nourished."
+												}
 											},
 											"description": "Complete sequence of all 9 Mahadasha periods spanning 120 years from birth. Follows the Vimshottari order: Ketu(7), Venus(20), Sun(6), Moon(10), Mars(7), Rahu(18), Jupiter(16), Saturn(19), Mercury(17)."
 										},
@@ -16691,8 +16782,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "Between August 27, 2023, and August 27, 2030, your Ketu mahadasha is the backdrop of your life, rooted in your house of retreat. Expenses and isolation can creep in, so balancing quiet study with time among people keeps your inner life whole and nourished.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -16854,9 +16945,17 @@
 												"planet",
 												"startDate",
 												"endDate",
-												"durationYears"
+												"durationYears",
+												"interpretation"
 											],
-											"description": "Full details of the parent Mahadasha including start/end dates and duration."
+											"description": "Full details of the parent Mahadasha including start/end dates and duration.",
+											"example": {
+												"planet": "Ketu",
+												"startDate": "2023-08-27T10:12:00",
+												"endDate": "2030-08-27T10:12:00",
+												"durationYears": 7,
+												"interpretation": "Between August 27, 2023, and August 27, 2030, your Ketu mahadasha is the backdrop of your life, rooted in your house of retreat. Expenses and isolation can creep in, so balancing quiet study with time among people keeps your inner life whole and nourished."
+											}
 										},
 										"antardashas": {
 											"type": "array",
@@ -16901,8 +17000,8 @@
 													},
 													"interpretation": {
 														"type": "string",
-														"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-														"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+														"example": "The months from July 27, 2026, to August 15, 2027, belong to your Rahu antardasha, its planet seated in your house of daily work. Impulses can feel urgent yet poorly aimed, which makes testing each plan against plain facts the way to avoid moves you would regret.",
+														"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 													},
 													"significators": {
 														"type": "object",
@@ -17072,7 +17171,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Jupiter",
+														"example": "Ketu",
 														"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 													}
 												},
@@ -17081,9 +17180,18 @@
 													"startDate",
 													"endDate",
 													"durationYears",
+													"interpretation",
 													"mahadashaLord"
 												],
-												"description": "Antardasha (bhukti), sub-period within a Mahadasha. Each Mahadasha contains 9 Antardashas proportional to the Vimshottari years of each planet."
+												"description": "Antardasha (bhukti), sub-period within a Mahadasha. Each Mahadasha contains 9 Antardashas proportional to the Vimshottari years of each planet.",
+												"example": {
+													"planet": "Rahu",
+													"startDate": "2026-07-27T20:12:00",
+													"endDate": "2027-08-15T09:24:00",
+													"durationYears": 1.0501026694045175,
+													"mahadashaLord": "Ketu",
+													"interpretation": "The months from July 27, 2026, to August 15, 2027, belong to your Rahu antardasha, its planet seated in your house of daily work. Impulses can feel urgent yet poorly aimed, which makes testing each plan against plain facts the way to avoid moves you would regret."
+												}
 											},
 											"minItems": 1,
 											"maxItems": 9,
@@ -17665,8 +17773,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "The months from July 27, 2026, to August 15, 2027, belong to your Rahu antardasha, its planet seated in your house of daily work. Impulses can feel urgent yet poorly aimed, which makes testing each plan against plain facts the way to avoid moves you would regret.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -17836,7 +17944,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												}
 											},
@@ -17845,9 +17953,18 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord"
 											],
-											"description": "Full details of the parent Antardasha including start/end dates and duration."
+											"description": "Full details of the parent Antardasha including start/end dates and duration.",
+											"example": {
+												"planet": "Rahu",
+												"startDate": "2026-07-27T20:12:00",
+												"endDate": "2027-08-15T09:24:00",
+												"durationYears": 1.0501026694045175,
+												"mahadashaLord": "Ketu",
+												"interpretation": "The months from July 27, 2026, to August 15, 2027, belong to your Rahu antardasha, its planet seated in your house of daily work. Impulses can feel urgent yet poorly aimed, which makes testing each plan against plain facts the way to avoid moves you would regret."
+											}
 										},
 										"pratyantardashas": {
 											"type": "array",
@@ -17892,8 +18009,8 @@
 													},
 													"interpretation": {
 														"type": "string",
-														"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-														"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+														"example": "Your Rahu pratyantardasha spans July 27, 2026, to September 23, 2026, and touches your house of daily work. This sub-period belongs to Rahu itself, so its themes arrive concentrated and undiluted.",
+														"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 													},
 													"significators": {
 														"type": "object",
@@ -18063,7 +18180,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Jupiter",
+														"example": "Ketu",
 														"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 													},
 													"antardashaLord": {
@@ -18079,7 +18196,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Saturn",
+														"example": "Rahu",
 														"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 													}
 												},
@@ -18088,10 +18205,20 @@
 													"startDate",
 													"endDate",
 													"durationYears",
+													"interpretation",
 													"mahadashaLord",
 													"antardashaLord"
 												],
-												"description": "Pratyantardasha (sub-sub-period), the third level of the Vimshottari dasha hierarchy, Provides finer timing within each Antardasha for event prediction."
+												"description": "Pratyantardasha (sub-sub-period), the third level of the Vimshottari dasha hierarchy, Provides finer timing within each Antardasha for event prediction.",
+												"example": {
+													"planet": "Rahu",
+													"startDate": "2026-07-27T20:12:00",
+													"endDate": "2026-09-23T08:59:00",
+													"durationYears": 0.15751540041067763,
+													"mahadashaLord": "Ketu",
+													"antardashaLord": "Rahu",
+													"interpretation": "Your Rahu pratyantardasha spans July 27, 2026, to September 23, 2026, and touches your house of daily work. This sub-period belongs to Rahu itself, so its themes arrive concentrated and undiluted."
+												}
 											},
 											"minItems": 1,
 											"maxItems": 9,
@@ -18712,8 +18839,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "Your Rahu pratyantardasha spans July 27, 2026, to September 23, 2026, and touches your house of daily work. This sub-period belongs to Rahu itself, so its themes arrive concentrated and undiluted.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -18883,7 +19010,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												},
 												"antardashaLord": {
@@ -18899,7 +19026,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Saturn",
+													"example": "Rahu",
 													"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 												}
 											},
@@ -18908,10 +19035,20 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord",
 												"antardashaLord"
 											],
-											"description": "Full details of the parent Pratyantardasha including start/end dates and duration."
+											"description": "Full details of the parent Pratyantardasha including start/end dates and duration.",
+											"example": {
+												"planet": "Rahu",
+												"startDate": "2026-07-27T20:12:00",
+												"endDate": "2026-09-23T08:59:00",
+												"durationYears": 0.15751540041067763,
+												"mahadashaLord": "Ketu",
+												"antardashaLord": "Rahu",
+												"interpretation": "Your Rahu pratyantardasha spans July 27, 2026, to September 23, 2026, and touches your house of daily work. This sub-period belongs to Rahu itself, so its themes arrive concentrated and undiluted."
+											}
 										},
 										"sookshmaDashas": {
 											"type": "array",
@@ -18956,8 +19093,8 @@
 													},
 													"interpretation": {
 														"type": "string",
-														"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-														"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+														"example": "The Mercury sookshma, running to August 30, 2026, sets a short accent on your house of gains. Reach out to your network, because a contact has something for you.",
+														"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 													},
 													"significators": {
 														"type": "object",
@@ -19127,7 +19264,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Jupiter",
+														"example": "Ketu",
 														"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 													},
 													"antardashaLord": {
@@ -19143,7 +19280,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Saturn",
+														"example": "Rahu",
 														"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 													},
 													"pratyantardashaLord": {
@@ -19168,11 +19305,22 @@
 													"startDate",
 													"endDate",
 													"durationYears",
+													"interpretation",
 													"mahadashaLord",
 													"antardashaLord",
 													"pratyantardashaLord"
 												],
-												"description": "Sookshma dasha (sookshma antardasha), the fourth level of the Vimshottari dasha hierarchy. Each Pratyantardasha divides into 9 Sookshma periods running roughly 3 to 30 days each, used for day-level event timing and muhurta style selection."
+												"description": "Sookshma dasha (sookshma antardasha), the fourth level of the Vimshottari dasha hierarchy. Each Pratyantardasha divides into 9 Sookshma periods running roughly 3 to 30 days each, used for day-level event timing and muhurta style selection.",
+												"example": {
+													"planet": "Mercury",
+													"startDate": "2026-08-22T06:03:00",
+													"endDate": "2026-08-30T09:39:00",
+													"durationYears": 0.022314681724845995,
+													"mahadashaLord": "Ketu",
+													"antardashaLord": "Rahu",
+													"pratyantardashaLord": "Rahu",
+													"interpretation": "The Mercury sookshma, running to August 30, 2026, sets a short accent on your house of gains. Reach out to your network, because a contact has something for you."
+												}
 											},
 											"minItems": 1,
 											"maxItems": 9,
@@ -19832,8 +19980,8 @@
 												},
 												"interpretation": {
 													"type": "string",
-													"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-													"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+													"example": "The Mercury sookshma, running to August 30, 2026, sets a short accent on your house of gains. Reach out to your network, because a contact has something for you.",
+													"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 												},
 												"significators": {
 													"type": "object",
@@ -20003,7 +20151,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Jupiter",
+													"example": "Ketu",
 													"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 												},
 												"antardashaLord": {
@@ -20019,7 +20167,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Saturn",
+													"example": "Rahu",
 													"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 												},
 												"pratyantardashaLord": {
@@ -20044,11 +20192,22 @@
 												"startDate",
 												"endDate",
 												"durationYears",
+												"interpretation",
 												"mahadashaLord",
 												"antardashaLord",
 												"pratyantardashaLord"
 											],
-											"description": "Full details of the parent Sookshma dasha including start/end dates and duration."
+											"description": "Full details of the parent Sookshma dasha including start/end dates and duration.",
+											"example": {
+												"planet": "Mercury",
+												"startDate": "2026-08-22T06:03:00",
+												"endDate": "2026-08-30T09:39:00",
+												"durationYears": 0.022314681724845995,
+												"mahadashaLord": "Ketu",
+												"antardashaLord": "Rahu",
+												"pratyantardashaLord": "Rahu",
+												"interpretation": "The Mercury sookshma, running to August 30, 2026, sets a short accent on your house of gains. Reach out to your network, because a contact has something for you."
+											}
 										},
 										"pranaDashas": {
 											"type": "array",
@@ -20093,8 +20252,8 @@
 													},
 													"interpretation": {
 														"type": "string",
-														"example": "Sun Mahadasha brings leadership opportunities, authority, and self-expression.",
-														"description": "Vedic interpretation of the planetary period describing themes, karmic lessons, and life areas affected by this graha."
+														"example": "Your Ketu prana, ending on August 23, 2026, brings an accent to your house of retreat. Forgive a small hurt and feel lighter.",
+														"description": "Vimshottari period reading composed from the birth chart in the selected ayanamsa: the period lord house, rulership, dignity and relation to the lord above, where applicable. Sookshma and Prana carry a short reading for their finer timing."
 													},
 													"significators": {
 														"type": "object",
@@ -20264,7 +20423,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Jupiter",
+														"example": "Ketu",
 														"description": "Parent Mahadasha lord under which this Antardasha sub-period runs."
 													},
 													"antardashaLord": {
@@ -20280,7 +20439,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Saturn",
+														"example": "Rahu",
 														"description": "Parent Antardasha lord under which this Pratyantardasha runs."
 													},
 													"pratyantardashaLord": {
@@ -20312,7 +20471,7 @@
 															"Saturn",
 															"Mercury"
 														],
-														"example": "Jupiter",
+														"example": "Mercury",
 														"description": "Parent Sookshma dasha lord under which this Prana dasha runs."
 													}
 												},
@@ -20321,12 +20480,24 @@
 													"startDate",
 													"endDate",
 													"durationYears",
+													"interpretation",
 													"mahadashaLord",
 													"antardashaLord",
 													"pratyantardashaLord",
 													"sookshmaLord"
 												],
-												"description": "Prana dasha (praana antardasha), the fifth and finest level of the Vimshottari dasha hierarchy. Each Sookshma dasha divides into 9 Prana periods, running from about 20 minutes inside a Sun Mahadasha to about 4 days inside a Saturn one. This is the level that takes Vimshottari from day-level to hour-level timing, used for muhurta selection and pinpointing the trigger inside an already identified window."
+												"description": "Prana dasha (praana antardasha), the fifth and finest level of the Vimshottari dasha hierarchy. Each Sookshma dasha divides into 9 Prana periods, running from about 20 minutes inside a Sun Mahadasha to about 4 days inside a Saturn one. This is the level that takes Vimshottari from day-level to hour-level timing, used for muhurta selection and pinpointing the trigger inside an already identified window.",
+												"example": {
+													"planet": "Ketu",
+													"startDate": "2026-08-23T09:45:00",
+													"endDate": "2026-08-23T21:10:00",
+													"durationYears": 0.001301689767282683,
+													"mahadashaLord": "Ketu",
+													"antardashaLord": "Rahu",
+													"pratyantardashaLord": "Rahu",
+													"sookshmaLord": "Mercury",
+													"interpretation": "Your Ketu prana, ending on August 23, 2026, brings an accent to your house of retreat. Forgive a small hurt and feel lighter."
+												}
 											},
 											"minItems": 1,
 											"maxItems": 9,
