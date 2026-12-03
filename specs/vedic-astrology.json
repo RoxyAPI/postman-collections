@@ -240,7 +240,12 @@
 										"longitude": {
 											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
+											"example": 0.51,
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
@@ -338,6 +343,7 @@
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -355,7 +361,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "taurus",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -370,25 +376,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 30.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Krittika",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 2,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 3,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -404,7 +415,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Sun",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -424,7 +435,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 10,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -436,7 +447,7 @@
 												"Vriddha",
 												"Mrita"
 											],
-											"example": "Bala",
+											"example": "Mrita",
 											"description": "Baladi avastha, the planetary age-state set by the graha degree within its sign: Bala (infant), Kumara (child), Yuva (adult, strongest results), Vriddha (old), Mrita (dead, weakest). Bands run forward in odd signs and reversed in even signs. D1 birth chart only."
 										},
 										"jagradadi": {
@@ -446,7 +457,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Swapna",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -462,13 +473,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Duhkhita",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -486,7 +498,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "gemini",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -501,25 +513,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 60.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Mrigashira",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 3,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 5,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -535,7 +552,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Mars",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -555,7 +572,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 11,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -577,7 +594,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Sushupti",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -593,13 +610,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Khala",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -617,7 +635,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "cancer",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -632,25 +650,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 90.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Punarvasu",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 4,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 7,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -666,7 +689,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Jupiter",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -686,7 +709,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 12,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -698,7 +721,7 @@
 												"Vriddha",
 												"Mrita"
 											],
-											"example": "Bala",
+											"example": "Mrita",
 											"description": "Baladi avastha, the planetary age-state set by the graha degree within its sign: Bala (infant), Kumara (child), Yuva (adult, strongest results), Vriddha (old), Mrita (dead, weakest). Bands run forward in odd signs and reversed in even signs. D1 birth chart only."
 										},
 										"jagradadi": {
@@ -708,7 +731,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Sushupti",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -724,13 +747,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Kopa",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -748,7 +772,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "leo",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -763,15 +787,20 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 120.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Magha",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
@@ -781,7 +810,7 @@
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 10,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -817,7 +846,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 1,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -839,7 +868,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Swapna",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -855,13 +884,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Pramudita",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -879,7 +909,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "virgo",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -894,25 +924,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 150.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Uttara Phalguni",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 2,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 12,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -928,7 +963,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Sun",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -948,7 +983,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 2,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -960,7 +995,7 @@
 												"Vriddha",
 												"Mrita"
 											],
-											"example": "Bala",
+											"example": "Mrita",
 											"description": "Baladi avastha, the planetary age-state set by the graha degree within its sign: Bala (infant), Kumara (child), Yuva (adult, strongest results), Vriddha (old), Mrita (dead, weakest). Bands run forward in odd signs and reversed in even signs. D1 birth chart only."
 										},
 										"jagradadi": {
@@ -970,7 +1005,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Sushupti",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -986,13 +1021,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Dina",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1010,7 +1046,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "libra",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -1025,25 +1061,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 180.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Chitra",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 3,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 14,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -1059,7 +1100,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Mars",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -1079,7 +1120,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 3,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -1101,7 +1142,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Swapna",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -1117,13 +1158,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Duhkhita",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1141,7 +1183,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "scorpio",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -1156,25 +1198,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 210.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Vishakha",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 4,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 16,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -1190,7 +1237,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Jupiter",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -1210,7 +1257,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 4,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -1222,7 +1269,7 @@
 												"Vriddha",
 												"Mrita"
 											],
-											"example": "Bala",
+											"example": "Mrita",
 											"description": "Baladi avastha, the planetary age-state set by the graha degree within its sign: Bala (infant), Kumara (child), Yuva (adult, strongest results), Vriddha (old), Mrita (dead, weakest). Bands run forward in odd signs and reversed in even signs. D1 birth chart only."
 										},
 										"jagradadi": {
@@ -1255,6 +1302,7 @@
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1272,7 +1320,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "sagittarius",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -1287,15 +1335,20 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 240.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Moola",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
@@ -1305,7 +1358,7 @@
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 19,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -1341,7 +1394,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 5,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -1363,7 +1416,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Swapna",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -1379,13 +1432,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Vikala",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1403,7 +1457,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "capricorn",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -1418,25 +1472,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 270.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Uttara Ashadha",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 2,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 21,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -1452,7 +1511,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Sun",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -1472,7 +1531,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 6,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -1484,7 +1543,7 @@
 												"Vriddha",
 												"Mrita"
 											],
-											"example": "Bala",
+											"example": "Mrita",
 											"description": "Baladi avastha, the planetary age-state set by the graha degree within its sign: Bala (infant), Kumara (child), Yuva (adult, strongest results), Vriddha (old), Mrita (dead, weakest). Bands run forward in odd signs and reversed in even signs. D1 birth chart only."
 										},
 										"jagradadi": {
@@ -1510,13 +1569,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Vikala",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1534,7 +1594,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "aquarius",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -1549,25 +1609,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 300.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Dhanishta",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 3,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 23,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -1583,7 +1648,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Mars",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -1603,7 +1668,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 7,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -1625,7 +1690,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Swapna",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -1641,13 +1706,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Shanta",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1665,7 +1731,7 @@
 						"properties": {
 							"rashi": {
 								"type": "string",
-								"example": "aries",
+								"example": "pisces",
 								"description": "Zodiac sign name in lowercase. Always equals the key of the block it sits in, so the aries block carries \"aries\" and the pisces block carries \"pisces\"."
 							},
 							"signs": {
@@ -1680,25 +1746,30 @@
 										},
 										"longitude": {
 											"type": "number",
+											"example": 330.51,
+											"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Always inside the sign of the block it sits in."
+										},
+										"degreeInRashi": {
+											"type": "number",
 											"example": 0.51,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+											"description": "Degree within this rashi (0-29.999)."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Ashwini",
+													"example": "Purva Bhadrapada",
 													"description": "Nakshatra (lunar mansion, 1 of 27) the planet occupies."
 												},
 												"pada": {
 													"type": "number",
-													"example": 1,
+													"example": 4,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra has 4 padas of 3 degrees 20 each."
 												},
 												"key": {
 													"type": "number",
-													"example": 1,
+													"example": 25,
 													"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 												},
 												"lord": {
@@ -1714,7 +1785,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Jupiter",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Drives the dasha sequence and the nakshatra qualities."
 												}
 											},
@@ -1734,7 +1805,7 @@
 											"type": "integer",
 											"minimum": 1,
 											"maximum": 12,
-											"example": 9,
+											"example": 8,
 											"description": "Bhava (house) number 1-12, counted whole-sign from the Lagna (house 1 is the Lagna rashi). Present on the D1 birth chart; divisional charts (navamsa, varga) omit it."
 										},
 										"awastha": {
@@ -1746,7 +1817,7 @@
 												"Vriddha",
 												"Mrita"
 											],
-											"example": "Bala",
+											"example": "Mrita",
 											"description": "Baladi avastha, the planetary age-state set by the graha degree within its sign: Bala (infant), Kumara (child), Yuva (adult, strongest results), Vriddha (old), Mrita (dead, weakest). Bands run forward in odd signs and reversed in even signs. D1 birth chart only."
 										},
 										"jagradadi": {
@@ -1756,7 +1827,7 @@
 												"Swapna",
 												"Sushupti"
 											],
-											"example": "Jagrat",
+											"example": "Swapna",
 											"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 										},
 										"deeptadi": {
@@ -1772,13 +1843,14 @@
 												"Khala",
 												"Kopa"
 											],
-											"example": "Svastha",
+											"example": "Pramudita",
 											"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 										}
 									},
 									"required": [
 										"graha",
 										"longitude",
+										"degreeInRashi",
 										"nakshatra",
 										"isRetrograde"
 									]
@@ -1849,7 +1921,7 @@
 								"degreeInRashi": {
 									"type": "number",
 									"example": 4.44,
-									"description": "Degrees advanced into the sign, 0 to 30. This is the figure a chart displays beside the sign."
+									"description": "Degree within the rashi (0-29.999)."
 								},
 								"nakshatra": {
 									"type": "object",
@@ -2173,10 +2245,15 @@
 									"example": "Gemini",
 									"description": "Zodiac sign (rashi) the planet occupies in the birth chart. One of 12 Vedic rashis from Aries (Mesha) to Pisces (Meena)."
 								},
+								"degreeInRashi": {
+									"type": "number",
+									"example": 26.29,
+									"description": "Degree within the rashi (0-29.999)."
+								},
 								"longitude": {
 									"type": "number",
 									"example": 86.29,
-									"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa. Precise position used for aspect calculations, divisional chart mapping, and transit analysis."
+									"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`. Precise position used for aspect calculations, divisional chart mapping, and transit analysis."
 								},
 								"nakshatra": {
 									"type": "object",
@@ -2315,7 +2392,7 @@
 										"Swapna",
 										"Sushupti"
 									],
-									"example": "Jagrat",
+									"example": "Sushupti",
 									"description": "Jagradadi avastha, the waking state of the graha set by its sign dignity: Jagrat (awake, own sign or exaltation, full results), Swapna (dreaming, a friendly or neutral sign, medium results), Sushupti (sleeping, an enemy sign or debilitation, no results). Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna own no sign and are omitted."
 								},
 								"deeptadi": {
@@ -2331,13 +2408,14 @@
 										"Khala",
 										"Kopa"
 									],
-									"example": "Svastha",
+									"example": "Kopa",
 									"description": "Deeptadi avastha, the dispositional state of the graha, one of nine: Dipta (exalted, blazing), Svastha (own sign, healthy), Pramudita (great friend sign, delighted), Shanta (friendly sign, at peace), Dina (neutral sign, helpless), Duhkhita (enemy sign, sorrowful), Khala (great enemy sign, harsh), Vikala (joined by a natural malefic, disabled), Kopa (eclipsed by the Sun, enraged). Where more than one applies the more severe is returned, so combustion outranks a malefic conjunction, which outranks the sign reading. Present for the seven classical grahas on the D1 chart; Rahu, Ketu and the Lagna are omitted."
 								}
 							},
 							"required": [
 								"graha",
 								"rashi",
+								"degreeInRashi",
 								"longitude",
 								"nakshatra",
 								"isRetrograde"
@@ -2345,6 +2423,7 @@
 							"example": {
 								"graha": "Jupiter",
 								"rashi": "Gemini",
+								"degreeInRashi": 26.29,
 								"longitude": 86.29,
 								"nakshatra": {
 									"name": "Punarvasu",
@@ -2358,12 +2437,13 @@
 								"jagradadi": "Sushupti",
 								"deeptadi": "Kopa"
 							},
-							"description": "One graha placement: rashi, sidereal longitude, nakshatra with pada and lord, whole-sign bhava, retrogression, and the Baladi, Jagradadi and Deeptadi avastha states."
+							"description": "One graha placement: rashi, degree in rashi, sidereal longitude, nakshatra with pada and lord, whole-sign bhava, retrogression, and the Baladi, Jagradadi and Deeptadi avastha states."
 						},
 						"example": {
 							"Jupiter": {
 								"graha": "Jupiter",
 								"rashi": "Gemini",
+								"degreeInRashi": 26.29,
 								"longitude": 86.29,
 								"nakshatra": {
 									"name": "Punarvasu",
@@ -2409,6 +2489,7 @@
 							{
 								"graha": "Mars",
 								"longitude": 0.51,
+								"degreeInRashi": 0.51,
 								"nakshatra": {
 									"name": "Ashwini",
 									"pada": 1,
@@ -2427,6 +2508,7 @@
 						"Sun": {
 							"graha": "Sun",
 							"rashi": "Gemini",
+							"degreeInRashi": 18.24,
 							"longitude": 78.24,
 							"nakshatra": {
 								"name": "Ardra",
@@ -2441,6 +2523,7 @@
 						"Moon": {
 							"graha": "Moon",
 							"rashi": "Scorpio",
+							"degreeInRashi": 5.34,
 							"longitude": 215.34,
 							"nakshatra": {
 								"name": "Anuradha",
@@ -2455,6 +2538,7 @@
 						"Jupiter": {
 							"graha": "Jupiter",
 							"rashi": "Gemini",
+							"degreeInRashi": 26.29,
 							"longitude": 86.29,
 							"nakshatra": {
 								"name": "Punarvasu",
@@ -2574,27 +2658,32 @@
 											"example": "Libra",
 											"description": "Zodiac sign (rashi) the planet occupies in the Navamsa (D9) chart. D9 sign placement reveals the deeper quality of a planet and is critical for spouse characteristics and marriage timing."
 										},
+										"degreeInRashi": {
+											"type": "number",
+											"example": 18.18,
+											"description": "Degrees advanced into the Navamsa sign, 0 to 30. This is the figure a D9 chart displays beside the sign: the D1 degree within its rashi multiplied by nine."
+										},
 										"longitude": {
 											"type": "number",
-											"example": 195.42,
-											"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa. Same as D1 birth chart longitude, preserved for cross-chart reference and aspect analysis."
+											"example": 302.02,
+											"description": "D1 sidereal longitude in degrees (0-360), in the frame reported by `frame`. Carried over from the birth chart for cross-chart reference; it is not a position in the D9 sign, which is `degreeInRashi`."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Swati",
+													"example": "Dhanishta",
 													"description": "Nakshatra (lunar mansion) the planet occupies. One of 27 Vedic nakshatras spanning 13 degrees 20 minutes each. Determines dasha lord and behavioral qualities."
 												},
 												"pada": {
 													"type": "number",
-													"example": 2,
+													"example": 3,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra divides into 4 padas of 3 degrees 20 minutes. Pada determines Navamsa sign and refines personality traits."
 												},
 												"key": {
 													"type": "number",
-													"example": 15,
+													"example": 23,
 													"description": "Nakshatra sequence number (1-27) in zodiac order starting from Ashwini. Used for Tara Bala compatibility and dasha calculations."
 												},
 												"lord": {
@@ -2610,7 +2699,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Rahu",
+													"example": "Mars",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Carried over from the D1 nakshatra."
 												}
 											},
@@ -2638,6 +2727,7 @@
 									"required": [
 										"graha",
 										"rashi",
+										"degreeInRashi",
 										"longitude",
 										"nakshatra",
 										"isRetrograde"
@@ -2645,6 +2735,7 @@
 									"example": {
 										"graha": "Venus",
 										"rashi": "Libra",
+										"degreeInRashi": 18.18,
 										"longitude": 302.0203951659894,
 										"nakshatra": {
 											"name": "Dhanishta",
@@ -2655,12 +2746,13 @@
 										"isRetrograde": false,
 										"house": 1
 									},
-									"description": "One graha as the D9 chart places it: its Navamsa rashi and house, with the D1 longitude and nakshatra carried over so the two charts can be read side by side."
+									"description": "One graha as the D9 chart places it: its Navamsa rashi, degree and house, with the D1 longitude and nakshatra carried over so the two charts can be read side by side."
 								},
 								"example": {
 									"Venus": {
 										"graha": "Venus",
 										"rashi": "Libra",
+										"degreeInRashi": 18.18,
 										"longitude": 302.0203951659894,
 										"nakshatra": {
 											"name": "Dhanishta",
@@ -2694,25 +2786,30 @@
 												},
 												"longitude": {
 													"type": "number",
-													"example": 195.42,
-													"description": "Original sidereal longitude in degrees (0-360), same as the D1 birth chart. Preserved for cross-chart reference."
+													"example": 302.02,
+													"description": "D1 sidereal longitude in degrees (0-360), carried over from the birth chart for cross-chart reference."
+												},
+												"degreeInRashi": {
+													"type": "number",
+													"example": 18.18,
+													"description": "Degrees advanced into this Navamsa sign, 0 to 30. The figure a D9 chart displays beside the sign."
 												},
 												"nakshatra": {
 													"type": "object",
 													"properties": {
 														"name": {
 															"type": "string",
-															"example": "Swati",
+															"example": "Dhanishta",
 															"description": "Nakshatra (lunar mansion) the planet occupies."
 														},
 														"pada": {
 															"type": "number",
-															"example": 2,
+															"example": 3,
 															"description": "Nakshatra pada (quarter, 1-4)."
 														},
 														"key": {
 															"type": "number",
-															"example": 15,
+															"example": 23,
 															"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 														},
 														"lord": {
@@ -2728,7 +2825,7 @@
 																"Saturn",
 																"Mercury"
 															],
-															"example": "Rahu",
+															"example": "Mars",
 															"description": "Vimshottari ruling planet of this nakshatra."
 														}
 													},
@@ -2756,6 +2853,7 @@
 											"required": [
 												"graha",
 												"longitude",
+												"degreeInRashi",
 												"nakshatra",
 												"isRetrograde"
 											]
@@ -2967,30 +3065,35 @@
 										},
 										"rashi": {
 											"type": "string",
-											"example": "Sagittarius",
+											"example": "Gemini",
 											"description": "Zodiac sign (rashi) the planet occupies in this divisional chart. May differ from the D1 birth chart sign. Comparing D1 and divisional rashi reveals Vargottama status and domain-specific strengths."
+										},
+										"degreeInRashi": {
+											"type": "number",
+											"example": 16.85,
+											"description": "Degrees advanced into the divisional sign, 0 to 30. This is the figure a varga chart displays beside the sign: the D1 degree within its rashi multiplied by the division number. Absent on D30, whose unequal segments define no degree."
 										},
 										"longitude": {
 											"type": "number",
-											"example": 248.73,
-											"description": "Original sidereal longitude in degrees (0-360) using Lahiri ayanamsa, same as D1 birth chart. Sign placement changes per division but longitude is preserved for cross-chart reference."
+											"example": 259.68,
+											"description": "D1 sidereal longitude in degrees (0-360), in the frame reported by `frame`. Carried over from the birth chart for cross-chart reference; it is not a position in the divisional sign, which is `degreeInRashi`."
 										},
 										"nakshatra": {
 											"type": "object",
 											"properties": {
 												"name": {
 													"type": "string",
-													"example": "Moola",
+													"example": "Purva Ashadha",
 													"description": "Nakshatra (lunar mansion) the planet occupies. One of 27 Vedic nakshatras spanning 13 degrees 20 minutes each. Determines dasha lord and behavioral qualities."
 												},
 												"pada": {
 													"type": "number",
-													"example": 3,
+													"example": 2,
 													"description": "Nakshatra pada (quarter, 1-4). Each nakshatra divides into 4 padas of 3 degrees 20 minutes. Pada determines Navamsa sign and refines personality traits."
 												},
 												"key": {
 													"type": "number",
-													"example": 19,
+													"example": 20,
 													"description": "Nakshatra sequence number (1-27) in zodiac order starting from Ashwini. Used for Tara Bala compatibility and dasha calculations."
 												},
 												"lord": {
@@ -3006,7 +3109,7 @@
 														"Saturn",
 														"Mercury"
 													],
-													"example": "Ketu",
+													"example": "Venus",
 													"description": "Vimshottari ruling planet of this nakshatra. One of the nine grahas (Ketu, Venus, Sun, Moon, Mars, Rahu, Jupiter, Saturn, Mercury). Carried over from the D1 nakshatra."
 												}
 											},
@@ -3041,27 +3144,29 @@
 									"example": {
 										"graha": "Jupiter",
 										"rashi": "Gemini",
+										"degreeInRashi": 16.85,
 										"longitude": 259.6848244496506,
 										"nakshatra": {
 											"name": "Purva Ashadha",
 											"pada": 2,
-											"key": 19,
+											"key": 20,
 											"lord": "Venus"
 										},
 										"isRetrograde": false,
 										"house": 11
 									},
-									"description": "One graha as the requested varga places it: the divisional rashi and house, with the D1 longitude and nakshatra carried over so a Vargottama check needs no second call."
+									"description": "One graha as the requested varga places it: the divisional rashi, degree and house, with the D1 longitude and nakshatra carried over so a Vargottama check needs no second call."
 								},
 								"example": {
 									"Jupiter": {
 										"graha": "Jupiter",
 										"rashi": "Gemini",
+										"degreeInRashi": 16.85,
 										"longitude": 259.6848244496506,
 										"nakshatra": {
 											"name": "Purva Ashadha",
 											"pada": 2,
-											"key": 19,
+											"key": 20,
 											"lord": "Venus"
 										},
 										"isRetrograde": false,
@@ -3090,25 +3195,30 @@
 												},
 												"longitude": {
 													"type": "number",
-													"example": 248.73,
-													"description": "Original sidereal longitude in degrees (0-360), same as the D1 birth chart. Preserved for cross-chart reference."
+													"example": 259.68,
+													"description": "D1 sidereal longitude in degrees (0-360), carried over from the birth chart for cross-chart reference."
+												},
+												"degreeInRashi": {
+													"type": "number",
+													"example": 16.85,
+													"description": "Degrees advanced into this divisional sign, 0 to 30. The figure a varga chart displays beside the sign. Absent on D30."
 												},
 												"nakshatra": {
 													"type": "object",
 													"properties": {
 														"name": {
 															"type": "string",
-															"example": "Moola",
+															"example": "Purva Ashadha",
 															"description": "Nakshatra (lunar mansion) the planet occupies."
 														},
 														"pada": {
 															"type": "number",
-															"example": 3,
+															"example": 2,
 															"description": "Nakshatra pada (quarter, 1-4)."
 														},
 														"key": {
 															"type": "number",
-															"example": 19,
+															"example": 20,
 															"description": "Nakshatra index (1-27) in the zodiac sequence starting from Ashwini."
 														},
 														"lord": {
@@ -3124,7 +3234,7 @@
 																"Saturn",
 																"Mercury"
 															],
-															"example": "Ketu",
+															"example": "Venus",
 															"description": "Vimshottari ruling planet of this nakshatra."
 														}
 													},
@@ -4182,10 +4292,15 @@
 							"example": "Leo",
 							"description": "Zodiac sign (rashi) the planet occupies. One of 12 Vedic rashis from Aries to Pisces."
 						},
+						"degreeInRashi": {
+							"type": "number",
+							"example": 12.45,
+							"description": "Degree within the rashi (0-29.999)."
+						},
 						"longitude": {
 							"type": "number",
 							"example": 132.45,
-							"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa. Precise planetary position for chart calculations."
+							"description": "Sidereal longitude in degrees (0-360), in the frame selected by the ayanamsa request field (Lahiri when omitted). Precise planetary position for chart calculations."
 						},
 						"latitude": {
 							"type": "number",
@@ -4295,6 +4410,7 @@
 					"required": [
 						"graha",
 						"rashi",
+						"degreeInRashi",
 						"longitude",
 						"house",
 						"nakshatra",
@@ -4303,6 +4419,7 @@
 					"example": {
 						"graha": "Sun",
 						"rashi": "Taurus",
+						"degreeInRashi": 0.549506246983867,
 						"longitude": 30.549506246983867,
 						"latitude": -0.000012444336161568964,
 						"nakshatra": {
@@ -4330,12 +4447,13 @@
 							"characteristics": "Value family, traditions, distinguished in nature"
 						}
 					},
-					"description": "Everything computed for one graha: its rashi and sidereal longitude, the nakshatra and pada it falls in, its Whole Sign house from the Lagna, retrogression, combustion where the question applies, and the Baladi avastha. Lagna carries the same shape as a planet."
+					"description": "Everything computed for one graha: its rashi, degree in rashi and sidereal longitude, the nakshatra and pada it falls in, its Whole Sign house from the Lagna, retrogression, combustion where the question applies, and the Baladi avastha. Lagna carries the same shape as a planet."
 				},
 				"example": {
 					"Sun": {
 						"graha": "Sun",
 						"rashi": "Taurus",
+						"degreeInRashi": 0.549506246983867,
 						"longitude": 30.549506246983867,
 						"latitude": -0.000012444336161568964,
 						"nakshatra": {
@@ -5280,8 +5398,28 @@
 				"properties": {
 					"ayanamsa": {
 						"type": "number",
-						"example": 24.22233926,
-						"description": "Applied ayanamsa value in degrees"
+						"example": 23.63165604,
+						"description": "Degrees subtracted from every tropical longitude in this response, the same value as frame.ayanamsaDegrees."
+					},
+					"frame": {
+						"type": "object",
+						"properties": {
+							"ayanamsa": {
+								"type": "string",
+								"example": "lahiri",
+								"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+							},
+							"ayanamsaDegrees": {
+								"type": "number",
+								"example": 24.2247,
+								"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+							}
+						},
+						"required": [
+							"ayanamsa",
+							"ayanamsaDegrees"
+						],
+						"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
 					},
 					"planets": {
 						"type": "array",
@@ -5295,57 +5433,62 @@
 								},
 								"longitude": {
 									"type": "number",
-									"example": 108.23,
-									"description": "KP sidereal longitude in degrees (0-360). Used to determine Placidus house placement and KP subdivision (sign, star, sub)."
+									"example": 78.3377,
+									"description": "Sidereal longitude in degrees (0-360), in the ayanamsa reported by frame. Sets the KP subdivision (sign, star, sub) of the planet."
 								},
 								"sign": {
 									"type": "string",
-									"example": "Cancer",
-									"description": "Zodiac sign (rashi) this planet occupies in the sidereal zodiac."
+									"example": "Gemini",
+									"description": "Zodiac sign (rashi) this planet occupies in the sidereal zodiac, read from longitude."
+								},
+								"degree": {
+									"type": "number",
+									"example": 18.3377,
+									"description": "Degree within the zodiac sign (0-29.999)."
 								},
 								"signLord": {
 									"type": "string",
-									"example": "Moon",
+									"example": "Mercury",
 									"description": "Rashi lord (sign ruler). First level of the KP significator hierarchy. Its house ownership determines L4 significations."
 								},
 								"nakshatra": {
 									"type": "string",
-									"example": "Pushya",
+									"example": "Ardra",
 									"description": "Nakshatra (lunar mansion) this planet occupies. One of 27 nakshatras, each spanning 13 degrees 20 minutes."
 								},
 								"nakshatraNumber": {
 									"type": "number",
-									"example": 8,
+									"example": 6,
 									"description": "Nakshatra sequence number (1-27). Ashwini=1 through Revati=27."
 								},
 								"nakshatraLord": {
 									"type": "string",
-									"example": "Saturn",
+									"example": "Rahu",
 									"description": "Nakshatra lord (star ruler) from the Vimshottari dasha sequence. Determines the nature of results this planet delivers in KP."
 								},
 								"pada": {
 									"type": "number",
-									"example": 2,
+									"example": 4,
 									"description": "Nakshatra pada/quarter (1-4)"
 								},
 								"starLord": {
 									"type": "string",
-									"example": "Saturn",
-									"description": "Star-lord (same as nakshatra lord in KP system)"
+									"example": "Rahu",
+									"description": "Star lord, the KP name for the nakshatra lord: always the same value as nakshatraLord."
 								},
 								"subLord": {
 									"type": "string",
-									"example": "Mercury",
+									"example": "Moon",
 									"description": "Sub-lord based on 249-level KP subdivision"
 								},
 								"subSubLord": {
 									"type": "string",
-									"example": "Venus",
+									"example": "Rahu",
 									"description": "Sub-sub lord (SSL) based on 2241-level KP subdivision. Third level of Vimshottari dasha proportions."
 								},
 								"kpNumber": {
 									"type": "number",
-									"example": 45,
+									"example": 54,
 									"description": "KP horary number (1-249)"
 								},
 								"retrograde": {
@@ -5358,6 +5501,7 @@
 								"planet",
 								"longitude",
 								"sign",
+								"degree",
 								"signLord",
 								"nakshatra",
 								"nakshatraNumber",
@@ -5374,6 +5518,7 @@
 				},
 				"required": [
 					"ayanamsa",
+					"frame",
 					"planets"
 				]
 			},
@@ -5462,8 +5607,28 @@
 				"properties": {
 					"ayanamsa": {
 						"type": "number",
-						"example": 24,
-						"description": "Applied ayanamsa value in degrees"
+						"example": 23.63165604,
+						"description": "Degrees subtracted from every tropical longitude in this response, the same value as frame.ayanamsaDegrees."
+					},
+					"frame": {
+						"type": "object",
+						"properties": {
+							"ayanamsa": {
+								"type": "string",
+								"example": "lahiri",
+								"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+							},
+							"ayanamsaDegrees": {
+								"type": "number",
+								"example": 24.2247,
+								"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+							}
+						},
+						"required": [
+							"ayanamsa",
+							"ayanamsaDegrees"
+						],
+						"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
 					},
 					"houseSystem": {
 						"type": "string",
@@ -5482,52 +5647,57 @@
 								},
 								"longitude": {
 									"type": "number",
-									"example": 89.45,
-									"description": "Cusp longitude in degrees (0-360)"
+									"example": 138.4753,
+									"description": "Sidereal cusp longitude in degrees (0-360), in the ayanamsa reported by frame."
 								},
 								"sign": {
 									"type": "string",
-									"example": "Cancer",
-									"description": "Zodiac sign of the cusp"
+									"example": "Leo",
+									"description": "Zodiac sign of the cusp, read from longitude."
+								},
+								"degree": {
+									"type": "number",
+									"example": 18.4753,
+									"description": "Degree within the zodiac sign (0-29.999)."
 								},
 								"signLord": {
 									"type": "string",
-									"example": "Moon",
+									"example": "Sun",
 									"description": "Rashi lord (sign ruler) of this cusp. In KP, the cusp sign lord is a significator for this house."
 								},
 								"nakshatra": {
 									"type": "string",
-									"example": "Ashlesha",
+									"example": "Purva Phalguni",
 									"description": "Nakshatra (lunar mansion) at this cusp degree. The cusp nakshatra lord and sublord together determine the houses complete significator chain."
 								},
 								"nakshatraLord": {
 									"type": "string",
-									"example": "Mercury",
+									"example": "Venus",
 									"description": "Nakshatra lord (star ruler) of the cusp. One of 9 Vimshottari dasha lords. Determines which planet activates this cusp in KP predictions."
 								},
 								"pada": {
 									"type": "number",
-									"example": 3,
+									"example": 2,
 									"description": "Nakshatra pada/quarter (1-4)"
 								},
 								"starLord": {
 									"type": "string",
-									"example": "Mercury",
-									"description": "Star-lord (nakshatra lord)"
+									"example": "Venus",
+									"description": "Star lord, the KP name for the nakshatra lord: always the same value as nakshatraLord."
 								},
 								"subLord": {
 									"type": "string",
-									"example": "Venus",
+									"example": "Rahu",
 									"description": "Sub-lord based on KP 249-level subdivision"
 								},
 								"subSubLord": {
 									"type": "string",
-									"example": "Mars",
+									"example": "Jupiter",
 									"description": "Sub-sub lord (SSL) based on 2241-level KP subdivision. Third level of Vimshottari dasha proportions."
 								},
 								"kpNumber": {
 									"type": "number",
-									"example": 32,
+									"example": 97,
 									"description": "KP horary number (1-249)"
 								}
 							},
@@ -5535,6 +5705,7 @@
 								"house",
 								"longitude",
 								"sign",
+								"degree",
 								"signLord",
 								"nakshatra",
 								"nakshatraLord",
@@ -5585,6 +5756,7 @@
 				},
 				"required": [
 					"ayanamsa",
+					"frame",
 					"houseSystem",
 					"cusps",
 					"houseThemes",
@@ -5694,8 +5866,8 @@
 							},
 							"ayanamsa": {
 								"type": "number",
-								"example": 23.63165599,
-								"description": "KP Newcomb ayanamsa value in degrees. Precession correction applied to convert tropical to sidereal positions."
+								"example": 23.63165604,
+								"description": "Degrees of the requested ayanamsa (named in ayanamsaType) subtracted from every tropical longitude to give the sidereal positions in this chart. The same value as frame.ayanamsaDegrees."
 							},
 							"ayanamsaType": {
 								"type": "string",
@@ -5720,18 +5892,43 @@
 						],
 						"description": "Chart metadata including birth data, ayanamsa, and house system."
 					},
+					"frame": {
+						"type": "object",
+						"properties": {
+							"ayanamsa": {
+								"type": "string",
+								"example": "lahiri",
+								"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+							},
+							"ayanamsaDegrees": {
+								"type": "number",
+								"example": 24.2247,
+								"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+							}
+						},
+						"required": [
+							"ayanamsa",
+							"ayanamsaDegrees"
+						],
+						"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+					},
 					"ascendant": {
 						"type": "object",
 						"properties": {
 							"longitude": {
 								"type": "number",
-								"example": 138.4755,
-								"description": "Sidereal longitude of Ascendant (Lagna) in degrees."
+								"example": 138.4753,
+								"description": "Sidereal longitude of Ascendant (Lagna) in degrees (0-360), in the ayanamsa reported by frame."
 							},
 							"sign": {
 								"type": "string",
 								"example": "Leo",
 								"description": "Zodiac sign of the Ascendant."
+							},
+							"degree": {
+								"type": "number",
+								"example": 18.4753,
+								"description": "Degree within the zodiac sign (0-29.999)."
 							},
 							"signLord": {
 								"type": "string",
@@ -5756,7 +5953,7 @@
 							"starLord": {
 								"type": "string",
 								"example": "Venus",
-								"description": "KP star lord of the Ascendant position."
+								"description": "KP star lord of the Ascendant position, the KP name for the nakshatra lord: always the same value as nakshatraLord."
 							},
 							"subLord": {
 								"type": "string",
@@ -5770,13 +5967,14 @@
 							},
 							"kpNumber": {
 								"type": "number",
-								"example": 95,
+								"example": 97,
 								"description": "KP number (1-249) for the Ascendant degree."
 							}
 						},
 						"required": [
 							"longitude",
 							"sign",
+							"degree",
 							"signLord",
 							"nakshatra",
 							"nakshatraLord",
@@ -5800,13 +5998,18 @@
 								},
 								"longitude": {
 									"type": "number",
-									"example": 318.4755,
-									"description": "Placidus cusp longitude in sidereal degrees."
+									"example": 318.4753,
+									"description": "Placidus cusp longitude in sidereal degrees (0-360), in the ayanamsa reported by frame."
 								},
 								"sign": {
 									"type": "string",
 									"example": "Aquarius",
 									"description": "Zodiac sign at the cusp."
+								},
+								"degree": {
+									"type": "number",
+									"example": 18.4753,
+									"description": "Degree within the zodiac sign (0-29.999)."
 								},
 								"signLord": {
 									"type": "string",
@@ -5831,7 +6034,7 @@
 								"starLord": {
 									"type": "string",
 									"example": "Rahu",
-									"description": "KP star lord of the cusp."
+									"description": "KP star lord of the cusp, the KP name for the nakshatra lord: always the same value as nakshatraLord."
 								},
 								"subLord": {
 									"type": "string",
@@ -5845,7 +6048,7 @@
 								},
 								"kpNumber": {
 									"type": "number",
-									"example": 215,
+									"example": 220,
 									"description": "KP number (1-249) for the cusp degree."
 								}
 							},
@@ -5853,6 +6056,7 @@
 								"house",
 								"longitude",
 								"sign",
+								"degree",
 								"signLord",
 								"nakshatra",
 								"nakshatraLord",
@@ -5877,13 +6081,18 @@
 								},
 								"longitude": {
 									"type": "number",
-									"example": 47.2732,
-									"description": "Sidereal longitude in degrees (KP ayanamsa corrected)."
+									"example": 47.2734,
+									"description": "Sidereal longitude in degrees (0-360), in the ayanamsa reported by frame."
 								},
 								"sign": {
 									"type": "string",
 									"example": "Taurus",
 									"description": "Zodiac sign the planet occupies."
+								},
+								"degree": {
+									"type": "number",
+									"example": 17.2734,
+									"description": "Degree within the zodiac sign (0-29.999)."
 								},
 								"signLord": {
 									"type": "string",
@@ -5913,7 +6122,7 @@
 								"starLord": {
 									"type": "string",
 									"example": "Moon",
-									"description": "KP star lord, determines primary house signification."
+									"description": "KP star lord, the KP name for the nakshatra lord: always the same value as nakshatraLord. Determines primary house signification."
 								},
 								"subLord": {
 									"type": "string",
@@ -5927,7 +6136,7 @@
 								},
 								"kpNumber": {
 									"type": "number",
-									"example": 32,
+									"example": 33,
 									"description": "KP number (1-249)."
 								},
 								"retrograde": {
@@ -5940,6 +6149,7 @@
 								"planet",
 								"longitude",
 								"sign",
+								"degree",
 								"signLord",
 								"house",
 								"nakshatra",
@@ -5962,13 +6172,18 @@
 								"properties": {
 									"longitude": {
 										"type": "number",
-										"example": 285.0726,
-										"description": "Sidereal longitude of Rahu (North Node)."
+										"example": 285.0764,
+										"description": "Sidereal longitude of Rahu (North Node) in degrees (0-360), in the ayanamsa reported by frame."
 									},
 									"sign": {
 										"type": "string",
 										"example": "Capricorn",
 										"description": "Zodiac sign Rahu occupies."
+									},
+									"degree": {
+										"type": "number",
+										"example": 15.0764,
+										"description": "Degree within the zodiac sign (0-29.999)."
 									},
 									"signLord": {
 										"type": "string",
@@ -6007,13 +6222,14 @@
 									},
 									"kpNumber": {
 										"type": "number",
-										"example": 193,
+										"example": 198,
 										"description": "KP number (1-249) locating Rahu in the 249-division sub-lord scheme. Each of the 249 divisions maps to a unique sign, star lord and sub lord triple, so one integer pins the position precisely enough for KP event timing."
 									}
 								},
 								"required": [
 									"longitude",
 									"sign",
+									"degree",
 									"signLord",
 									"house",
 									"nakshatra",
@@ -6030,13 +6246,18 @@
 								"properties": {
 									"longitude": {
 										"type": "number",
-										"example": 105.0726,
-										"description": "Sidereal longitude of Ketu (South Node). Always 180 degrees from Rahu."
+										"example": 105.0764,
+										"description": "Sidereal longitude of Ketu (South Node) in degrees (0-360), in the ayanamsa reported by frame. Always 180 degrees from Rahu."
 									},
 									"sign": {
 										"type": "string",
 										"example": "Cancer",
 										"description": "Zodiac sign Ketu occupies."
+									},
+									"degree": {
+										"type": "number",
+										"example": 15.0764,
+										"description": "Degree within the zodiac sign (0-29.999)."
 									},
 									"signLord": {
 										"type": "string",
@@ -6075,13 +6296,14 @@
 									},
 									"kpNumber": {
 										"type": "number",
-										"example": 72,
+										"example": 74,
 										"description": "KP number (1-249) locating Ketu in the 249-division sub-lord scheme. Each of the 249 divisions maps to a unique sign, star lord and sub lord triple, so one integer pins the position precisely enough for KP event timing."
 									}
 								},
 								"required": [
 									"longitude",
 									"sign",
+									"degree",
 									"signLord",
 									"house",
 									"nakshatra",
@@ -6271,6 +6493,7 @@
 				},
 				"required": [
 					"meta",
+					"frame",
 					"ascendant",
 					"cusps",
 					"planets",
@@ -6365,8 +6588,8 @@
 				"properties": {
 					"datetime": {
 						"type": "string",
-						"example": "2025-01-15T10:30:00.000Z",
-						"description": "Calculation datetime (ISO 8601)"
+						"example": "2025-01-15T05:00:00.000Z",
+						"description": "The instant the ruling planets were read, in UTC (ISO 8601 with a Z suffix). The request datetime is local time in the request timezone, so 10:30 sent with timezone 5.5 comes back as 05:00Z; with datetime omitted it is the moment of computation."
 					},
 					"location": {
 						"type": "object",
@@ -6401,12 +6624,12 @@
 					},
 					"moonSignLord": {
 						"type": "string",
-						"example": "Jupiter",
+						"example": "Moon",
 						"description": "Lord of the zodiac sign where Moon is placed"
 					},
 					"moonStarLord": {
 						"type": "string",
-						"example": "Saturn",
+						"example": "Mercury",
 						"description": "Lord of the nakshatra where Moon is placed"
 					},
 					"moonSublord": {
@@ -6416,27 +6639,27 @@
 					},
 					"moonSubSublord": {
 						"type": "string",
-						"example": "Venus",
+						"example": "Mercury",
 						"description": "Sub-sub lord (SSL) of the KP division where Moon is placed"
 					},
 					"lagnaSignLord": {
 						"type": "string",
-						"example": "Venus",
+						"example": "Jupiter",
 						"description": "Lord of the rising zodiac sign (Ascendant)"
 					},
 					"lagnaStarLord": {
 						"type": "string",
-						"example": "Mercury",
+						"example": "Jupiter",
 						"description": "Lord of the nakshatra where Ascendant falls"
 					},
 					"lagnaSublord": {
 						"type": "string",
-						"example": "Jupiter",
+						"example": "Rahu",
 						"description": "Sub-lord of the KP division where Ascendant falls"
 					},
 					"lagnaSubSublord": {
 						"type": "string",
-						"example": "Saturn",
+						"example": "Jupiter",
 						"description": "Sub-sub lord (SSL) of the KP division where Ascendant falls"
 					},
 					"rulingPlanets": {
@@ -6445,10 +6668,9 @@
 							"type": "string"
 						},
 						"example": [
-							"Mercury",
-							"Saturn",
 							"Jupiter",
-							"Venus"
+							"Mercury",
+							"Moon"
 						],
 						"description": "Unique ruling planets in order of strength. Strongest planet appears first."
 					},
@@ -6459,8 +6681,8 @@
 							"properties": {
 								"planet": {
 									"type": "string",
-									"example": "Mercury",
-									"description": "Planet abbreviation."
+									"example": "Jupiter",
+									"description": "Ruling planet name."
 								},
 								"signifies": {
 									"type": "array",
@@ -6468,10 +6690,9 @@
 										"type": "number"
 									},
 									"example": [
-										1,
-										3,
-										8,
-										9
+										11,
+										5,
+										8
 									],
 									"description": "Houses this planet signifies, ordered by KP 4-level strength: L1 (planet in star of occupant, strongest), L2 (planet occupies), L3 (planet in star of owner), L4 (planet owns). First element is the strongest signification, not the occupied house."
 								}
@@ -6483,21 +6704,30 @@
 						},
 						"example": [
 							{
-								"planet": "Mercury",
+								"planet": "Jupiter",
 								"signifies": [
-									1,
-									3,
-									8,
-									9
+									11,
+									5,
+									8
 								]
 							},
 							{
-								"planet": "Saturn",
+								"planet": "Mercury",
 								"signifies": [
-									1,
-									4,
+									11,
 									5,
-									10
+									8,
+									2
+								]
+							},
+							{
+								"planet": "Moon",
+								"signifies": [
+									5,
+									3,
+									6,
+									7,
+									12
 								]
 							}
 						],
@@ -6561,12 +6791,12 @@
 					"startDatetime": {
 						"type": "string",
 						"example": "2026-02-03T00:00:00Z",
-						"description": "Start of the KP ruling planets interval range (ISO 8601)."
+						"description": "Start of the KP ruling planets interval range, echoed exactly as sent. Read as local time in the request timezone, as the request field is."
 					},
 					"endDatetime": {
 						"type": "string",
 						"example": "2026-02-03T01:00:00Z",
-						"description": "End of the KP ruling planets interval range (ISO 8601)."
+						"description": "End of the KP ruling planets interval range, echoed exactly as sent. Read as local time in the request timezone, as the request field is."
 					},
 					"intervalMinutes": {
 						"type": "number",
@@ -6612,17 +6842,17 @@
 								"date": {
 									"type": "string",
 									"example": "2026-02-03",
-									"description": "UTC date for this interval (YYYY-MM-DD)."
+									"description": "Date for this interval (YYYY-MM-DD), local time in the request timezone."
 								},
 								"time": {
 									"type": "string",
 									"example": "00:00",
-									"description": "UTC time for this interval (HH:MM, 24-hour)."
+									"description": "Time for this interval (HH:MM, 24-hour), local time in the request timezone."
 								},
 								"datetime": {
 									"type": "string",
-									"example": "2026-02-03T00:00:00.000Z",
-									"description": "Full ISO 8601 timestamp for this interval."
+									"example": "2026-02-03T00:00:00",
+									"description": "Full datetime for this interval (YYYY-MM-DDTHH:MM:SS, no offset suffix), local time in the request timezone."
 								},
 								"dayLord": {
 									"type": "string",
@@ -6641,7 +6871,7 @@
 								},
 								"moonSublord": {
 									"type": "string",
-									"example": "Moon",
+									"example": "Venus",
 									"description": "KP sublord of Moons exact position within the nakshatra subdivision (1 of 249)."
 								},
 								"moonSubSublord": {
@@ -6651,22 +6881,22 @@
 								},
 								"lagnaSignLord": {
 									"type": "string",
-									"example": "Jupiter",
+									"example": "Venus",
 									"description": "Lord of the Ascendant (Lagna) zodiac sign. Changes roughly every 2 hours as houses rotate."
 								},
 								"lagnaStarLord": {
 									"type": "string",
-									"example": "Sun",
+									"example": "Rahu",
 									"description": "Lord of the nakshatra where the Ascendant degree falls."
 								},
 								"lagnaSublord": {
 									"type": "string",
-									"example": "Venus",
+									"example": "Mercury",
 									"description": "KP sublord of the Ascendant degree. Changes every few minutes. key for birth time rectification."
 								},
 								"lagnaSubSublord": {
 									"type": "string",
-									"example": "Rahu",
+									"example": "Mercury",
 									"description": "KP sub-sublord of the Ascendant. Most granular level for pinpointing exact moments."
 								},
 								"rulingPlanets": {
@@ -6675,9 +6905,10 @@
 										"type": "string"
 									},
 									"example": [
-										"Sun",
-										"Jupiter",
+										"Rahu",
+										"Venus",
 										"Ketu",
+										"Sun",
 										"Moon"
 									],
 									"description": "Unique set of ruling planets derived from Day Lord, Moon Sign/Star Lords, and Lagna Sign/Star Lords. In KP astrology, events manifest when dasha/transit planets match these ruling planets."
@@ -6689,7 +6920,7 @@
 										"properties": {
 											"planet": {
 												"type": "string",
-												"example": "Jupiter",
+												"example": "Sun",
 												"description": "Ruling planet name."
 											},
 											"signifies": {
@@ -6698,8 +6929,9 @@
 													"type": "number"
 												},
 												"example": [
-													3,
-													1
+													10,
+													4,
+													11
 												],
 												"description": "Unique house numbers this planet signifies, ordered by strength. Uses 4-level KP hierarchy: Level 1 (strongest) planets in star of occupant, Level 2 occupants, Level 3 planets in star of owner, Level 4 owner."
 											}
@@ -7023,7 +7255,7 @@
 					},
 					"totalChanges": {
 						"type": "number",
-						"example": 42,
+						"example": 276,
 						"description": "Total Krishnamurti sublord transitions detected. The Moon, the fastest body, crosses about 9 sublords a day."
 					},
 					"changes": {
@@ -7033,47 +7265,47 @@
 							"properties": {
 								"date": {
 									"type": "string",
-									"example": "2025-01-15",
-									"description": "Date of the sublord boundary crossing (YYYY-MM-DD). Adjusted to requested timezone."
+									"example": "2025-01-01",
+									"description": "Date of the sublord boundary crossing (YYYY-MM-DD), local time in the request timezone (UTC when timezone is omitted)."
 								},
 								"time": {
 									"type": "string",
-									"example": "13:53",
-									"description": "Sublord transition time (HH:MM, 24-hour): the instant is found to the second and shown rounded to the nearest minute. Adjusted to requested timezone."
+									"example": "01:05",
+									"description": "Sublord transition time (HH:MM, 24-hour), local time in the request timezone (UTC when timezone is omitted): the instant is found to the second and shown rounded to the nearest minute."
 								},
 								"datetime": {
 									"type": "string",
-									"example": "2025-01-15T13:53:00",
-									"description": "Full datetime of the KP sublord change. Adjusted to requested timezone for prashna kundali timing."
+									"example": "2025-01-01T01:05:00",
+									"description": "Full datetime of the KP sublord change (YYYY-MM-DDTHH:MM:SS, no offset suffix), local time in the request timezone (UTC when timezone is omitted)."
 								},
 								"fromKp": {
 									"type": "number",
-									"example": 45,
+									"example": 185,
 									"description": "Previous KP number (1-249) in the Vimshottari-based zodiac subdivision the planet occupied."
 								},
 								"toKp": {
 									"type": "number",
-									"example": 46,
+									"example": 186,
 									"description": "New KP number (1-249) the planet enters. Each number maps to a unique star lord and sublord combination."
 								},
 								"fromSublord": {
 									"type": "string",
-									"example": "Mercury",
+									"example": "Sun",
 									"description": "KP sublord planet before transition. The sublord determines whether an event signified by the star lord will manifest."
 								},
 								"toSublord": {
 									"type": "string",
-									"example": "Ketu",
+									"example": "Moon",
 									"description": "New KP sublord planet after transition. A change in sublord shifts the houses signified by the tracked planet."
 								},
 								"fromNakshatraLord": {
 									"type": "string",
-									"example": "Mars",
+									"example": "Sun",
 									"description": "Nakshatra lord (star lord) before transition. Follows the Vimshottari dasha sequence of 9 planets."
 								},
 								"toNakshatraLord": {
 									"type": "string",
-									"example": "Mars",
+									"example": "Sun",
 									"description": "Nakshatra lord after transition. Changes only when the planet crosses a nakshatra boundary (every 13d20m)."
 								}
 							},
@@ -7204,22 +7436,22 @@
 								"date": {
 									"type": "string",
 									"example": "2025-01-14",
-									"description": "Date of the rasi ingress event (YYYY-MM-DD). Adjusted to requested timezone for local panchang use."
+									"description": "Date of the rasi ingress event (YYYY-MM-DD), local time in the request timezone (UTC when timezone is omitted)."
 								},
 								"time": {
 									"type": "string",
-									"example": "08:00",
-									"description": "Ingress time (HH:MM, 24-hour): the instant is found to the second and shown rounded to the nearest minute. Adjusted to requested timezone."
+									"example": "06:39",
+									"description": "Ingress time (HH:MM, 24-hour), local time in the request timezone (UTC when timezone is omitted): the instant is found to the second and shown rounded to the nearest minute."
 								},
 								"datetime": {
 									"type": "string",
-									"example": "2025-01-14T08:00:00",
-									"description": "Full rasi parivartan datetime. Adjusted to requested timezone for transit calendar integration."
+									"example": "2025-01-14T06:39:00",
+									"description": "Full rasi parivartan datetime (YYYY-MM-DDTHH:MM:SS, no offset suffix), local time in the request timezone (UTC when timezone is omitted)."
 								},
 								"fromSign": {
 									"type": "string",
 									"example": "Sagittarius",
-									"description": "Zodiac sign (rashi) the planet is leaving. One of 12 sidereal signs using KP ayanamsa."
+									"description": "Zodiac sign (rashi) the planet is leaving. One of 12 sidereal signs in the requested ayanamsa."
 								},
 								"fromSignLord": {
 									"type": "string",
@@ -7337,12 +7569,12 @@
 					"startDatetime": {
 						"type": "string",
 						"example": "2025-01-15T00:00:00Z",
-						"description": "Start of the KP ephemeris interval range (ISO 8601)."
+						"description": "Start of the KP ephemeris interval range, echoed exactly as sent. Read as local time in the request timezone, as the request field is."
 					},
 					"endDatetime": {
 						"type": "string",
 						"example": "2025-01-15T23:59:00Z",
-						"description": "End of the KP ephemeris interval range (ISO 8601)."
+						"description": "End of the KP ephemeris interval range, echoed exactly as sent. Read as local time in the request timezone, as the request field is."
 					},
 					"intervalMinutes": {
 						"type": "number",
@@ -7357,12 +7589,32 @@
 					"ayanamsa": {
 						"type": "string",
 						"example": "kp-newcomb",
-						"description": "Ayanamsa system used for this calculation. \"kp-newcomb\" = KP-Newcomb (dynamic), \"kp-old\" = Krishnamurti original (constant rate), \"lahiri\" = Lahiri/Chitrapaksha."
+						"description": "Ayanamsa system used for this calculation, echoing the ayanamsa request field: \"kp-newcomb\", \"kp-old\", \"lahiri\" or \"raman\". The same value as frame.ayanamsa."
 					},
 					"ayanamsaValue": {
 						"type": "number",
-						"example": 24.2223,
-						"description": "Ayanamsa value in degrees used for sidereal conversion. Verify this against your reference source to confirm correct ayanamsa is applied."
+						"example": 24.110667,
+						"description": "Ayanamsa value in degrees at startDatetime, the same value as frame.ayanamsaDegrees. Verify this against your reference source to confirm correct ayanamsa is applied."
+					},
+					"frame": {
+						"type": "object",
+						"properties": {
+							"ayanamsa": {
+								"type": "string",
+								"example": "lahiri",
+								"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+							},
+							"ayanamsaDegrees": {
+								"type": "number",
+								"example": 24.2247,
+								"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+							}
+						},
+						"required": [
+							"ayanamsa",
+							"ayanamsaDegrees"
+						],
+						"description": "The sidereal frame every longitude in this response was computed in, so a cached or forwarded payload is self describing. ayanamsaDegrees is read at startDatetime; each interval resolves the same named frame at its own instant, which moves by about 50 arcseconds a year."
 					},
 					"intervals": {
 						"type": "array",
@@ -7372,17 +7624,17 @@
 								"date": {
 									"type": "string",
 									"example": "2025-01-15",
-									"description": "Date for this data point (YYYY-MM-DD). Adjusted to requested timezone."
+									"description": "Date for this data point (YYYY-MM-DD), local time in the request timezone."
 								},
 								"time": {
 									"type": "string",
 									"example": "00:00",
-									"description": "Time for this data point (HH:MM). Adjusted to requested timezone."
+									"description": "Time for this data point (HH:MM, 24-hour), local time in the request timezone."
 								},
 								"datetime": {
 									"type": "string",
 									"example": "2025-01-15T00:00:00",
-									"description": "Full datetime for this data point. Adjusted to requested timezone."
+									"description": "Full datetime for this data point (YYYY-MM-DDTHH:MM:SS, no offset suffix), local time in the request timezone."
 								},
 								"planets": {
 									"type": "object",
@@ -7391,12 +7643,12 @@
 										"properties": {
 											"longitude": {
 												"type": "number",
-												"example": 270.5432,
-												"description": "Sidereal longitude in degrees (0-360) using KP ayanamsa. The primary coordinate for all KP sublord lookups."
+												"example": 270.7359,
+												"description": "Sidereal longitude in degrees (0-360), in the ayanamsa reported by frame. The primary coordinate for all KP sublord lookups."
 											},
 											"degreeInSign": {
 												"type": "number",
-												"example": 0.5432,
+												"example": 0.7359,
 												"description": "Degree within the current rashi (0-30). Useful for gauging how far into a sign the planet has progressed."
 											},
 											"sign": {
@@ -7411,27 +7663,27 @@
 											},
 											"nakshatra": {
 												"type": "string",
-												"example": "Shravana",
+												"example": "Uttara Ashadha",
 												"description": "Nakshatra (lunar mansion) the planet occupies. One of 27 Vedic nakshatras spanning 13 degrees 20 minutes each."
 											},
 											"nakshatraLord": {
 												"type": "string",
-												"example": "Moon",
+												"example": "Sun",
 												"description": "Star lord (nakshatra ruler) from Vimshottari dasha sequence. Determines the nature of results this planet delivers. Its occupied and owned houses become L1 and L3 significations."
 											},
 											"sublord": {
 												"type": "string",
-												"example": "Venus",
+												"example": "Rahu",
 												"description": "KP sublord within the 249-part zodiac division. The deciding factor in KP predictions. An event manifests only if the sublord signifies the relevant house."
 											},
 											"subSublord": {
 												"type": "string",
-												"example": "Jupiter",
+												"example": "Venus",
 												"description": "KP sub-sublord (SSL). Third level of Vimshottari subdivision (2,241 divisions). Refines timing within the sublord period for precise event prediction."
 											},
 											"kpNumber": {
 												"type": "number",
-												"example": 154,
+												"example": 189,
 												"description": "KP number (1-249) identifying the exact Vimshottari subdivision. Each number maps to a unique star lord and sublord combination."
 											},
 											"isRetrograde": {
@@ -7453,30 +7705,30 @@
 											"isRetrograde"
 										],
 										"example": {
-											"longitude": 270.7362,
-											"degreeInSign": 0.7362,
+											"longitude": 270.7359,
+											"degreeInSign": 0.7359,
 											"sign": "Capricorn",
 											"signLord": "Saturn",
 											"nakshatra": "Uttara Ashadha",
 											"nakshatraLord": "Sun",
 											"sublord": "Rahu",
 											"subSublord": "Venus",
-											"kpNumber": 188,
+											"kpNumber": 189,
 											"isRetrograde": false
 										},
 										"description": "The full KP hierarchy for one planet at this timestamp: sidereal longitude and rashi, sign lord, star lord, sublord and sub-sublord, and the 1 to 249 KP number that names the subdivision."
 									},
 									"example": {
 										"Sun": {
-											"longitude": 270.7362,
-											"degreeInSign": 0.7362,
+											"longitude": 270.7359,
+											"degreeInSign": 0.7359,
 											"sign": "Capricorn",
 											"signLord": "Saturn",
 											"nakshatra": "Uttara Ashadha",
 											"nakshatraLord": "Sun",
 											"sublord": "Rahu",
 											"subSublord": "Venus",
-											"kpNumber": 188,
+											"kpNumber": 189,
 											"isRetrograde": false
 										}
 									},
@@ -7500,6 +7752,7 @@
 					"totalIntervals",
 					"ayanamsa",
 					"ayanamsaValue",
+					"frame",
 					"intervals"
 				]
 			},
@@ -7605,21 +7858,41 @@
 					},
 					"ayanamsaDegrees": {
 						"type": "number",
-						"example": 24.2247,
-						"description": "Degrees subtracted from every tropical longitude to produce this chart. Compare it against your reference software before treating a placement difference as a disagreement."
+						"example": 24.1282,
+						"description": "Degrees subtracted from every tropical longitude to produce this chart, the same value as frame.ayanamsaDegrees. Compare it against your reference software before treating a placement difference as a disagreement."
+					},
+					"frame": {
+						"type": "object",
+						"properties": {
+							"ayanamsa": {
+								"type": "string",
+								"example": "lahiri",
+								"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+							},
+							"ayanamsaDegrees": {
+								"type": "number",
+								"example": 24.2247,
+								"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+							}
+						},
+						"required": [
+							"ayanamsa",
+							"ayanamsaDegrees"
+						],
+						"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
 					},
 					"ascendant": {
 						"type": "object",
 						"properties": {
 							"longitude": {
 								"type": "number",
-								"example": 154,
-								"description": "Sidereal longitude of the horary Ascendant, taken as the MIDPOINT of the sub division the number names."
+								"example": 154.0556,
+								"description": "Sidereal longitude of the horary Ascendant in the ayanamsa reported by frame, taken as the MIDPOINT of the sub division the number names."
 							},
 							"degreeInSign": {
 								"type": "number",
-								"example": 4,
-								"description": "Degrees into the sign, 0 to 30, which is what a chart displays."
+								"example": 4.0556,
+								"description": "Degree within the zodiac sign (0-29.999)."
 							},
 							"sign": {
 								"type": "string",
@@ -7684,38 +7957,44 @@
 								},
 								"longitude": {
 									"type": "number",
-									"example": 210.44,
-									"description": "Sidereal longitude of the cusp."
+									"example": 304.6012,
+									"description": "Sidereal longitude of the cusp, in the ayanamsa reported by frame."
+								},
+								"degree": {
+									"type": "number",
+									"example": 4.6012,
+									"description": "Degree within the zodiac sign (0-29.999)."
 								},
 								"sign": {
 									"type": "string",
-									"example": "Virgo",
+									"example": "Aquarius",
 									"description": "Zodiac sign (rashi) of this point."
 								},
 								"star": {
 									"type": "string",
-									"example": "Uttara Phalguni",
+									"example": "Dhanishta",
 									"description": "Nakshatra (star) this point falls in."
 								},
 								"starLord": {
 									"type": "string",
-									"example": "Sun",
+									"example": "Mars",
 									"description": "Nakshatra lord (star lord), the second level of the KP hierarchy."
 								},
 								"subLord": {
 									"type": "string",
-									"example": "Saturn",
+									"example": "Venus",
 									"description": "Sub lord, the decisive level in KP. A cusp sub lord is what answers the question: it is read for whether the matter is promised, before any timing is attempted."
 								},
 								"kpNumber": {
 									"type": "integer",
-									"example": 108,
+									"example": 210,
 									"description": "KP horary number 1 to 249 of the sub division holding this point. Matches the standard published KP table."
 								}
 							},
 							"required": [
 								"house",
 								"longitude",
+								"degree",
 								"sign",
 								"star",
 								"starLord",
@@ -7738,19 +8017,24 @@
 								},
 								"longitude": {
 									"type": "number",
-									"example": 95.31,
-									"description": "Sidereal longitude at the moment of the question."
+									"example": 80.9717,
+									"description": "Sidereal longitude at the moment of the question, in the ayanamsa reported by frame."
+								},
+								"degree": {
+									"type": "number",
+									"example": 20.9717,
+									"description": "Degree within the zodiac sign (0-29.999)."
 								},
 								"house": {
 									"type": "integer",
 									"minimum": 1,
 									"maximum": 12,
-									"example": 11,
+									"example": 10,
 									"description": "Placidus house the graha occupies in this horary chart, counted against the cusps above rather than by whole sign."
 								},
 								"isRetrograde": {
 									"type": "boolean",
-									"example": false,
+									"example": true,
 									"description": "Retrograde motion flag."
 								},
 								"subSubLord": {
@@ -7760,33 +8044,34 @@
 								},
 								"sign": {
 									"type": "string",
-									"example": "Virgo",
+									"example": "Gemini",
 									"description": "Zodiac sign (rashi) of this point."
 								},
 								"star": {
 									"type": "string",
-									"example": "Uttara Phalguni",
+									"example": "Punarvasu",
 									"description": "Nakshatra (star) this point falls in."
 								},
 								"starLord": {
 									"type": "string",
-									"example": "Sun",
+									"example": "Jupiter",
 									"description": "Nakshatra lord (star lord), the second level of the KP hierarchy."
 								},
 								"subLord": {
 									"type": "string",
-									"example": "Saturn",
+									"example": "Jupiter",
 									"description": "Sub lord, the decisive level in KP. A cusp sub lord is what answers the question: it is read for whether the matter is promised, before any timing is attempted."
 								},
 								"kpNumber": {
 									"type": "integer",
-									"example": 108,
+									"example": 56,
 									"description": "KP horary number 1 to 249 of the sub division holding this point. Matches the standard published KP table."
 								}
 							},
 							"required": [
 								"planet",
 								"longitude",
+								"degree",
 								"house",
 								"isRetrograde",
 								"subSubLord",
@@ -8050,6 +8335,7 @@
 					"questionTime",
 					"ayanamsaType",
 					"ayanamsaDegrees",
+					"frame",
 					"ascendant",
 					"cusps",
 					"planets",
@@ -8176,7 +8462,27 @@
 					"ayanamsaDegrees": {
 						"type": "number",
 						"example": 23.6267,
-						"description": "Degrees subtracted from the tropical longitudes, resolved at the birth date. One frame for the whole reading: cusps, significators, Vimshottari balance, ruling planets and Moon windows alike."
+						"description": "Degrees subtracted from the tropical longitudes, resolved at the birth date. One frame for the whole reading: cusps, significators, Vimshottari balance, ruling planets and Moon windows alike. The same value as frame.ayanamsaDegrees."
+					},
+					"frame": {
+						"type": "object",
+						"properties": {
+							"ayanamsa": {
+								"type": "string",
+								"example": "lahiri",
+								"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+							},
+							"ayanamsaDegrees": {
+								"type": "number",
+								"example": 24.2247,
+								"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+							}
+						},
+						"required": [
+							"ayanamsa",
+							"ayanamsaDegrees"
+						],
+						"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
 					},
 					"houses": {
 						"type": "object",
@@ -8835,6 +9141,7 @@
 					"date",
 					"readingAt",
 					"ayanamsaDegrees",
+					"frame",
 					"houses",
 					"significators",
 					"layers",
@@ -9325,7 +9632,7 @@
 								},
 								"longitude": {
 									"type": "number",
-									"description": "Sidereal longitude in degrees (0 to 360). Used for house placement and aspect analysis.",
+									"description": "Sidereal longitude in degrees (0 to 360), in the frame reported by `frame`. Used for house placement and aspect analysis.",
 									"example": 168.13
 								},
 								"rashi": {
@@ -9333,9 +9640,14 @@
 									"description": "Zodiac sign (rashi) the upagraha occupies. One of 12 Vedic rashis from Aries to Pisces.",
 									"example": "Virgo"
 								},
+								"degreeInRashi": {
+									"type": "number",
+									"description": "Degree within the rashi (0-29.999).",
+									"example": 18.13
+								},
 								"degreeInSign": {
 									"type": "number",
-									"description": "Degree position within the occupied rashi (0 to 30).",
+									"description": "Degree position within the occupied rashi (0 to 30). Same value as degreeInRashi.",
 									"example": 18.13
 								},
 								"nakshatra": {
@@ -9358,6 +9670,7 @@
 								"name",
 								"longitude",
 								"rashi",
+								"degreeInRashi",
 								"degreeInSign",
 								"nakshatra",
 								"nakshatraIndex",
@@ -9379,7 +9692,7 @@
 								},
 								"longitude": {
 									"type": "number",
-									"description": "Sidereal longitude in degrees (0 to 360). Used for house placement and aspect analysis.",
+									"description": "Sidereal longitude in degrees (0 to 360), in the frame reported by `frame`. Used for house placement and aspect analysis.",
 									"example": 168.13
 								},
 								"rashi": {
@@ -9387,9 +9700,14 @@
 									"description": "Zodiac sign (rashi) the upagraha occupies. One of 12 Vedic rashis from Aries to Pisces.",
 									"example": "Virgo"
 								},
+								"degreeInRashi": {
+									"type": "number",
+									"description": "Degree within the rashi (0-29.999).",
+									"example": 18.13
+								},
 								"degreeInSign": {
 									"type": "number",
-									"description": "Degree position within the occupied rashi (0 to 30).",
+									"description": "Degree position within the occupied rashi (0 to 30). Same value as degreeInRashi.",
 									"example": 18.13
 								},
 								"nakshatra": {
@@ -9412,6 +9730,7 @@
 								"name",
 								"longitude",
 								"rashi",
+								"degreeInRashi",
 								"degreeInSign",
 								"nakshatra",
 								"nakshatraIndex",
@@ -10826,12 +11145,12 @@
 					},
 					"ascendant": {
 						"type": "number",
-						"description": "Sidereal Lahiri Ascendant in degrees. The madhya of bhava 1.",
+						"description": "Sidereal Ascendant in degrees, in the frame reported by `frame`. The madhya of bhava 1.",
 						"example": 196.4541
 					},
 					"midheaven": {
 						"type": "number",
-						"description": "Sidereal Lahiri Midheaven in degrees. The madhya of bhava 10.",
+						"description": "Sidereal Midheaven in degrees, in the frame reported by `frame`. The madhya of bhava 10.",
 						"example": 106.9045
 					},
 					"bhavas": {
@@ -10905,7 +11224,7 @@
 								},
 								"longitude": {
 									"type": "number",
-									"description": "Sidereal Lahiri longitude in degrees.",
+									"description": "Sidereal longitude in degrees (0-360), in the frame reported by `frame`.",
 									"example": 35.9692
 								},
 								"rashi": {
@@ -10913,9 +11232,14 @@
 									"description": "Zodiac sign the graha occupies. Identical to the Rashi (D1) chart.",
 									"example": "Taurus"
 								},
+								"degreeInRashi": {
+									"type": "number",
+									"description": "Degree within the rashi (0-29.999).",
+									"example": 5.9692
+								},
 								"bhava": {
 									"type": "number",
-									"description": "Bhava the graha falls in under the unequal Sripati cusps. This is the Bhav Chalit placement and the reason the chart exists.",
+									"description": "Chalit house 1-12: the bhava the graha falls in under the unequal Sripati cusps, the same numbering as house on bhavas. This is the Bhav Chalit placement and the reason the chart exists; it can differ from rashiHouse, the whole-sign house the birth chart reports.",
 									"example": 5
 								},
 								"rashiHouse": {
@@ -10933,6 +11257,7 @@
 								"graha",
 								"longitude",
 								"rashi",
+								"degreeInRashi",
 								"bhava",
 								"rashiHouse",
 								"moved"
@@ -13355,7 +13680,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "Monthly Ephemeris - Daily sidereal planetary positions for a month",
-				"description": "Get daily sidereal ecliptic positions for all 9 Vedic planets (Navagraha) for an entire month. Returns longitude, zodiac sign, degree within sign, and retrograde status for each planet on each day. Calculated at noon UTC. Omit year and month to get the month in progress, so a published ephemeris page stays current without a redeploy. Essential for ephemeris generation, transit tracking, and planetary movement visualization. Monthly planetary ephemeris API, sidereal position table, daily graha gochara positions, ecliptic longitude calculator. Rahu and Ketu are the mean lunar node, referred to the true equinox of date, with Ketu exactly opposite Rahu.",
+				"description": "Get daily ecliptic positions for all 9 Vedic planets (Navagraha) for an entire month, sidereal (Lahiri) by default or tropical through coordinateSystem. Returns longitude, zodiac sign, degree within sign, and retrograde status for each planet on each day. Calculated at noon UTC. Omit year and month to get the month in progress, so a published ephemeris page stays current without a redeploy. Essential for ephemeris generation, transit tracking, and planetary movement visualization. Monthly planetary ephemeris API, sidereal position table, daily graha gochara positions, ecliptic longitude calculator. Rahu and Ketu are the mean lunar node, referred to the true equinox of date, with Ketu exactly opposite Rahu.",
 				"security": [
 					{
 						"apiKey": []
@@ -13430,6 +13755,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at noon UTC on the first day of the month; each day subtracts Lahiri read at its own noon, which moves about 4 arcseconds across a month. Subtract it back to recover the tropical positions."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The zodiac frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"year": {
 											"type": "number",
 											"example": 2026,
@@ -13463,12 +13808,12 @@
 																"planetLocalized": {
 																	"type": "string",
 																	"example": "Marte",
-																	"description": "Planet name in the requested language, for display. Present only when lang is set to a language other than English, since in English it would repeat planet exactly. Rahu and Ketu are rendered as the lunar nodes they are, so Spanish returns Nodo Norte and Nodo Sur while Hindi returns their Sanskrit names."
+																	"description": "Planet name in the requested language, for display. Present only when lang is set to a language other than English, since in English it would repeat planet exactly. Rahu and Ketu keep their Jyotish names, written in the script of the language, so Spanish returns Rahu and Ketu while Hindi returns राहु and केतु."
 																},
 																"longitude": {
 																	"type": "number",
 																	"example": 285.6732,
-																	"description": "Sidereal ecliptic longitude in degrees (0-360) using Lahiri ayanamsa."
+																	"description": "Ecliptic longitude in degrees (0-360), in the frame reported by `frame`: Lahiri sidereal by default, tropical when coordinateSystem is tropical."
 																},
 																"sign": {
 																	"type": "string",
@@ -13499,7 +13844,7 @@
 																"isRetrograde"
 															]
 														},
-														"description": "Sidereal positions of all 9 Vedic planets on this date at noon UTC."
+														"description": "Positions of all 9 Vedic planets on this date at noon UTC, in the frame reported by `frame`."
 													}
 												},
 												"required": [
@@ -13511,6 +13856,7 @@
 										}
 									},
 									"required": [
+										"frame",
 										"year",
 										"month",
 										"days"
@@ -14007,6 +14353,26 @@
 											"example": "lahiri",
 											"description": "Ayanamsa system used, echoing the request field. One of \"lahiri\", \"kp-newcomb\", \"kp-old\" or \"custom\". Echoed so a client can confirm which frame produced these dates without re-deriving it. When it reads \"custom\" the ayanamsa field above carries the exact value you supplied."
 										},
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"mahadasha": {
 											"type": "object",
 											"properties": {
@@ -14059,7 +14425,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -14275,7 +14641,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -14509,7 +14875,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -14761,7 +15127,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -15031,7 +15397,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -15494,6 +15860,7 @@
 										"moonLongitude",
 										"ayanamsa",
 										"ayanamsaType",
+										"frame",
 										"mahadasha",
 										"antardasha",
 										"pratyantardasha",
@@ -15984,6 +16351,26 @@
 											"example": "lahiri",
 											"description": "Ayanamsa system used, echoing the request field. One of \"lahiri\", \"kp-newcomb\", \"kp-old\" or \"custom\". Echoed so a client can confirm which frame produced these dates without re-deriving it. When it reads \"custom\" the ayanamsa field above carries the exact value you supplied."
 										},
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"birthDashaBalance": {
 											"type": "object",
 											"properties": {
@@ -16070,7 +16457,7 @@
 																"minimum": 1,
 																"maximum": 12,
 																"example": 11,
-																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 															},
 															"starLord": {
 																"type": "string",
@@ -16249,6 +16636,7 @@
 										"moonLongitude",
 										"ayanamsa",
 										"ayanamsaType",
+										"frame",
 										"birthDashaBalance",
 										"mahadashas",
 										"totalYears"
@@ -16741,6 +17129,26 @@
 											"example": "lahiri",
 											"description": "Ayanamsa system used, echoing the request field. One of \"lahiri\", \"kp-newcomb\", \"kp-old\" or \"custom\". Echoed so a client can confirm which frame produced these dates without re-deriving it. When it reads \"custom\" the ayanamsa field above carries the exact value you supplied."
 										},
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"mahadashaPeriod": {
 											"type": "object",
 											"properties": {
@@ -16793,7 +17201,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -17011,7 +17419,7 @@
 																"minimum": 1,
 																"maximum": 12,
 																"example": 11,
-																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 															},
 															"starLord": {
 																"type": "string",
@@ -17203,6 +17611,7 @@
 										"moonLongitude",
 										"ayanamsa",
 										"ayanamsaType",
+										"frame",
 										"mahadashaPeriod",
 										"antardashas"
 									]
@@ -17732,6 +18141,26 @@
 											"example": "lahiri",
 											"description": "Ayanamsa system used, echoing the request field. One of \"lahiri\", \"kp-newcomb\", \"kp-old\" or \"custom\". Echoed so a client can confirm which frame produced these dates without re-deriving it. When it reads \"custom\" the ayanamsa field above carries the exact value you supplied."
 										},
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"antardashaPeriod": {
 											"type": "object",
 											"properties": {
@@ -17784,7 +18213,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -18020,7 +18449,7 @@
 																"minimum": 1,
 																"maximum": 12,
 																"example": 11,
-																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 															},
 															"starLord": {
 																"type": "string",
@@ -18231,6 +18660,7 @@
 										"moonLongitude",
 										"ayanamsa",
 										"ayanamsaType",
+										"frame",
 										"antardashaPeriod",
 										"pratyantardashas"
 									]
@@ -18798,6 +19228,26 @@
 											"example": "lahiri",
 											"description": "Ayanamsa system used, echoing the request field. One of \"lahiri\", \"kp-newcomb\", \"kp-old\" or \"custom\". Echoed so a client can confirm which frame produced these dates without re-deriving it. When it reads \"custom\" the ayanamsa field above carries the exact value you supplied."
 										},
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"pratyantardashaPeriod": {
 											"type": "object",
 											"properties": {
@@ -18850,7 +19300,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -19104,7 +19554,7 @@
 																"minimum": 1,
 																"maximum": 12,
 																"example": 11,
-																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 															},
 															"starLord": {
 																"type": "string",
@@ -19334,6 +19784,7 @@
 										"moonLongitude",
 										"ayanamsa",
 										"ayanamsaType",
+										"frame",
 										"pratyantardashaPeriod",
 										"sookshmaDashas"
 									]
@@ -19939,6 +20390,26 @@
 											"example": "lahiri",
 											"description": "Ayanamsa system used, echoing the request field. One of \"lahiri\", \"kp-newcomb\", \"kp-old\" or \"custom\". Echoed so a client can confirm which frame produced these dates without re-deriving it. When it reads \"custom\" the ayanamsa field above carries the exact value you supplied."
 										},
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The sidereal frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"sookshmaPeriod": {
 											"type": "object",
 											"properties": {
@@ -19991,7 +20462,7 @@
 															"minimum": 1,
 															"maximum": 12,
 															"example": 11,
-															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+															"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 														},
 														"starLord": {
 															"type": "string",
@@ -20263,7 +20734,7 @@
 																"minimum": 1,
 																"maximum": 12,
 																"example": 11,
-																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at."
+																"description": "House 1-12 this lord occupies in the Placidus birth chart. Its own Level 2 signification, repeated here because the occupied house is the first thing a KP reading looks at. A Placidus house, so it can differ from the whole-sign house POST /birth-chart reports for the same graha."
 															},
 															"starLord": {
 																"type": "string",
@@ -20512,6 +20983,7 @@
 										"moonLongitude",
 										"ayanamsa",
 										"ayanamsaType",
+										"frame",
 										"sookshmaPeriod",
 										"pranaDashas"
 									]
@@ -21315,6 +21787,11 @@
 														"example": "Leo",
 														"description": "Rashi this graha is transiting on the day being read. Always English."
 													},
+													"degree": {
+														"type": "number",
+														"example": 24.4294,
+														"description": "Degree within the zodiac sign (0-29.999)."
+													},
 													"longitude": {
 														"type": "number",
 														"example": 144.4294,
@@ -21514,6 +21991,7 @@
 												"required": [
 													"graha",
 													"sign",
+													"degree",
 													"longitude",
 													"houseFromMoon",
 													"timescale",
@@ -30522,6 +31000,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at the chart time. Subtract it back to recover the tropical positions."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The zodiac frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"datetime": {
 											"type": "string",
 											"description": "Chart time the aspects were calculated for, echoed back as the local wall clock of the request (ISO 8601, no offset). This is the `date` and `time` you sent, NOT a UTC instant: hold them fixed and vary `timezone` and every longitude moves while this field does not. Combine it with the `timezone` you sent to recover the absolute moment.",
@@ -30540,21 +31038,27 @@
 													"longitude": {
 														"type": "number",
 														"example": 285.67,
-														"description": "Sidereal longitude in degrees (0-360)."
+														"description": "Longitude in degrees (0-360), in the frame reported by `frame`."
 													},
 													"sign": {
 														"type": "string",
 														"example": "Capricorn",
 														"description": "Vedic zodiac sign (rashi) the planet occupies."
+													},
+													"degree": {
+														"type": "number",
+														"example": 15.67,
+														"description": "Degree within the zodiac sign (0-29.999)."
 													}
 												},
 												"required": [
 													"name",
 													"longitude",
-													"sign"
+													"sign",
+													"degree"
 												]
 											},
-											"description": "Sidereal positions of all 9 planets at the given time."
+											"description": "Positions of all 9 planets at the given time, in the frame reported by `frame`."
 										},
 										"aspects": {
 											"type": "array",
@@ -30685,6 +31189,7 @@
 										}
 									},
 									"required": [
+										"frame",
 										"datetime",
 										"planets",
 										"aspects",
@@ -30935,7 +31440,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "Monthly Planetary Aspects - Major and minor aspect events for a month",
-				"description": "Calculate all planetary aspect events (excluding Moon) for a given month. Detects 22 aspect types. 5 major (conjunction, opposition, trine, square, sextile) and 17 minor (vigintile, semi-sextile, undecile, semi-quintile, novile, semi-square, septile, quintile, binovile, centile, biseptile, tredecile, sesqui-square, bi-quintile, quincunx, triseptile, quadranovile). Returns exact date and time of closest approach using ternary search refinement. Uses degree-based aspect methodology on sidereal positions (Lahiri ayanamsa). Omit year and month to get the month in progress, so a published aspect calendar stays current without a redeploy. For Moon-specific aspects, use the /aspects/lunar endpoint. Essential for transit timing, muhurta selection, and monthly astrological forecasting. Monthly planetary aspects API, graha drishti calendar, mutual aspect ephemeris, minor aspects.",
+				"description": "Calculate all planetary aspect events (excluding Moon) for a given month. Detects 22 aspect types. 5 major (conjunction, opposition, trine, square, sextile) and 17 minor (vigintile, semi-sextile, undecile, semi-quintile, novile, semi-square, septile, quintile, binovile, centile, biseptile, tredecile, sesqui-square, bi-quintile, quincunx, triseptile, quadranovile). Returns exact date and time of closest approach using ternary search refinement. Uses degree-based aspect methodology on sidereal positions (Lahiri ayanamsa) by default, tropical through coordinateSystem. Omit year and month to get the month in progress, so a published aspect calendar stays current without a redeploy. For Moon-specific aspects, use the /aspects/lunar endpoint. Essential for transit timing, muhurta selection, and monthly astrological forecasting. Monthly planetary aspects API, graha drishti calendar, mutual aspect ephemeris, minor aspects.",
 				"security": [
 					{
 						"apiKey": []
@@ -31025,6 +31530,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at the start of the month (day 1, 00:00 UTC); each event subtracts Lahiri read at its own instant, which moves about 4 arcseconds across a month. Subtract it back to recover the tropical positions."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The zodiac frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"year": {
 											"type": "number",
 											"example": 2026,
@@ -31098,12 +31623,12 @@
 													"planet1Longitude": {
 														"type": "number",
 														"example": 285.67,
-														"description": "Sidereal longitude of the first planet at time of aspect (Lahiri ayanamsa)."
+														"description": "Longitude of the first planet at the time of aspect, in degrees (0-360), in the frame reported by `frame`."
 													},
 													"planet2Longitude": {
 														"type": "number",
 														"example": 285.22,
-														"description": "Sidereal longitude of the second planet at time of aspect."
+														"description": "Longitude of the second planet at the time of aspect, in degrees (0-360), in the frame reported by `frame`."
 													}
 												},
 												"required": [
@@ -31123,6 +31648,7 @@
 										}
 									},
 									"required": [
+										"frame",
 										"year",
 										"month",
 										"timezone",
@@ -31462,6 +31988,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at the start of the month (day 1, 00:00 UTC); each event subtracts Lahiri read at its own instant, which moves about 4 arcseconds across a month. Subtract it back to recover the tropical positions."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The zodiac frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"year": {
 											"type": "number",
 											"example": 2026,
@@ -31525,12 +32071,12 @@
 													"moonLongitude": {
 														"type": "number",
 														"example": 154.82,
-														"description": "Sidereal longitude of the Moon at the time of aspect (Lahiri ayanamsa)."
+														"description": "Longitude of the Moon at the time of aspect, in degrees (0-360), in the frame reported by `frame`."
 													},
 													"planetLongitude": {
 														"type": "number",
 														"example": 274.67,
-														"description": "Sidereal longitude of the aspected planet at the time of aspect."
+														"description": "Longitude of the aspected planet at the time of aspect, in degrees (0-360), in the frame reported by `frame`."
 													}
 												},
 												"required": [
@@ -31549,6 +32095,7 @@
 										}
 									},
 									"required": [
+										"frame",
 										"year",
 										"month",
 										"timezone",
@@ -31899,12 +32446,12 @@
 												"ayanamsa": {
 													"type": "string",
 													"example": "lahiri",
-													"description": "Sidereal frame this chart was cast in, echoing the ayanamsa request field. \"lahiri\" when the field was omitted."
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
 												},
 												"ayanamsaDegrees": {
 													"type": "number",
 													"example": 24.2247,
-													"description": "Degrees actually subtracted from every tropical longitude to produce this chart, read at the birth instant. Subtract it back to recover the tropical positions, or compare it against your reference software to confirm you are in the same frame before chasing a placement difference."
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at the birth instant; the transit positions use the same named frame resolved at their own instant. Subtract it back to recover the tropical positions."
 												}
 											},
 											"required": [
@@ -31936,12 +32483,17 @@
 													"longitude": {
 														"type": "number",
 														"example": 102.34,
-														"description": "Sidereal longitude in degrees (0-360) using Lahiri ayanamsa."
+														"description": "Natal longitude in degrees (0-360), in the frame reported by `frame`."
 													},
 													"sign": {
 														"type": "string",
 														"example": "Cancer",
 														"description": "Vedic zodiac sign (rashi) the planet occupies in the birth chart."
+													},
+													"degree": {
+														"type": "number",
+														"example": 12.34,
+														"description": "Degree within the zodiac sign (0-29.999)."
 													},
 													"house": {
 														"type": "number",
@@ -31953,6 +32505,7 @@
 													"name",
 													"longitude",
 													"sign",
+													"degree",
 													"house"
 												]
 											},
@@ -31971,12 +32524,17 @@
 													"longitude": {
 														"type": "number",
 														"example": 340.15,
-														"description": "Current sidereal longitude of the transiting planet."
+														"description": "Longitude of the transiting planet at the transit datetime, in degrees (0-360), in the frame reported by `frame`."
 													},
 													"sign": {
 														"type": "string",
 														"example": "Pisces",
 														"description": "Current zodiac sign of the transiting planet."
+													},
+													"degree": {
+														"type": "number",
+														"example": 10.15,
+														"description": "Degree within the zodiac sign (0-29.999)."
 													},
 													"natalHouse": {
 														"type": "number",
@@ -32117,6 +32675,7 @@
 													"name",
 													"longitude",
 													"sign",
+													"degree",
 													"natalHouse",
 													"houseFromMoon",
 													"aspectsToNatal",
@@ -32526,6 +33085,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at the start of the month (day 1, 00:00 UTC), the instant of startingPositions; each sign change is found in Lahiri read at its own instant. Subtract it back to recover the tropical positions."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The zodiac frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"year": {
 											"type": "number",
 											"example": 2026,
@@ -32566,15 +33145,21 @@
 														"example": "Capricornio",
 														"description": "Zodiac sign name in the requested language, for display. Present only when lang is set to a language other than English."
 													},
+													"degree": {
+														"type": "number",
+														"example": 16.45,
+														"description": "Degree within the zodiac sign at the start of the month (0-29.999)."
+													},
 													"longitude": {
 														"type": "number",
 														"example": 286.45,
-														"description": "Sidereal longitude at the start of the month."
+														"description": "Longitude at the start of the month in degrees (0-360), in the frame reported by `frame`."
 													}
 												},
 												"required": [
 													"planet",
 													"sign",
+													"degree",
 													"longitude"
 												]
 											},
@@ -32650,6 +33235,7 @@
 										}
 									},
 									"required": [
+										"frame",
 										"year",
 										"month",
 										"timezone",
@@ -33820,6 +34406,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"frame": {
+											"type": "object",
+											"properties": {
+												"ayanamsa": {
+													"type": "string",
+													"example": "lahiri",
+													"description": "Zodiac frame of every longitude and sign in this response, echoing the coordinateSystem request field: \"lahiri\" for sidereal (the default), \"tropical\" for tropical."
+												},
+												"ayanamsaDegrees": {
+													"type": "number",
+													"example": 24.2247,
+													"description": "Degrees subtracted from every tropical longitude in this response, 0 under tropical. Under sidereal it is Lahiri read at 00:00 UTC on 1 January of the year; each crossing subtracts Lahiri read at its own instant, which moves about 50 arcseconds across a year. Subtract it back to recover the tropical positions."
+												}
+											},
+											"required": [
+												"ayanamsa",
+												"ayanamsaDegrees"
+											],
+											"description": "The zodiac frame this response was computed in, so a cached or forwarded payload is self describing."
+										},
 										"year": {
 											"type": "number",
 											"example": 2026,
@@ -33872,7 +34478,7 @@
 													"longitude": {
 														"type": "number",
 														"example": 345.67,
-														"description": "Longitude of the planet at the moment of crossing, in the requested coordinateSystem: sidereal (Lahiri ayanamsa) by default, tropical when asked."
+														"description": "Longitude of the planet at the moment of crossing, in degrees (0-360), in the frame reported by `frame`: sidereal (Lahiri ayanamsa) by default, tropical when coordinateSystem asks for it."
 													},
 													"sign": {
 														"type": "string",
@@ -33883,6 +34489,11 @@
 														"type": "string",
 														"example": "Piscis",
 														"description": "Zodiac sign name in the requested language, for display. Present only when lang is set to a language other than English, since in English it would repeat sign exactly."
+													},
+													"degree": {
+														"type": "number",
+														"example": 15.67,
+														"description": "Degree within the zodiac sign at the crossing (0-29.999)."
 													}
 												},
 												"required": [
@@ -33892,13 +34503,15 @@
 													"datetime",
 													"direction",
 													"longitude",
-													"sign"
+													"sign",
+													"degree"
 												]
 											},
 											"description": "All ecliptic crossing events for visible planets during the year, sorted chronologically."
 										}
 									},
 									"required": [
+										"frame",
 										"year",
 										"timezone",
 										"events"

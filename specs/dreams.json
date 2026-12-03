@@ -372,7 +372,7 @@
 											"items": {
 												"$ref": "#/components/schemas/BasicDreamSymbol"
 											},
-											"description": "Dream symbols for the current page, in alphabetical order by name. With q, symbols whose name starts with the query come first, then names containing it, then symbols whose meaning mentions it, each group alphabetical. Use /symbols/{id} to get full interpretation."
+											"description": "Dream symbols for the current page, in alphabetical order by name. With q, the best matches come first: a name equal to the query, then names starting with it, then names containing its words, then symbols whose meaning mentions them, ties alphabetical. Typos and run-together words are forgiven. Use /symbols/{id} to get full interpretation."
 										}
 									},
 									"required": [

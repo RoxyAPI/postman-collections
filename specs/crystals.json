@@ -1850,10 +1850,10 @@
 							"minLength": 2,
 							"maxLength": 50,
 							"example": "love",
-							"description": "Search query (2-50 characters). Matches against crystal names, keywords, descriptions, and meaning fields. Case-insensitive partial matching."
+							"description": "Search query (2-50 characters). Matches words and word beginnings in crystal names, keywords, descriptions, and meaning fields, case and accent insensitive, with typos forgiven. Name matches rank first."
 						},
 						"required": true,
-						"description": "Search query (2-50 characters). Matches against crystal names, keywords, descriptions, and meaning fields. Case-insensitive partial matching.",
+						"description": "Search query (2-50 characters). Matches words and word beginnings in crystal names, keywords, descriptions, and meaning fields, case and accent insensitive, with typos forgiven. Name matches rank first.",
 						"name": "q",
 						"in": "query"
 					},

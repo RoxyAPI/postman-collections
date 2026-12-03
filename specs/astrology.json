@@ -1421,12 +1421,12 @@
 					"date": {
 						"type": "string",
 						"example": "1990-07-15",
-						"description": "Date used for this aspect calculation (YYYY-MM-DD)."
+						"description": "Date used for this aspect calculation, on the clock of the request timezone (YYYY-MM-DD)."
 					},
 					"time": {
 						"type": "string",
 						"example": "14:30:00",
-						"description": "Time used for this calculation (HH:MM:SS)."
+						"description": "Time used for this calculation, on the clock of the request timezone (HH:MM:SS)."
 					},
 					"timezone": {
 						"type": "number",
@@ -2031,12 +2031,12 @@
 					"transitDate": {
 						"type": "string",
 						"example": "2025-12-19",
-						"description": "Date of the transit calculation (YYYY-MM-DD)."
+						"description": "Date of the transit calculation, on the clock of the request timezone (YYYY-MM-DD)."
 					},
 					"transitTime": {
 						"type": "string",
 						"example": "12:00:00",
-						"description": "Time of the transit calculation (HH:MM:SS, 24-hour)."
+						"description": "Time of the transit calculation, on the clock of the request timezone (HH:MM:SS, 24-hour)."
 					},
 					"timezone": {
 						"type": "number",
@@ -7406,7 +7406,7 @@
 													"date": {
 														"type": "string",
 														"example": "2026-08-01",
-														"description": "Date in YYYY-MM-DD format."
+														"description": "UTC calendar date (YYYY-MM-DD). Positions are read at 12:00 UTC on it."
 													},
 													"positions": {
 														"type": "array",
@@ -7795,7 +7795,7 @@
 										"date": {
 											"type": "string",
 											"example": "2025-12-18",
-											"description": "Date of this moon phase calculation (YYYY-MM-DD)."
+											"description": "Requested date (YYYY-MM-DD) in the request timezone; with `date` omitted, today in that timezone."
 										},
 										"phase": {
 											"type": "string",
@@ -8233,7 +8233,7 @@
 													"date": {
 														"type": "string",
 														"example": "2025-12-26",
-														"description": "Date of this moon phase transition (YYYY-MM-DD)."
+														"description": "UTC calendar date of this moon phase transition (YYYY-MM-DD), the day holding its exact instant."
 													},
 													"phase": {
 														"type": "string",
@@ -8585,7 +8585,7 @@
 													"date": {
 														"type": "string",
 														"example": "2025-12-01",
-														"description": "Calendar date (YYYY-MM-DD)."
+														"description": "UTC calendar date (YYYY-MM-DD). A New, First Quarter, Full or Last Quarter Moon is named on the UTC day holding its exact instant."
 													},
 													"phase": {
 														"type": "string",
@@ -9125,11 +9125,17 @@
 															"type": "number",
 															"example": 15.32,
 															"description": "Degree within the Ascendant sign (0-29.999)."
+														},
+														"longitude": {
+															"type": "number",
+															"example": 45.32,
+															"description": "Tropical ecliptic longitude of the Ascendant in degrees (0-360), on the same scale as planets[].longitude, so it plots on the same wheel."
 														}
 													},
 													"required": [
 														"sign",
-														"degree"
+														"degree",
+														"longitude"
 													],
 													"description": "Ascendant position for person 1. Determines first house cusp and outward personality."
 												},
@@ -9250,11 +9256,17 @@
 															"type": "number",
 															"example": 22.18,
 															"description": "Degree within the Ascendant sign (0-29.999)."
+														},
+														"longitude": {
+															"type": "number",
+															"example": 172.18,
+															"description": "Tropical ecliptic longitude of the Ascendant in degrees (0-360), on the same scale as planets[].longitude, so it plots on the same wheel."
 														}
 													},
 													"required": [
 														"sign",
-														"degree"
+														"degree",
+														"longitude"
 													],
 													"description": "Ascendant position for person 2. Determines first house cusp and outward personality."
 												},
@@ -10647,8 +10659,8 @@
 													},
 													"datetime": {
 														"type": "string",
-														"example": "2026-03-15T14:32",
-														"description": "Combined timestamp of closest approach, in the requested timezone."
+														"example": "2026-03-15T14:32:00",
+														"description": "Combined timestamp of closest approach, in the requested timezone. Local wall clock with no offset suffix, seconds always 00 (YYYY-MM-DDTHH:MM:SS)."
 													},
 													"orb": {
 														"type": "number",
@@ -11666,23 +11678,29 @@
 													},
 													"sign": {
 														"type": "string",
-														"example": "Aquarius",
+														"example": "Pisces",
 														"description": "Tropical sign the body occupies at the start of the month."
 													},
 													"signLocalized": {
 														"type": "string",
-														"example": "Acuario",
+														"example": "Piscis",
 														"description": "Sign in the requested language."
+													},
+													"degree": {
+														"type": "number",
+														"example": 10.406,
+														"description": "Degree within the zodiac sign (0-29.999)."
 													},
 													"longitude": {
 														"type": "number",
-														"example": 311.4823,
+														"example": 340.406,
 														"description": "Tropical ecliptic longitude in degrees at 00:00 UTC on the first of the month."
 													}
 												},
 												"required": [
 													"planet",
 													"sign",
+													"degree",
 													"longitude"
 												]
 											},
@@ -11735,8 +11753,8 @@
 													},
 													"datetime": {
 														"type": "string",
-														"example": "2026-03-02T00:56",
-														"description": "Combined ingress timestamp in the requested timezone."
+														"example": "2026-03-02T00:56:00",
+														"description": "Combined ingress timestamp in the requested timezone. Local wall clock with no offset suffix, seconds always 00 (YYYY-MM-DDTHH:MM:SS)."
 													},
 													"isRetrograde": {
 														"type": "boolean",
@@ -12211,7 +12229,7 @@
 										"transitDate": {
 											"type": "string",
 											"example": "2026-02-03 12:00:00",
-											"description": "Date and time of the transit calculation."
+											"description": "Date and time of the transit calculation (YYYY-MM-DD HH:MM:SS), on the clock of the natal chart timezone at the transit date."
 										},
 										"houseSystem": {
 											"type": "string",
@@ -13322,8 +13340,8 @@
 													},
 													"datetime": {
 														"type": "string",
-														"example": "2026-03-14T09:42",
-														"description": "Combined timestamp of closest approach, in the requested timezone."
+														"example": "2026-03-14T09:42:00",
+														"description": "Combined timestamp of closest approach, in the requested timezone. Local wall clock with no offset suffix, seconds always 00 (YYYY-MM-DDTHH:MM:SS)."
 													},
 													"orb": {
 														"type": "number",
@@ -13729,8 +13747,8 @@
 													},
 													"datetime": {
 														"type": "string",
-														"example": "2026-03-14T09:42",
-														"description": "Combined crossing timestamp in the requested timezone."
+														"example": "2026-03-14T09:42:00",
+														"description": "Combined crossing timestamp in the requested timezone. Local wall clock with no offset suffix, seconds always 00 (YYYY-MM-DDTHH:MM:SS)."
 													},
 													"longitude": {
 														"type": "number",
@@ -13741,6 +13759,11 @@
 														"type": "string",
 														"example": "Aries",
 														"description": "Tropical sign the body occupies at the crossing. Canonical English."
+													},
+													"degree": {
+														"type": "number",
+														"example": 24.7831,
+														"description": "Degree within the zodiac sign (0-29.999)."
 													},
 													"signLocalized": {
 														"type": "string",
@@ -13755,7 +13778,8 @@
 													"time",
 													"datetime",
 													"longitude",
-													"sign"
+													"sign",
+													"degree"
 												]
 											},
 											"description": "Every node passage in the year, in chronological order across all bodies. The fast bodies dominate: a slow body can go years or decades between node passages, so an absent planet means it did not cross that year rather than that it was not checked."
@@ -16956,8 +16980,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -16976,8 +17000,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -16996,8 +17020,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -17016,8 +17040,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -17048,8 +17072,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -17068,8 +17092,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -17088,8 +17112,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
@@ -17108,8 +17132,8 @@
 															"properties": {
 																"sign": {
 																	"type": "string",
-																	"example": "gemini",
-																	"description": "Zodiac sign this planet occupies in the tropical zodiac."
+																	"example": "Gemini",
+																	"description": "Zodiac sign this planet occupies in the tropical zodiac. Canonical English in title case."
 																},
 																"degree": {
 																	"type": "number",
