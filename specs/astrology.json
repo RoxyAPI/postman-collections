@@ -2336,7 +2336,7 @@
 								"type": "string",
 								"format": "date",
 								"example": "1990-07-15",
-								"description": "Date in YYYY-MM-DD format. A single-digit month or day is accepted and zero-padded (2026-3-5 becomes 2026-03-05). Impossible calendar dates are rejected. Calculations that read planetary positions support 1550-01-02 to 2650-01-22; outside that span they answer 400 with code date_out_of_range, and a calculation that reads a window around the date (a sunrise search, a run of days) may answer the same 400 for a date within a few days of either end."
+								"description": "Date in YYYY-MM-DD format. A single-digit month or day is accepted and zero-padded (2026-3-5 becomes 2026-03-05). Impossible calendar dates are rejected. Calculations that read planetary positions support 1550-01-02 to 2650-01-22; outside that span they answer 400 with code date_out_of_range, and a calculation that reads a window around the date (a sunrise search, a run of days, the stay of a planet in its sign) may answer the same 400 for a date near either end."
 							},
 							"time": {
 								"type": "string",
@@ -4300,8 +4300,8 @@
 								},
 								"interpretation": {
 									"type": "string",
-									"example": "Your progressed Sun in Virgo reflects how self-awareness and ego has matured and shifted since birth.",
-									"description": "Plain language meaning of this progressed body in its sign, suitable for chart reports and AI agents. Localized to the requested language."
+									"example": "The Sun in Libra by progression: Who you are now takes shape in the space you share with others, through cooperation, fair dealing and a feel for balance.",
+									"description": "Reading of this progressed body in its sign for the target date, in the requested language: what the placement emphasizes, then when they hold whether it left its natal sign or went back into the one before it, whether it turned retrograde or direct since birth, and the natal house area it works through (Sun to Mars)."
 								}
 							},
 							"required": [
@@ -4389,8 +4389,8 @@
 					},
 					"summary": {
 						"type": "string",
-						"example": "Your secondary progressed chart advances the birth chart by one day for each year of life.",
-						"description": "Short overview of the progressed chart led by the progressed Sun and Moon. Localized to the requested language."
+						"example": "Some changes show only in hindsight, so tradition advances your chart a day per year, 63 years in all, for July 15, 2025.",
+						"description": "The whole progressed reading for the target date, in the requested language: the progressed Sun and Moon signs, the progressed lunation phase (eight phases of the Sun to Moon angle), the bodies that changed sign since birth, the month the progressed Moon next changes sign, and one invitation."
 					}
 				},
 				"required": [
@@ -4549,8 +4549,8 @@
 					},
 					"summary": {
 						"type": "string",
-						"example": "Solar arc directions move every point in your chart forward by the same arc the Sun has traveled by progression, about one degree per year.",
-						"description": "Short overview of the directed chart for previews and report intros. Localized to the requested language."
+						"example": "Your chart keeps pace with the years, and for July 15, 2025, the classical solar arc stands at 62 degrees, roughly one for each year, carrying every point along.",
+						"description": "The whole solar arc reading for the target date, in the requested language: the arc, up to two directed points within one degree of a conjunction, opposition or square to a natal point (about a year of timing), and one invitation."
 					},
 					"directed": {
 						"type": "array",
@@ -4595,8 +4595,8 @@
 								},
 								"interpretation": {
 									"type": "string",
-									"example": "Your solar arc directed Sun has moved to Leo, carrying self-awareness and ego forward by the 31 degree arc.",
-									"description": "Plain language meaning of this directed point, suitable for chart reports and AI agents. Localized to the requested language."
+									"example": "The Sun in Libra by solar arc: Purpose turns toward fairness and principle, weighing choices slowly and looking for the fair path rather than the fast one.",
+									"description": "Reading of this directed point in its sign for the target date, in the requested language, and the natal point it meets when it forms one of the contacts the summary names."
 								}
 							},
 							"required": [
