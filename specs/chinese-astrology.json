@@ -1750,7 +1750,7 @@
 													"luckPillarIndex": {
 														"type": "number",
 														"example": 4,
-														"description": "Which returned luck pillar this year falls inside, by its index. The year a period begins in counts as inside it, though the handover falls in a month of that year. 0 means the year falls before the first luck pillar begins, in the stretch still governed by the natal chart alone."
+														"description": "Which luck pillar this year falls inside, by its index. The year a period begins in counts as inside it, though the handover falls in a month of that year. 0 means the year falls before the first luck pillar begins, in the stretch still governed by the natal chart alone. An index above the returned count names a later decade that was not requested."
 													}
 												},
 												"required": [
@@ -1765,8 +1765,8 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "The luck pillars run forward from the birth month pillar, beginning at age 7. Each pillar governs ten years, and the current decade colours how the natal chart is experienced rather than replacing it.",
-											"description": "One-paragraph reading of the sequence direction and its start."
+											"example": "Tradition sets your luck moving forward through the cycle in ten-year steps, with the first handover at age 7. The decade underway in 2026 spans age 27 to 37, with Indirect Wealth, meaning spotting openings, as its theme. Plans, materials and people to coordinate fill the foreground now, some calling for a quick move and some for patience. The decades change color at age 37, when Direct Officer takes over. Rules and responsibility come to the front for a long stretch, asking you to meet a bar and offering a chance at standing. If you spot something worth building, sketching the first practical step may make it real.",
+											"description": "The luck reading in the second person, written for this chart: the direction and the age the sequence starts, the decade annualFromYear falls in when it is sent (else the first decade) with its Ten God and family, the next change of family after it, and one invitation. One person reads the same text on every call."
 										}
 									},
 									"required": [
@@ -2332,6 +2332,11 @@
 														"example": "Month command",
 														"description": "Display name of the factor. Always English, whatever the lang parameter says. Use nameLocalized for anything a reader sees."
 													},
+													"nameLocalized": {
+														"type": "string",
+														"example": "Mando del mes",
+														"description": "Factor name in the requested language, for display only. Present only when lang is set to a language other than English, since in English it would repeat its canonical partner field exactly. Never compare against this value, compare against the canonical field beside it."
+													},
 													"chinese": {
 														"type": "string",
 														"example": "得令",
@@ -2349,8 +2354,8 @@
 													},
 													"detail": {
 														"type": "string",
-														"example": "Metal is dead in a Fire month",
-														"description": "What the factor actually found in this chart, in one clause."
+														"example": "In a Fire month, Metal is dead",
+														"description": "What the factor actually found in this chart, in one clause, with the element names in the requested language."
 													}
 												},
 												"required": [
@@ -2429,8 +2434,8 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "The Day Master reads weak. The Day Master is under-supported. It can act, and each act costs it, so what the chart needs is help and reinforcement rather than more to do. Periods that bring resource and peer elements read as relief. The season controls the Day Master element, the weakest of the five seasonal states. Everything the chart does from here has to be paid for by support found elsewhere. With no root among the branches, support has to come from the stems and from the luck pillars.",
-											"description": "One-paragraph reading composed from the verdict, the seasonal state, and the rooting finding."
+											"example": "Your Day Master is yin Metal, coming out weak when month, branches and allies are weighed as the classics direct. Support and learning feed you more than force does, which is why steady company matters to you. Your Metal arrived in a month ruled by Fire. Out of season and light overall, you gather strength from company and timing rather than the calendar. No home for your element exists in the branches, which makes help from others more valuable than usual. For an even keel, the chart draws on Metal and Earth. Adding to you instead of asking of you, they work like backup arriving when the load is heavy. When something new catches your interest, a teacher or a good book could take you further than solo effort.",
+											"description": "The strength reading in the second person, written for this chart: the Day Master and its verdict, what the birth season means for carrying energy, the rooting finding, and the favourable elements read as balance, or the centred chart when the verdict is balanced. One person reads the same text on every call."
 										}
 									},
 									"required": [
@@ -3862,8 +3867,8 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "The two charts form 1 binding interactions and 2 breaking ones across their pillars.",
-											"description": "One-paragraph reading of the balance between binding and breaking interactions."
+											"example": "Here yin Metal meets yin Wood, your nature and theirs, the pairing Four Pillars readers look at first. They respond to your plans and pressure, which can bring focus to the pair as long as your hand stays light. Cooperation feels unforced where your close bonds and their early home join in a six combination. Friction that can unsettle routines, and also free what was stuck, comes from a clash between your close bonds and their close bonds. Whenever you feel the urge to fix something for them, offering instead of directing may land better.",
+											"description": "The pairing read in the second person to person A: both Day Masters, what the Day Master of person B is to that of person A, and the interactions that matter most, each named with the life areas it joins in each chart. Names never print. The same pair reads the same text on every call."
 										}
 									},
 									"required": [
@@ -4587,7 +4592,7 @@
 										"yearBranchRelation": {
 											"type": "string",
 											"example": "same",
-											"description": "How the annual branch stands to the NATAL YEAR branch. same is the twelve-yearly return of the birth animal, the year commonly called ben ming nian. clash, harm and punishment are the three breaking relations, and none means the two branches form no structural relation at all. Always English, whatever the lang parameter says."
+											"description": "How the annual branch stands to the NATAL YEAR branch. same is the twelve-yearly return of the birth animal, the year commonly called ben ming nian. clash, harm and punishment are the three breaking relations, six-combination is the binding pair, and none means none of these direct relations holds, though the year branch may still join a wider pattern such as a trine. A pair that is both a punishment and a six combination reads punishment here, and the interactions list carries the bond beside it. Always English, whatever the lang parameter says."
 										},
 										"benMingNian": {
 											"type": "boolean",
@@ -4687,8 +4692,8 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "In 2026 the annual pillar is bing-wu, which meets the Day Master as Direct Officer. That relation works like this: Control arriving at the opposite polarity, which makes it structure rather than force: rules, office, standing, and the discipline of answering to something. It steadies a strong chart and confines a weak one, because either way it asks the Day Master to spend.",
-											"description": "One-paragraph reading of what the year asks of this chart."
+											"example": "2026 opens under Direct Officer, the traditional label for duty and fair standards, which the year stem sets as your main theme. Clear rules and honest dealing matter more, bringing out your steadiest self. Below that headline runs Seven Killings in the branch, which means pressure that builds resolve. The Horse is your birth animal, so the year is a twelve-year return that puts your sense of self in focus. Through a six combination, the year lends a hand to your later plans, though a snug tie can also hold things still. Loud but rarely deep, the stem clash between the year and your early home plays out on the surface, stem against stem. If a commitment no longer reflects who you are, renegotiating it openly might honor both sides.",
+											"description": "The year read in the second person against this chart: the Ten God of the annual stem and what it asks, the Ten God of the annual branch, how the annual animal stands to the birth year animal, and the natal pillars the year meets, each named by its life area. One person reads the same text for one year on every call."
 										}
 									},
 									"required": [
@@ -6758,8 +6763,8 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "The Rat and the Dragon sit in the same Water trine, four branches apart, which is the alliance the tradition rates most reliable over time.",
-											"description": "Composed reading of the pair. The branch relation supplies the shape and the two temperaments supply the substance, so the reading is specific to this pair without being authored for it."
+											"example": "Your sign and theirs, Rat and Dragon, belong to the Water trine, a group the classics read as easy company. You readily give each other the benefit of the doubt, which saves time and occasionally lets a small slip pass unmentioned. Scouting is your part, reading people and situations fast and spotting an opening before it closes. They bring ambition and a strong presence, the sort that fills a room and raises the bar.",
+											"description": "The pair read in the second person to the first sign: the branch relation, the combined phase for a trine, and what each sign brings. Swapping the signs reads another text; the same pair reads the same text on every call."
 										},
 										"strengths": {
 											"type": "array",
@@ -6783,8 +6788,8 @@
 										},
 										"advice": {
 											"type": "string",
-											"example": "Do not mistake ease for effort already made. Trines coast, and the pairing rewards whichever side keeps putting work in.",
-											"description": "The one thing worth doing differently, specific to this relation rather than generic relationship guidance."
+											"example": "Where comfort keeps you on familiar ground, pick one unfamiliar place or plan to try together.",
+											"description": "One invitation for the pair, specific to the branch relation rather than generic relationship guidance."
 										}
 									},
 									"required": [
@@ -7044,7 +7049,7 @@
 					"Chinese Astrology"
 				],
 				"summary": "Daily Chinese zodiac reading - Day pillar forecast by animal sign",
-				"description": "Get the daily reading for one Chinese zodiac animal, built from the sexagenary day pillar rather than from a rotation of stock text. The day carries its own Earthly Branch, that branch stands in exactly one of six classical relations to the requested sign, and the reading is that relation applied to the sign temperament. Returns the day pillar, the relation, an energy rating, overview, love and career guidance, advice, and the sexagenary year in force with its Ben Ming Nian flag. Content is fixed for a given date and rolls over at midnight, by default UTC.",
+				"description": "Get the daily reading for one Chinese zodiac animal, built from the sexagenary day pillar rather than from a rotation of stock text. The day carries its own Earthly Branch, that branch stands in exactly one of six classical relations to the requested sign, and the reading is written for that relation, the day phase against the sign phase, and the sign temperament. Returns the day pillar, the relation, an energy rating, overview, love and career guidance, advice, and the sexagenary year in force with its Ben Ming Nian flag. Content is fixed for a given date and rolls over at midnight, by default UTC.",
 				"security": [
 					{
 						"apiKey": []
@@ -7202,33 +7207,33 @@
 											"properties": {
 												"id": {
 													"type": "string",
-													"example": "jia-zi",
+													"example": "ding-wei",
 													"description": "Sexagenary day pillar id, Heavenly Stem then Earthly Branch. Always English pinyin."
 												},
 												"number": {
 													"type": "number",
-													"example": 1,
+													"example": 44,
 													"description": "Position of this pillar in the sixty-day sexagenary cycle, 1 to 60, where jia-zi is 1. The day cycle runs unbroken and is independent of the lunar and solar calendars."
 												},
 												"stem": {
 													"type": "string",
-													"example": "jia",
+													"example": "ding",
 													"description": "Heavenly Stem of the day, as its pinyin identifier."
 												},
 												"branch": {
 													"type": "string",
-													"example": "zi",
+													"example": "wei",
 													"description": "Earthly Branch of the day, as its pinyin identifier."
 												},
 												"animal": {
 													"type": "string",
-													"example": "rat",
+													"example": "goat",
 													"description": "The animal the day branch carries, which the tradition calls the day animal. This is what the requested sign is being read against."
 												},
 												"element": {
 													"type": "string",
-													"example": "Wood",
-													"description": "Five Element phase of the day Heavenly Stem. Together with the sign own phase this sets the energy rating, through the classical generating and controlling cycles."
+													"example": "Fire",
+													"description": "Five Element phase of the day Heavenly Stem. Together with the phase of the sign this sets the energy rating, through the classical generating and controlling cycles."
 												}
 											},
 											"required": [
@@ -7243,35 +7248,35 @@
 										},
 										"relationship": {
 											"type": "string",
-											"example": "trine",
+											"example": "harm",
 											"description": "How the day branch stands to the sign branch. One of secret-friend, trine, same, neutral, harm or clash. Exactly one applies, because no two of the conditions can hold at once. Always English so it stays safe to switch on, and the same vocabulary /zodiac/compatibility returns."
 										},
 										"energyRating": {
 											"type": "number",
 											"minimum": 1,
 											"maximum": 10,
-											"example": 9,
+											"example": 5,
 											"description": "Overall energy for this sign on this day, 1 to 10. Derived from the branch relation plus how the day phase treats the sign phase on the generating and controlling cycles, so a favourable relation in a draining phase lands lower than a favourable relation in a supporting one. Built for content widgets and visual indicators."
 										},
 										"overview": {
 											"type": "string",
-											"example": "The day sits in the Water trine with the Rat, one of the three-sign alliances the cycle divides into.",
-											"description": "What the day does to this sign, from the branch relation and the phase of the day stem."
+											"example": "Small inefficiencies show up in odd places, and a simpler route around them is usually close at hand. Chinese calendar entries name the day Fire Goat, an animal in a harm with your Rat, the sideways pairing that hinders more than it opposes. Opposite your sign in polarity, the Fire of the stem is ruled by your Water, the steadier kind of material your element directs. Diligence shows up readily, one careful step after another, with pleasure in effort that shows its result.",
+											"description": "The daily reading in the second person: how the day feels under its branch relation to this sign, the day animal and stem phase with the relation named, how the stem phase and its polarity stand to the phase of the sign, and what that brings forward in you. The same sign reads the same text all day, and no sentence repeats within a week."
 										},
 										"love": {
 											"type": "string",
-											"example": "An easy day for closeness. The trine removes the translation step, so what you meant is roughly what lands.",
-											"description": "Relationship guidance for the day, specific to the branch relation."
+											"example": "Patience with someone having an off day keeps closeness intact while things settle.",
+											"description": "Closeness on a day of this branch relation, written for any reader: no partner assumed."
 										},
 										"career": {
 											"type": "string",
-											"example": "Good for anything collaborative. Trine partners cooperate without negotiating first, so meetings run short.",
-											"description": "Work guidance for the day. Clash and harm days carry the traditional cautions about signings and launches."
+											"example": "A schedule or a checklist suits you, and keeping one current is satisfying work.",
+											"description": "Work on the day, from what the day stem is to the sign: its phase and polarity against the phase of the sign, so two days of one phase read differently."
 										},
 										"advice": {
 											"type": "string",
-											"example": "Ask for the thing. Trine days are when a request costs the other person least.",
-											"description": "The one thing worth doing differently today, drawn from the relation and from this sign own habitual weak point."
+											"example": "Once something feels slightly off, you could slow down and let it surface.",
+											"description": "One invitation for the day, drawn from the branch relation."
 										},
 										"year": {
 											"type": "object",
@@ -7298,8 +7303,8 @@
 												},
 												"note": {
 													"type": "string",
-													"example": "The year branch clashes with the Rat, so the year asks for decisions the sign would rather defer.",
-													"description": "One line on the year relationship, or on the Ben Ming Nian year when the year animal matches the sign."
+													"example": "Squarely opposed, your Rat and the Horse year meet in a clash that stirs things up and invites a lighter grip.",
+													"description": "One line naming the year animal and how it stands to the sign, or the Ben Ming Nian year when the year animal matches the sign."
 												}
 											},
 											"required": [

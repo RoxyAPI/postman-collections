@@ -1,7 +1,7 @@
 {
 	"item": [
 		{
-			"id": "e5886557-3aab-4e4a-ae30-c0cf2dcc98f1",
+			"id": "fdcb2e2b-76a6-43ff-942b-8aa2f0abef1b",
 			"name": "Chinese Astrology",
 			"description": {
 				"content": "Chinese zodiac and BaZi astrology API: Four Pillars charts, Chinese zodiac signs and the Chinese lunisolar calendar from any birth moment: year, month, day and hour pillars with hidden stems, Na Yin and Ten God relations, luck pillars, day master strength, and animal compatibility. The school splits that make two calculators disagree are typed parameters rather than hidden defaults, and every chart echoes the conventions it was computed under. Solar terms come back as astronomical instants, lunar dates convert in both directions with leap months placed correctly, and the Tong Shu almanac covers day officers, lunar mansions and date selection. One key covers every RoxyAPI domain, with Remote MCP and typed SDKs.",
@@ -9,7 +9,7 @@
 			},
 			"item": [
 				{
-					"id": "482bdc82-cb29-4a60-b098-0e989e6afa8e",
+					"id": "282f58a7-0f9a-4f3f-b1b7-14f8c14b5209",
 					"name": "Generate BaZi chart - Four Pillars of Destiny calculator API",
 					"request": {
 						"name": "Generate BaZi chart - Four Pillars of Destiny calculator API",
@@ -65,7 +65,7 @@
 						},
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -75,7 +75,7 @@
 					},
 					"response": [
 						{
-							"id": "a933c09d-d585-4d43-9ce3-d81e2ccd7f4d",
+							"id": "452c5af0-dda8-45a8-a580-cadd07628ebf",
 							"name": "Four pillars, Day Master, element balance, interactions, and the conventions",
 							"originalRequest": {
 								"url": {
@@ -111,7 +111,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -132,7 +132,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "9f9d1777-24b3-40b3-89f5-adfeb8e84486",
+							"id": "d3668ebc-035e-4663-9e7a-23f56b309beb",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -168,7 +168,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -184,12 +184,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "d50b3f64-149f-40e1-9102-7344754a4027",
+							"id": "299c8f95-7bae-4d76-ab23-ea3b8d2dd9b3",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -225,7 +225,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -246,7 +246,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "8545383c-277a-423f-a175-2f68bfd684ab",
+							"id": "674e9147-5c9b-46e8-963f-10d8246017a6",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -282,7 +282,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -309,7 +309,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "1a7b2390-471d-4c2f-bcf9-11d7e7d34a38",
+							"id": "83f4534e-0c3e-489a-b405-c35f66570c86",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -345,7 +345,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -366,7 +366,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "376655f8-7f20-4cf7-a8df-9aaeed32b31b",
+							"id": "c43ec81d-c4fd-4864-b0ca-846a23084066",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -402,7 +402,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -429,7 +429,7 @@
 					}
 				},
 				{
-					"id": "a241149f-ec10-4ea9-aff7-4ddcd821469b",
+					"id": "25862c82-8ff3-4bda-8426-bc3fa8b448e3",
 					"name": "Calculate luck pillars - BaZi Da Yun ten-year cycle API",
 					"request": {
 						"name": "Calculate luck pillars - BaZi Da Yun ten-year cycle API",
@@ -485,7 +485,7 @@
 						},
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -495,7 +495,7 @@
 					},
 					"response": [
 						{
-							"id": "5550e5bd-87f2-4ed7-85c6-c12b6e656795",
+							"id": "e4062b67-84dc-4af9-8408-a072e173d749",
 							"name": "Luck pillar sequence with start age, direction, and optional annual overlay",
 							"originalRequest": {
 								"url": {
@@ -531,7 +531,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -547,12 +547,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"birthData\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8,\n    \"latitude\": 0,\n    \"longitude\": 116.4\n  },\n  \"conventions\": {\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"gender\": \"male\",\n  \"direction\": \"forward\",\n  \"startAge\": 7,\n  \"startAgeMonths\": 2,\n  \"daysToTerm\": 21.4,\n  \"boundaryTerm\": \"xiao-shu\",\n  \"boundaryTermName\": \"Minor Heat\",\n  \"luckPillars\": [\n    {\n      \"index\": 1,\n      \"id\": \"gui-wei\",\n      \"number\": 20,\n      \"stem\": {\n        \"id\": \"geng\",\n        \"chinese\": \"庚\",\n        \"pinyin\": \"gēng\",\n        \"element\": \"Metal\",\n        \"polarity\": \"yang\",\n        \"elementLocalized\": \"Metal\"\n      },\n      \"branch\": {\n        \"id\": \"wu\",\n        \"chinese\": \"午\",\n        \"pinyin\": \"wǔ\",\n        \"animal\": \"horse\",\n        \"element\": \"Fire\",\n        \"polarity\": \"yang\",\n        \"animalLocalized\": \"Caballo\",\n        \"elementLocalized\": \"Fuego\"\n      },\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"startAge\": 7,\n      \"endAge\": 17,\n      \"startYear\": 1997,\n      \"endYear\": 2007\n    },\n    {\n      \"index\": 1,\n      \"id\": \"gui-wei\",\n      \"number\": 20,\n      \"stem\": {\n        \"id\": \"geng\",\n        \"chinese\": \"庚\",\n        \"pinyin\": \"gēng\",\n        \"element\": \"Metal\",\n        \"polarity\": \"yang\",\n        \"elementLocalized\": \"Metal\"\n      },\n      \"branch\": {\n        \"id\": \"wu\",\n        \"chinese\": \"午\",\n        \"pinyin\": \"wǔ\",\n        \"animal\": \"horse\",\n        \"element\": \"Fire\",\n        \"polarity\": \"yang\",\n        \"animalLocalized\": \"Caballo\",\n        \"elementLocalized\": \"Fuego\"\n      },\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"startAge\": 7,\n      \"endAge\": 17,\n      \"startYear\": 1997,\n      \"endYear\": 2007\n    }\n  ],\n  \"summary\": \"The luck pillars run forward from the birth month pillar, beginning at age 7. Each pillar governs ten years, and the current decade colours how the natal chart is experienced rather than replacing it.\",\n  \"annualPillars\": [\n    {\n      \"year\": 2026,\n      \"id\": \"bing-wu\",\n      \"number\": 43,\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"luckPillarIndex\": 4\n    },\n    {\n      \"year\": 2026,\n      \"id\": \"bing-wu\",\n      \"number\": 43,\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"luckPillarIndex\": 4\n    }\n  ]\n}",
+							"body": "{\n  \"birthData\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8,\n    \"latitude\": 0,\n    \"longitude\": 116.4\n  },\n  \"conventions\": {\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"gender\": \"male\",\n  \"direction\": \"forward\",\n  \"startAge\": 7,\n  \"startAgeMonths\": 2,\n  \"daysToTerm\": 21.4,\n  \"boundaryTerm\": \"xiao-shu\",\n  \"boundaryTermName\": \"Minor Heat\",\n  \"luckPillars\": [\n    {\n      \"index\": 1,\n      \"id\": \"gui-wei\",\n      \"number\": 20,\n      \"stem\": {\n        \"id\": \"geng\",\n        \"chinese\": \"庚\",\n        \"pinyin\": \"gēng\",\n        \"element\": \"Metal\",\n        \"polarity\": \"yang\",\n        \"elementLocalized\": \"Metal\"\n      },\n      \"branch\": {\n        \"id\": \"wu\",\n        \"chinese\": \"午\",\n        \"pinyin\": \"wǔ\",\n        \"animal\": \"horse\",\n        \"element\": \"Fire\",\n        \"polarity\": \"yang\",\n        \"animalLocalized\": \"Caballo\",\n        \"elementLocalized\": \"Fuego\"\n      },\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"startAge\": 7,\n      \"endAge\": 17,\n      \"startYear\": 1997,\n      \"endYear\": 2007\n    },\n    {\n      \"index\": 1,\n      \"id\": \"gui-wei\",\n      \"number\": 20,\n      \"stem\": {\n        \"id\": \"geng\",\n        \"chinese\": \"庚\",\n        \"pinyin\": \"gēng\",\n        \"element\": \"Metal\",\n        \"polarity\": \"yang\",\n        \"elementLocalized\": \"Metal\"\n      },\n      \"branch\": {\n        \"id\": \"wu\",\n        \"chinese\": \"午\",\n        \"pinyin\": \"wǔ\",\n        \"animal\": \"horse\",\n        \"element\": \"Fire\",\n        \"polarity\": \"yang\",\n        \"animalLocalized\": \"Caballo\",\n        \"elementLocalized\": \"Fuego\"\n      },\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"startAge\": 7,\n      \"endAge\": 17,\n      \"startYear\": 1997,\n      \"endYear\": 2007\n    }\n  ],\n  \"summary\": \"Tradition sets your luck moving forward through the cycle in ten-year steps, with the first handover at age 7. The decade underway in 2026 spans age 27 to 37, with Indirect Wealth, meaning spotting openings, as its theme. Plans, materials and people to coordinate fill the foreground now, some calling for a quick move and some for patience. The decades change color at age 37, when Direct Officer takes over. Rules and responsibility come to the front for a long stretch, asking you to meet a bar and offering a chance at standing. If you spot something worth building, sketching the first practical step may make it real.\",\n  \"annualPillars\": [\n    {\n      \"year\": 2026,\n      \"id\": \"bing-wu\",\n      \"number\": 43,\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"luckPillarIndex\": 4\n    },\n    {\n      \"year\": 2026,\n      \"id\": \"bing-wu\",\n      \"number\": 43,\n      \"tenGod\": {\n        \"id\": \"rob-wealth\",\n        \"name\": \"Rob Wealth\",\n        \"chinese\": \"劫財\",\n        \"pinyin\": \"jié cái\",\n        \"category\": \"peer\",\n        \"keynote\": \"Drive, nerve, and competition for the same ground\",\n        \"nameLocalized\": \"Roba Riqueza\"\n      },\n      \"luckPillarIndex\": 4\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "82559ae6-3d74-4aaa-9cb3-56aab4b0ba82",
+							"id": "a4a93f17-c231-43ee-9823-ab7c7f9954e3",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -588,7 +588,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -604,12 +604,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "ef13260f-da5a-4491-b3ab-5e124cd3a882",
+							"id": "9c753b3e-1e3d-4d2a-bc46-888a1622c990",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -645,7 +645,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -666,7 +666,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "c9304389-015c-41d2-b77b-b54f5e4e0b53",
+							"id": "e3224c26-ea91-481c-9f91-aae83ed28b7d",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -702,7 +702,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -729,7 +729,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "92f66f85-e8fd-45c8-9e66-a88279f31f91",
+							"id": "849c494b-c3b9-4e07-9297-9bd734d3f85a",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -765,7 +765,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -786,7 +786,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "d58b5ff3-f518-45e9-89c9-5007222ddbb7",
+							"id": "629e580b-a5e9-4bc5-8772-4fffc8870536",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -822,7 +822,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.666585393075565,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 2.765398443190918,\n  \"gender\": \"male\",\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\",\n  \"count\": 8,\n  \"annualFromYear\": 2026,\n  \"annualYears\": 10\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -849,7 +849,7 @@
 					}
 				},
 				{
-					"id": "560c4050-d89c-48cf-a041-3c0d3048dfa0",
+					"id": "506bbf63-5159-4d91-8b01-e261b189acaa",
 					"name": "Calculate Day Master strength - BaZi favorable element API",
 					"request": {
 						"name": "Calculate Day Master strength - BaZi favorable element API",
@@ -905,7 +905,7 @@
 						},
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -915,7 +915,7 @@
 					},
 					"response": [
 						{
-							"id": "9db18622-e9b6-407b-98d0-7ce541ae6b48",
+							"id": "cba3161d-7202-428c-b811-ab4ef41cd8f9",
 							"name": "Strength verdict, contributing factors, and favorable elements",
 							"originalRequest": {
 								"url": {
@@ -951,7 +951,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -967,12 +967,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"birthData\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8,\n    \"latitude\": 0,\n    \"longitude\": 116.4\n  },\n  \"conventions\": {\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"dayMaster\": {\n    \"stem\": \"xin\",\n    \"chinese\": \"辛\",\n    \"pinyin\": \"xīn\",\n    \"element\": \"Metal\",\n    \"polarity\": \"yin\",\n    \"nature\": \"Jewel, coin and finished blade rather than raw ore: cool, smooth and already refined. Heaped earth buries it, which is the one thing it truly fears, while moving water rinses it until it shows what it is. Under summer heat it wants damp earth for cover. In deep winter it wants the small contained fire and never the open blaze, which would only melt what took so long to refine.\",\n    \"elementLocalized\": \"Metal\"\n  },\n  \"verdict\": \"weak\",\n  \"score\": -2.2,\n  \"seasonalState\": \"dead\",\n  \"seasonalStateChinese\": \"死\",\n  \"seasonalStateMeaning\": \"The season controls the Day Master element, the weakest of the five seasonal states. Everything the chart does from here has to be paid for by support found elsewhere.\",\n  \"rootCount\": 0,\n  \"factors\": [\n    {\n      \"id\": \"month-command\",\n      \"name\": \"Month command\",\n      \"chinese\": \"得令\",\n      \"pinyin\": \"dé lìng\",\n      \"contribution\": -2,\n      \"detail\": \"Metal is dead in a Fire month\"\n    },\n    {\n      \"id\": \"month-command\",\n      \"name\": \"Month command\",\n      \"chinese\": \"得令\",\n      \"pinyin\": \"dé lìng\",\n      \"contribution\": -2,\n      \"detail\": \"Metal is dead in a Fire month\"\n    }\n  ],\n  \"favorableElements\": [\n    \"Metal\",\n    \"Earth\"\n  ],\n  \"unfavorableElements\": [\n    \"Water\",\n    \"Wood\",\n    \"Fire\"\n  ],\n  \"fiveElements\": [\n    {\n      \"element\": \"Fire\",\n      \"count\": 2,\n      \"level\": \"balanced\",\n      \"reading\": \"Fire is present in proportion. There is enough heat to be seen and to convince, without the chart burning through what it builds.\",\n      \"elementLocalized\": \"Fuego\"\n    },\n    {\n      \"element\": \"Fire\",\n      \"count\": 2,\n      \"level\": \"balanced\",\n      \"reading\": \"Fire is present in proportion. There is enough heat to be seen and to convince, without the chart burning through what it builds.\",\n      \"elementLocalized\": \"Fuego\"\n    }\n  ],\n  \"summary\": \"The Day Master reads weak. The Day Master is under-supported. It can act, and each act costs it, so what the chart needs is help and reinforcement rather than more to do. Periods that bring resource and peer elements read as relief. The season controls the Day Master element, the weakest of the five seasonal states. Everything the chart does from here has to be paid for by support found elsewhere. With no root among the branches, support has to come from the stems and from the luck pillars.\"\n}",
+							"body": "{\n  \"birthData\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8,\n    \"latitude\": 0,\n    \"longitude\": 116.4\n  },\n  \"conventions\": {\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"dayMaster\": {\n    \"stem\": \"xin\",\n    \"chinese\": \"辛\",\n    \"pinyin\": \"xīn\",\n    \"element\": \"Metal\",\n    \"polarity\": \"yin\",\n    \"nature\": \"Jewel, coin and finished blade rather than raw ore: cool, smooth and already refined. Heaped earth buries it, which is the one thing it truly fears, while moving water rinses it until it shows what it is. Under summer heat it wants damp earth for cover. In deep winter it wants the small contained fire and never the open blaze, which would only melt what took so long to refine.\",\n    \"elementLocalized\": \"Metal\"\n  },\n  \"verdict\": \"weak\",\n  \"score\": -2.2,\n  \"seasonalState\": \"dead\",\n  \"seasonalStateChinese\": \"死\",\n  \"seasonalStateMeaning\": \"The season controls the Day Master element, the weakest of the five seasonal states. Everything the chart does from here has to be paid for by support found elsewhere.\",\n  \"rootCount\": 0,\n  \"factors\": [\n    {\n      \"id\": \"month-command\",\n      \"name\": \"Month command\",\n      \"chinese\": \"得令\",\n      \"pinyin\": \"dé lìng\",\n      \"contribution\": -2,\n      \"detail\": \"In a Fire month, Metal is dead\",\n      \"nameLocalized\": \"Mando del mes\"\n    },\n    {\n      \"id\": \"month-command\",\n      \"name\": \"Month command\",\n      \"chinese\": \"得令\",\n      \"pinyin\": \"dé lìng\",\n      \"contribution\": -2,\n      \"detail\": \"In a Fire month, Metal is dead\",\n      \"nameLocalized\": \"Mando del mes\"\n    }\n  ],\n  \"favorableElements\": [\n    \"Metal\",\n    \"Earth\"\n  ],\n  \"unfavorableElements\": [\n    \"Water\",\n    \"Wood\",\n    \"Fire\"\n  ],\n  \"fiveElements\": [\n    {\n      \"element\": \"Fire\",\n      \"count\": 2,\n      \"level\": \"balanced\",\n      \"reading\": \"Fire is present in proportion. There is enough heat to be seen and to convince, without the chart burning through what it builds.\",\n      \"elementLocalized\": \"Fuego\"\n    },\n    {\n      \"element\": \"Fire\",\n      \"count\": 2,\n      \"level\": \"balanced\",\n      \"reading\": \"Fire is present in proportion. There is enough heat to be seen and to convince, without the chart burning through what it builds.\",\n      \"elementLocalized\": \"Fuego\"\n    }\n  ],\n  \"summary\": \"Your Day Master is yin Metal, coming out weak when month, branches and allies are weighed as the classics direct. Support and learning feed you more than force does, which is why steady company matters to you. Your Metal arrived in a month ruled by Fire. Out of season and light overall, you gather strength from company and timing rather than the calendar. No home for your element exists in the branches, which makes help from others more valuable than usual. For an even keel, the chart draws on Metal and Earth. Adding to you instead of asking of you, they work like backup arriving when the load is heavy. When something new catches your interest, a teacher or a good book could take you further than solo effort.\"\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "400e36ed-d8d3-46ba-81d1-29f7eba8cc3d",
+							"id": "df1633e6-cc94-4ce7-9626-2d8772ef77f8",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -1008,7 +1008,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1024,12 +1024,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "afe5c99b-05f1-4e69-be95-bc92f816e26d",
+							"id": "99d999d8-a4cb-41e8-aeac-d67f263dc8ac",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -1065,7 +1065,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1086,7 +1086,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "458331a9-026a-4ce1-84da-120db47d2323",
+							"id": "70df9807-f42b-4274-a5db-80062921ba40",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -1122,7 +1122,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1149,7 +1149,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "d4b868fa-6fe8-42d0-a154-bd1fab3f3c1f",
+							"id": "4ff792f6-a1e6-48e4-95d9-3eb9090cc334",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -1185,7 +1185,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1206,7 +1206,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "150918cb-2665-4a72-b184-65bb8d76bf77",
+							"id": "eeca25e7-0cb2-4488-be2a-9582d173c433",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -1242,7 +1242,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 12.297413162490297,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": -9.596102401892848,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1269,7 +1269,7 @@
 					}
 				},
 				{
-					"id": "97602bcf-5f65-4540-88cc-67d6af050ae2",
+					"id": "2b7901f7-5202-4c8a-836e-d7b837f6b8b5",
 					"name": "Calculate BaZi compatibility - Four Pillars matchmaking API",
 					"request": {
 						"name": "Calculate BaZi compatibility - Four Pillars matchmaking API",
@@ -1325,7 +1325,7 @@
 						},
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+							"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -1335,7 +1335,7 @@
 					},
 					"response": [
 						{
-							"id": "4203ef59-3485-4112-98c6-301d11cd6e94",
+							"id": "0003f809-dd41-4b27-a91f-8e0b8f2223c1",
 							"name": "Both charts, the cross-chart interactions, and the compatibility score",
 							"originalRequest": {
 								"url": {
@@ -1371,7 +1371,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1387,12 +1387,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"personA\": {\n    \"pillars\": [\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      },\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      }\n    ],\n    \"dayMaster\": {\n      \"stem\": \"xin\",\n      \"chinese\": \"辛\",\n      \"pinyin\": \"xīn\",\n      \"element\": \"Metal\",\n      \"polarity\": \"yin\",\n      \"nature\": \"Jewel, coin and finished blade rather than raw ore: cool, smooth and already refined. Heaped earth buries it, which is the one thing it truly fears, while moving water rinses it until it shows what it is. Under summer heat it wants damp earth for cover. In deep winter it wants the small contained fire and never the open blaze, which would only melt what took so long to refine.\",\n      \"elementLocalized\": \"Metal\"\n    },\n    \"strength\": \"weak\",\n    \"conventions\": {\n      \"dayBoundary\": \"split-zi\",\n      \"yearBoundary\": \"li-chun\",\n      \"hourClock\": \"clock\"\n    }\n  },\n  \"personB\": {\n    \"pillars\": [\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      },\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      }\n    ],\n    \"dayMaster\": {\n      \"stem\": \"xin\",\n      \"chinese\": \"辛\",\n      \"pinyin\": \"xīn\",\n      \"element\": \"Metal\",\n      \"polarity\": \"yin\",\n      \"nature\": \"Jewel, coin and finished blade rather than raw ore: cool, smooth and already refined. Heaped earth buries it, which is the one thing it truly fears, while moving water rinses it until it shows what it is. Under summer heat it wants damp earth for cover. In deep winter it wants the small contained fire and never the open blaze, which would only melt what took so long to refine.\",\n      \"elementLocalized\": \"Metal\"\n    },\n    \"strength\": \"weak\",\n    \"conventions\": {\n      \"dayBoundary\": \"split-zi\",\n      \"yearBoundary\": \"li-chun\",\n      \"hourClock\": \"clock\"\n    }\n  },\n  \"dayMasterRelation\": \"peer\",\n  \"interactions\": [\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    },\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    }\n  ],\n  \"score\": 50,\n  \"harmoniousCount\": 1,\n  \"challengingCount\": 2,\n  \"summary\": \"The two charts form 1 binding interactions and 2 breaking ones across their pillars.\"\n}",
+							"body": "{\n  \"personA\": {\n    \"pillars\": [\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      },\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      }\n    ],\n    \"dayMaster\": {\n      \"stem\": \"xin\",\n      \"chinese\": \"辛\",\n      \"pinyin\": \"xīn\",\n      \"element\": \"Metal\",\n      \"polarity\": \"yin\",\n      \"nature\": \"Jewel, coin and finished blade rather than raw ore: cool, smooth and already refined. Heaped earth buries it, which is the one thing it truly fears, while moving water rinses it until it shows what it is. Under summer heat it wants damp earth for cover. In deep winter it wants the small contained fire and never the open blaze, which would only melt what took so long to refine.\",\n      \"elementLocalized\": \"Metal\"\n    },\n    \"strength\": \"weak\",\n    \"conventions\": {\n      \"dayBoundary\": \"split-zi\",\n      \"yearBoundary\": \"li-chun\",\n      \"hourClock\": \"clock\"\n    }\n  },\n  \"personB\": {\n    \"pillars\": [\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      },\n      {\n        \"position\": \"year\",\n        \"id\": \"geng-wu\",\n        \"number\": 7,\n        \"stem\": {\n          \"id\": \"geng\",\n          \"chinese\": \"庚\",\n          \"pinyin\": \"gēng\",\n          \"element\": \"Metal\",\n          \"polarity\": \"yang\",\n          \"elementLocalized\": \"Metal\"\n        },\n        \"branch\": {\n          \"id\": \"wu\",\n          \"chinese\": \"午\",\n          \"pinyin\": \"wǔ\",\n          \"animal\": \"horse\",\n          \"element\": \"Fire\",\n          \"polarity\": \"yang\",\n          \"animalLocalized\": \"Caballo\",\n          \"elementLocalized\": \"Fuego\"\n        },\n        \"tenGod\": {\n          \"id\": \"rob-wealth\",\n          \"name\": \"Rob Wealth\",\n          \"chinese\": \"劫財\",\n          \"pinyin\": \"jié cái\",\n          \"category\": \"peer\",\n          \"keynote\": \"Drive, nerve, and competition for the same ground\",\n          \"nameLocalized\": \"Roba Riqueza\"\n        },\n        \"hiddenStems\": [\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          },\n          {\n            \"stem\": {\n              \"id\": \"geng\",\n              \"chinese\": \"庚\",\n              \"pinyin\": \"gēng\",\n              \"element\": \"Metal\",\n              \"polarity\": \"yang\",\n              \"elementLocalized\": \"Metal\"\n            },\n            \"role\": \"principal\",\n            \"tenGod\": {\n              \"id\": \"rob-wealth\",\n              \"name\": \"Rob Wealth\",\n              \"chinese\": \"劫財\",\n              \"pinyin\": \"jié cái\",\n              \"category\": \"peer\",\n              \"keynote\": \"Drive, nerve, and competition for the same ground\",\n              \"nameLocalized\": \"Roba Riqueza\"\n            }\n          }\n        ],\n        \"naYin\": \"Earth by the Roadside\",\n        \"naYinChinese\": \"路旁土\",\n        \"naYinElement\": \"Earth\",\n        \"naYinElementLocalized\": \"Earth\"\n      }\n    ],\n    \"dayMaster\": {\n      \"stem\": \"xin\",\n      \"chinese\": \"辛\",\n      \"pinyin\": \"xīn\",\n      \"element\": \"Metal\",\n      \"polarity\": \"yin\",\n      \"nature\": \"Jewel, coin and finished blade rather than raw ore: cool, smooth and already refined. Heaped earth buries it, which is the one thing it truly fears, while moving water rinses it until it shows what it is. Under summer heat it wants damp earth for cover. In deep winter it wants the small contained fire and never the open blaze, which would only melt what took so long to refine.\",\n      \"elementLocalized\": \"Metal\"\n    },\n    \"strength\": \"weak\",\n    \"conventions\": {\n      \"dayBoundary\": \"split-zi\",\n      \"yearBoundary\": \"li-chun\",\n      \"hourClock\": \"clock\"\n    }\n  },\n  \"dayMasterRelation\": \"peer\",\n  \"interactions\": [\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    },\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    }\n  ],\n  \"score\": 50,\n  \"harmoniousCount\": 1,\n  \"challengingCount\": 2,\n  \"summary\": \"Here yin Metal meets yin Wood, your nature and theirs, the pairing Four Pillars readers look at first. They respond to your plans and pressure, which can bring focus to the pair as long as your hand stays light. Cooperation feels unforced where your close bonds and their early home join in a six combination. Friction that can unsettle routines, and also free what was stuck, comes from a clash between your close bonds and their close bonds. Whenever you feel the urge to fix something for them, offering instead of directing may land better.\"\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "262976ce-b86e-4f4f-9e4c-8ef0268ec2b4",
+							"id": "4cb0dda5-3558-4557-ac7c-07a4aa581922",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -1428,7 +1428,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1444,12 +1444,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "0cc498fc-797e-4958-87bf-3b3bee7a6ab4",
+							"id": "f8cac65a-9418-4899-88d2-f83e6032c705",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -1485,7 +1485,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1506,7 +1506,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "eba24eb5-fda6-439a-acbc-aa1f9f741bd2",
+							"id": "d0809970-5cad-4957-af5d-b6493bdbaf44",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -1542,7 +1542,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1569,7 +1569,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "2bf3cbb6-6e09-440a-bc44-248283a7e965",
+							"id": "90015bce-3ab7-4d9c-a7d8-571f66745de3",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -1605,7 +1605,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1626,7 +1626,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "0d0abba5-9f3d-48b5-8cde-db88ee6eed0a",
+							"id": "67a5fb7b-11bc-4d88-94b0-188efea07944",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -1662,7 +1662,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8.278093777172167,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -2.0620529164558423,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
+									"raw": "{\n  \"personA\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 1.9869702329218555,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"personB\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": -1.9113091306710004,\n    \"latitude\": 0,\n    \"longitude\": 116.4,\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  }\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1689,7 +1689,7 @@
 					}
 				},
 				{
-					"id": "f5c36394-8c4c-48de-8037-715a07ab0769",
+					"id": "8d26d899-3092-4327-b59f-c6f22aa3bde5",
 					"name": "Calculate BaZi annual forecast - Liu Nian yearly pillar API",
 					"request": {
 						"name": "Calculate BaZi annual forecast - Liu Nian yearly pillar API",
@@ -1745,7 +1745,7 @@
 						},
 						"body": {
 							"mode": "raw",
-							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+							"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 							"options": {
 								"raw": {
 									"language": "json"
@@ -1755,7 +1755,7 @@
 					},
 					"response": [
 						{
-							"id": "bce7e582-2a83-4c96-aeec-dbc6ffede49e",
+							"id": "701b0c8e-60e9-465c-83a5-fc2ecb0e9caa",
 							"name": "Annual pillar, its relation to the Day Master, and the natal interactions",
 							"originalRequest": {
 								"url": {
@@ -1791,7 +1791,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1807,12 +1807,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"birthData\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8,\n    \"latitude\": 0,\n    \"longitude\": 116.4\n  },\n  \"conventions\": {\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"year\": 2026,\n  \"annualPillar\": {\n    \"id\": \"bing-wu\",\n    \"number\": 43,\n    \"stem\": {\n      \"id\": \"geng\",\n      \"chinese\": \"庚\",\n      \"pinyin\": \"gēng\",\n      \"element\": \"Metal\",\n      \"polarity\": \"yang\",\n      \"elementLocalized\": \"Metal\"\n    },\n    \"branch\": {\n      \"id\": \"wu\",\n      \"chinese\": \"午\",\n      \"pinyin\": \"wǔ\",\n      \"animal\": \"horse\",\n      \"element\": \"Fire\",\n      \"polarity\": \"yang\",\n      \"animalLocalized\": \"Caballo\",\n      \"elementLocalized\": \"Fuego\"\n    },\n    \"naYin\": \"Water of the Sky River\",\n    \"naYinChinese\": \"天河水\"\n  },\n  \"animal\": \"horse\",\n  \"tenGod\": {\n    \"id\": \"rob-wealth\",\n    \"name\": \"Rob Wealth\",\n    \"chinese\": \"劫財\",\n    \"pinyin\": \"jié cái\",\n    \"category\": \"peer\",\n    \"keynote\": \"Drive, nerve, and competition for the same ground\",\n    \"nameLocalized\": \"Roba Riqueza\"\n  },\n  \"branchTenGod\": {\n    \"id\": \"rob-wealth\",\n    \"name\": \"Rob Wealth\",\n    \"chinese\": \"劫財\",\n    \"pinyin\": \"jié cái\",\n    \"category\": \"peer\",\n    \"keynote\": \"Drive, nerve, and competition for the same ground\",\n    \"nameLocalized\": \"Roba Riqueza\"\n  },\n  \"yearBranchRelation\": \"same\",\n  \"benMingNian\": true,\n  \"yearBranchRelationMeaning\": \"The year returns the birth animal, which happens once every twelve years and is the year known as ben ming nian. Tradition treats the return of the natal branch as a year for care and consolidation rather than for expansion, on the reasoning that the year and the chart occupy the same position and neither can give ground.\",\n  \"interactions\": [\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    },\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    }\n  ],\n  \"summary\": \"In 2026 the annual pillar is bing-wu, which meets the Day Master as Direct Officer. That relation works like this: Control arriving at the opposite polarity, which makes it structure rather than force: rules, office, standing, and the discipline of answering to something. It steadies a strong chart and confines a weak one, because either way it asks the Day Master to spend.\",\n  \"animalLocalized\": \"Caballo\"\n}",
+							"body": "{\n  \"birthData\": {\n    \"date\": \"1990-06-15\",\n    \"time\": \"14:30:00\",\n    \"timezone\": 8,\n    \"latitude\": 0,\n    \"longitude\": 116.4\n  },\n  \"conventions\": {\n    \"dayBoundary\": \"split-zi\",\n    \"yearBoundary\": \"li-chun\",\n    \"hourClock\": \"clock\"\n  },\n  \"year\": 2026,\n  \"annualPillar\": {\n    \"id\": \"bing-wu\",\n    \"number\": 43,\n    \"stem\": {\n      \"id\": \"geng\",\n      \"chinese\": \"庚\",\n      \"pinyin\": \"gēng\",\n      \"element\": \"Metal\",\n      \"polarity\": \"yang\",\n      \"elementLocalized\": \"Metal\"\n    },\n    \"branch\": {\n      \"id\": \"wu\",\n      \"chinese\": \"午\",\n      \"pinyin\": \"wǔ\",\n      \"animal\": \"horse\",\n      \"element\": \"Fire\",\n      \"polarity\": \"yang\",\n      \"animalLocalized\": \"Caballo\",\n      \"elementLocalized\": \"Fuego\"\n    },\n    \"naYin\": \"Water of the Sky River\",\n    \"naYinChinese\": \"天河水\"\n  },\n  \"animal\": \"horse\",\n  \"tenGod\": {\n    \"id\": \"rob-wealth\",\n    \"name\": \"Rob Wealth\",\n    \"chinese\": \"劫財\",\n    \"pinyin\": \"jié cái\",\n    \"category\": \"peer\",\n    \"keynote\": \"Drive, nerve, and competition for the same ground\",\n    \"nameLocalized\": \"Roba Riqueza\"\n  },\n  \"branchTenGod\": {\n    \"id\": \"rob-wealth\",\n    \"name\": \"Rob Wealth\",\n    \"chinese\": \"劫財\",\n    \"pinyin\": \"jié cái\",\n    \"category\": \"peer\",\n    \"keynote\": \"Drive, nerve, and competition for the same ground\",\n    \"nameLocalized\": \"Roba Riqueza\"\n  },\n  \"yearBranchRelation\": \"same\",\n  \"benMingNian\": true,\n  \"yearBranchRelationMeaning\": \"The year returns the birth animal, which happens once every twelve years and is the year known as ben ming nian. Tradition treats the return of the natal branch as a year for care and consolidation rather than for expansion, on the reasoning that the year and the chart occupy the same position and neither can give ground.\",\n  \"interactions\": [\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    },\n    {\n      \"type\": \"clash\",\n      \"id\": \"wu-zi\",\n      \"chinese\": \"子午沖\",\n      \"pinyin\": \"zǐ wǔ chōng\",\n      \"quality\": \"challenging\",\n      \"positions\": [\n        \"year\",\n        \"month\"\n      ],\n      \"members\": [\n        \"zi\",\n        \"wu\"\n      ],\n      \"meaning\": \"Two Earthly Branches directly opposite on the cycle, six positions apart. A clash moves things: it breaks what was settled, and what it breaks is whatever the two positions govern. Not simply bad, and never quiet.\",\n      \"transformsTo\": \"Water\",\n      \"variety\": \"ungrateful\",\n      \"complete\": false\n    }\n  ],\n  \"summary\": \"2026 opens under Direct Officer, the traditional label for duty and fair standards, which the year stem sets as your main theme. Clear rules and honest dealing matter more, bringing out your steadiest self. Below that headline runs Seven Killings in the branch, which means pressure that builds resolve. The Horse is your birth animal, so the year is a twelve-year return that puts your sense of self in focus. Through a six combination, the year lends a hand to your later plans, though a snug tie can also hold things still. Loud but rarely deep, the stem clash between the year and your early home plays out on the surface, stem against stem. If a commitment no longer reflects who you are, renegotiating it openly might honor both sides.\",\n  \"animalLocalized\": \"Caballo\"\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "85076750-67b6-4b33-8467-378329d8f194",
+							"id": "f398d850-e32d-4779-a585-53d6493a881a",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -1848,7 +1848,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1864,12 +1864,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "0a539360-3f72-43dc-bb05-5e109795b7cd",
+							"id": "ac3309d6-7479-45f5-aadc-16286c4cc3c1",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -1905,7 +1905,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1926,7 +1926,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "89bd2f67-8298-4aef-8df5-192dcfe98d56",
+							"id": "39cf6872-46e5-4c1d-b5a5-4c858854bc4f",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -1962,7 +1962,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -1989,7 +1989,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "5d833a0b-bad0-428c-bd2c-34457df65bdf",
+							"id": "991b37fe-37ce-41af-ad77-9bc59840ea37",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -2025,7 +2025,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -2046,7 +2046,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "b5df8814-234d-4e5a-ac7f-07de009ea40e",
+							"id": "646d9f3c-a933-466f-aa5f-4bcaa4aacb67",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -2082,7 +2082,7 @@
 								"method": "POST",
 								"body": {
 									"mode": "raw",
-									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 9.803128571622608,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
+									"raw": "{\n  \"date\": \"1990-06-15\",\n  \"time\": \"14:30:00\",\n  \"timezone\": 3.907284264746835,\n  \"year\": 2026,\n  \"latitude\": 0,\n  \"longitude\": 116.4,\n  \"dayBoundary\": \"split-zi\",\n  \"yearBoundary\": \"li-chun\",\n  \"hourClock\": \"clock\"\n}",
 									"options": {
 										"raw": {
 											"language": "json"
@@ -2109,7 +2109,7 @@
 					}
 				},
 				{
-					"id": "3ad7a3a5-006e-4490-aa76-1b8f1ebfdd06",
+					"id": "b050ff58-9886-49ed-912c-7b978571a8ab",
 					"name": "List the 12 Chinese zodiac animals - Sheng Xiao sign catalogue",
 					"request": {
 						"name": "List the 12 Chinese zodiac animals - Sheng Xiao sign catalogue",
@@ -2174,7 +2174,7 @@
 					},
 					"response": [
 						{
-							"id": "24364e5b-7a32-41b1-8a50-7b09ac61959f",
+							"id": "62c3caf1-67cb-484f-8e8b-f6d6add8647a",
 							"name": "The zodiac animal catalogue.",
 							"originalRequest": {
 								"url": {
@@ -2231,7 +2231,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "ad343cd3-ce82-4d9f-87dd-43e1973f8c60",
+							"id": "6921c349-1acd-405a-80a9-6bb00a5a0a72",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -2283,12 +2283,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "f0d9d304-0d3e-49ce-95c8-d5fbcc648090",
+							"id": "cbefa210-c15c-4894-b987-9b70e104d0b7",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -2345,7 +2345,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "103d6802-aad7-4a32-bc79-6c7eb6247890",
+							"id": "56a9963c-fa9a-4f40-bf04-4358bf47e7b7",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -2408,7 +2408,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "737584e5-c855-466d-8c69-b4f9bd2a3b27",
+							"id": "ec096ebf-37cc-4875-97f8-c031b316df00",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -2465,7 +2465,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "ca6c7774-f9c1-4c7f-acd9-bf52d658c062",
+							"id": "56d33bc9-b4be-4c61-8ec7-6c271061f11f",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -2528,7 +2528,7 @@
 					}
 				},
 				{
-					"id": "6eaee2fa-089a-4604-91bd-f72567974dfa",
+					"id": "07cb3224-41bb-4985-9512-5fc95c99a47b",
 					"name": "Get one Chinese zodiac animal - Full sign profile with compatibility partners",
 					"request": {
 						"name": "Get one Chinese zodiac animal - Full sign profile with compatibility partners",
@@ -2590,7 +2590,7 @@
 					},
 					"response": [
 						{
-							"id": "152a6f1c-2e49-4183-8449-843adb088d26",
+							"id": "74a5f6cb-5aeb-4725-ab4f-def261e9802e",
 							"name": "Full animal profile.",
 							"originalRequest": {
 								"url": {
@@ -2648,7 +2648,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "e034b52a-ad0d-4e1d-9037-197d08dbad62",
+							"id": "bda801ef-f640-41ac-a9b3-6f627c203ea2",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -2701,12 +2701,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "e5480caa-d33d-4a9d-a001-3a571c1bb984",
+							"id": "22875a58-5695-4eb9-889d-93bd8fcb2d98",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -2764,7 +2764,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "e7f146fe-18a5-4ad5-9ab0-2ce3f56f8b7c",
+							"id": "e6d65e2b-35ab-474e-a7f3-62ed142bafba",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -2828,7 +2828,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "e9e8d6fc-0360-43fd-9f5a-936be4b93846",
+							"id": "a4f86dff-8129-4968-80ec-dfb8f2a3d02b",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -2886,7 +2886,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "d3cbcc03-cb47-474e-9f7c-985672dd9c8e",
+							"id": "deaa14dd-d333-4485-b92e-6e3ef700d86e",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -2950,7 +2950,7 @@
 					}
 				},
 				{
-					"id": "3a0697e1-9805-40ec-b4dd-adb094f56784",
+					"id": "fb049833-52c4-4484-997d-c8ced4b39149",
 					"name": "Find the Chinese zodiac animal for a birth date - Sheng Xiao calculator",
 					"request": {
 						"name": "Find the Chinese zodiac animal for a birth date - Sheng Xiao calculator",
@@ -3016,7 +3016,7 @@
 					},
 					"response": [
 						{
-							"id": "1a31198d-81d7-462b-8429-c82904942cc1",
+							"id": "747923d0-2ae5-4e0d-b5a9-1733283bf238",
 							"name": "The zodiac animal for this birth date.",
 							"originalRequest": {
 								"url": {
@@ -3073,7 +3073,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "793bdb56-e93c-4e22-bbcd-a9af591d34d3",
+							"id": "75abf142-d029-4cee-bcbf-61de7abd4583",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -3125,12 +3125,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "119097e3-f928-4b89-86c2-88123ea7a91f",
+							"id": "d0489852-f1a1-4ba1-b2a4-2b1661dd492c",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -3187,7 +3187,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "f503e500-2e6d-4f03-b2c8-bc1c3982e69e",
+							"id": "68ebef84-d44b-4a58-a567-a0213e258286",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -3250,7 +3250,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "8ea0b72f-94a6-4986-b9f7-a90a1045c1bc",
+							"id": "6eef2f10-fcc5-4a53-8145-af291f9dd8fc",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -3307,7 +3307,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "959d5a11-c579-4e89-9dbc-3baa6ffd269e",
+							"id": "02a1b9f9-c8c5-4801-ab9a-0561ad95a93b",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -3370,7 +3370,7 @@
 					}
 				},
 				{
-					"id": "5aa8b12a-1a84-44f4-9583-d1d4d595c316",
+					"id": "e3e4445d-161c-4f66-a50c-5ebde4271b6d",
 					"name": "Chinese zodiac compatibility - Trine, six harmony, clash and harm analysis",
 					"request": {
 						"name": "Chinese zodiac compatibility - Trine, six harmony, clash and harm analysis",
@@ -3440,7 +3440,7 @@
 					},
 					"response": [
 						{
-							"id": "49ed48e0-8fa6-4899-8fda-a9d7fe25a9f7",
+							"id": "3978fe9b-2540-4a1c-b347-3dd232489c48",
 							"name": "Compatibility between the two signs.",
 							"originalRequest": {
 								"url": {
@@ -3501,12 +3501,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"signs\": {\n    \"first\": {\n      \"id\": \"rat\",\n      \"name\": \"Rat\",\n      \"chinese\": \"鼠\",\n      \"pinyin\": \"shǔ\",\n      \"branch\": \"zi\",\n      \"element\": \"Water\",\n      \"polarity\": \"yang\",\n      \"nameLocalized\": \"Rata\",\n      \"elementLocalized\": \"Agua\"\n    },\n    \"second\": {\n      \"id\": \"rat\",\n      \"name\": \"Rat\",\n      \"chinese\": \"鼠\",\n      \"pinyin\": \"shǔ\",\n      \"branch\": \"zi\",\n      \"element\": \"Water\",\n      \"polarity\": \"yang\",\n      \"nameLocalized\": \"Rata\",\n      \"elementLocalized\": \"Agua\"\n    }\n  },\n  \"relationship\": \"trine\",\n  \"relationshipName\": \"Three Harmonies\",\n  \"relationshipChinese\": \"三合\",\n  \"relationshipPinyin\": \"sān hé\",\n  \"score\": 85,\n  \"verdict\": \"strong\",\n  \"summary\": \"The Rat and the Dragon sit in the same Water trine, four branches apart, which is the alliance the tradition rates most reliable over time.\",\n  \"strengths\": [\n    \"Reads a room and a situation faster than almost anyone, and turns the reading into a plan\"\n  ],\n  \"frictions\": [\n    \"Overthinks the entry point and lets a good opening close while the analysis runs\"\n  ],\n  \"advice\": \"Do not mistake ease for effort already made. Trines coast, and the pairing rewards whichever side keeps putting work in.\",\n  \"relationshipNameLocalized\": \"Tres Armonias\",\n  \"sharedElement\": \"Water\",\n  \"sharedElementLocalized\": \"Agua\"\n}",
+							"body": "{\n  \"signs\": {\n    \"first\": {\n      \"id\": \"rat\",\n      \"name\": \"Rat\",\n      \"chinese\": \"鼠\",\n      \"pinyin\": \"shǔ\",\n      \"branch\": \"zi\",\n      \"element\": \"Water\",\n      \"polarity\": \"yang\",\n      \"nameLocalized\": \"Rata\",\n      \"elementLocalized\": \"Agua\"\n    },\n    \"second\": {\n      \"id\": \"rat\",\n      \"name\": \"Rat\",\n      \"chinese\": \"鼠\",\n      \"pinyin\": \"shǔ\",\n      \"branch\": \"zi\",\n      \"element\": \"Water\",\n      \"polarity\": \"yang\",\n      \"nameLocalized\": \"Rata\",\n      \"elementLocalized\": \"Agua\"\n    }\n  },\n  \"relationship\": \"trine\",\n  \"relationshipName\": \"Three Harmonies\",\n  \"relationshipChinese\": \"三合\",\n  \"relationshipPinyin\": \"sān hé\",\n  \"score\": 85,\n  \"verdict\": \"strong\",\n  \"summary\": \"Your sign and theirs, Rat and Dragon, belong to the Water trine, a group the classics read as easy company. You readily give each other the benefit of the doubt, which saves time and occasionally lets a small slip pass unmentioned. Scouting is your part, reading people and situations fast and spotting an opening before it closes. They bring ambition and a strong presence, the sort that fills a room and raises the bar.\",\n  \"strengths\": [\n    \"Reads a room and a situation faster than almost anyone, and turns the reading into a plan\"\n  ],\n  \"frictions\": [\n    \"Overthinks the entry point and lets a good opening close while the analysis runs\"\n  ],\n  \"advice\": \"Where comfort keeps you on familiar ground, pick one unfamiliar place or plan to try together.\",\n  \"relationshipNameLocalized\": \"Tres Armonias\",\n  \"sharedElement\": \"Water\",\n  \"sharedElementLocalized\": \"Agua\"\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "8cc7eff7-a9ac-4142-8fe8-92fafa742d46",
+							"id": "7473bcf5-a3d3-41bf-a5ad-06717cb477de",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -3567,12 +3567,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "ec62e4fc-3924-43cc-aef6-7a2ab5038c76",
+							"id": "75cb083d-6141-4d1a-aab1-4027c4a484f2",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -3638,7 +3638,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "07afef49-631d-4f8b-bd16-927fa2a52ace",
+							"id": "f8761cb2-6c32-49cb-8805-47179d623ffb",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -3710,7 +3710,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "eeb620e2-398d-480b-84c1-2314fddb55de",
+							"id": "39a013c9-cf43-4b64-878f-414d10a64a5f",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -3776,7 +3776,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "9536e627-e1bd-47ff-a1b7-14351b9655fa",
+							"id": "974a8d45-a862-4eda-a055-7e0215f150ef",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -3848,12 +3848,12 @@
 					}
 				},
 				{
-					"id": "e3895c40-60b7-4e9b-9748-cf654e64d002",
+					"id": "cc4fd60d-1251-4041-9078-735b3419b19d",
 					"name": "Daily Chinese zodiac reading - Day pillar forecast by animal sign",
 					"request": {
 						"name": "Daily Chinese zodiac reading - Day pillar forecast by animal sign",
 						"description": {
-							"content": "Get the daily reading for one Chinese zodiac animal, built from the sexagenary day pillar rather than from a rotation of stock text. The day carries its own Earthly Branch, that branch stands in exactly one of six classical relations to the requested sign, and the reading is that relation applied to the sign temperament. Returns the day pillar, the relation, an energy rating, overview, love and career guidance, advice, and the sexagenary year in force with its Ben Ming Nian flag. Content is fixed for a given date and rolls over at midnight, by default UTC.",
+							"content": "Get the daily reading for one Chinese zodiac animal, built from the sexagenary day pillar rather than from a rotation of stock text. The day carries its own Earthly Branch, that branch stands in exactly one of six classical relations to the requested sign, and the reading is written for that relation, the day phase against the sign phase, and the sign temperament. Returns the day pillar, the relation, an energy rating, overview, love and career guidance, advice, and the sexagenary year in force with its Ben Ming Nian flag. Content is fixed for a given date and rolls over at midnight, by default UTC.",
 							"type": "text/plain"
 						},
 						"url": {
@@ -3922,7 +3922,7 @@
 					},
 					"response": [
 						{
-							"id": "f8ddfdd0-58a8-4d6d-bb07-0ed3bb7fce5f",
+							"id": "809b6af1-a2ab-458c-9ae1-a45ea4320c58",
 							"name": "The daily reading for this sign.",
 							"originalRequest": {
 								"url": {
@@ -3983,12 +3983,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"animal\": {\n    \"id\": \"rat\",\n    \"name\": \"Rat\",\n    \"chinese\": \"鼠\",\n    \"pinyin\": \"shǔ\",\n    \"branch\": \"zi\",\n    \"element\": \"Water\",\n    \"polarity\": \"yang\",\n    \"nameLocalized\": \"Rata\",\n    \"elementLocalized\": \"Agua\"\n  },\n  \"date\": \"2026-04-03\",\n  \"dayPillar\": {\n    \"id\": \"jia-zi\",\n    \"number\": 1,\n    \"stem\": \"jia\",\n    \"branch\": \"zi\",\n    \"animal\": \"rat\",\n    \"element\": \"Wood\"\n  },\n  \"relationship\": \"trine\",\n  \"energyRating\": 9,\n  \"overview\": \"The day sits in the Water trine with the Rat, one of the three-sign alliances the cycle divides into.\",\n  \"love\": \"An easy day for closeness. The trine removes the translation step, so what you meant is roughly what lands.\",\n  \"career\": \"Good for anything collaborative. Trine partners cooperate without negotiating first, so meetings run short.\",\n  \"advice\": \"Ask for the thing. Trine days are when a request costs the other person least.\",\n  \"year\": {\n    \"pillar\": \"bing-wu\",\n    \"animal\": \"horse\",\n    \"relationship\": \"clash\",\n    \"note\": \"The year branch clashes with the Rat, so the year asks for decisions the sign would rather defer.\",\n    \"animalLocalized\": \"Caballo\"\n  },\n  \"benMingNian\": false\n}",
+							"body": "{\n  \"animal\": {\n    \"id\": \"rat\",\n    \"name\": \"Rat\",\n    \"chinese\": \"鼠\",\n    \"pinyin\": \"shǔ\",\n    \"branch\": \"zi\",\n    \"element\": \"Water\",\n    \"polarity\": \"yang\",\n    \"nameLocalized\": \"Rata\",\n    \"elementLocalized\": \"Agua\"\n  },\n  \"date\": \"2026-04-03\",\n  \"dayPillar\": {\n    \"id\": \"ding-wei\",\n    \"number\": 44,\n    \"stem\": \"ding\",\n    \"branch\": \"wei\",\n    \"animal\": \"goat\",\n    \"element\": \"Fire\"\n  },\n  \"relationship\": \"harm\",\n  \"energyRating\": 5,\n  \"overview\": \"Small inefficiencies show up in odd places, and a simpler route around them is usually close at hand. Chinese calendar entries name the day Fire Goat, an animal in a harm with your Rat, the sideways pairing that hinders more than it opposes. Opposite your sign in polarity, the Fire of the stem is ruled by your Water, the steadier kind of material your element directs. Diligence shows up readily, one careful step after another, with pleasure in effort that shows its result.\",\n  \"love\": \"Patience with someone having an off day keeps closeness intact while things settle.\",\n  \"career\": \"A schedule or a checklist suits you, and keeping one current is satisfying work.\",\n  \"advice\": \"Once something feels slightly off, you could slow down and let it surface.\",\n  \"year\": {\n    \"pillar\": \"bing-wu\",\n    \"animal\": \"horse\",\n    \"relationship\": \"clash\",\n    \"note\": \"Squarely opposed, your Rat and the Horse year meet in a clash that stirs things up and invites a lighter grip.\",\n    \"animalLocalized\": \"Caballo\"\n  },\n  \"benMingNian\": false\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "db382946-5e0f-471c-8744-27cd2b4c5425",
+							"id": "ce76c029-e6fb-4c3e-8b87-6834bed499ea",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -4049,12 +4049,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "90c33b69-53ef-4b5e-a5a6-b4fb5f0c6c84",
+							"id": "3b4edc46-2e67-4f0f-8b4f-e6bfa416a381",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -4120,7 +4120,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "aacf972d-874c-4654-aa91-bb1c43b6e760",
+							"id": "d7af8fab-b6df-432b-ba7f-c24085447d20",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -4192,7 +4192,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "ed19f0ed-3be8-465d-9125-72c8c4128f64",
+							"id": "136a7b44-0682-4ecc-b919-f1dd501169b1",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -4258,7 +4258,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "debf120b-60fe-45ec-8f22-b4a4dcc6975f",
+							"id": "85134bae-4586-4a1b-a1b6-3b0c855a0fa0",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -4330,7 +4330,7 @@
 					}
 				},
 				{
-					"id": "7b3f1500-c508-4d62-9366-8f41a9ae0e49",
+					"id": "a9aeffaa-92b5-469b-b5c0-30d9022a09b5",
 					"name": "List the 24 solar terms - Jie Qi calendar API with exact instants",
 					"request": {
 						"name": "List the 24 solar terms - Jie Qi calendar API with exact instants",
@@ -4392,7 +4392,7 @@
 					},
 					"response": [
 						{
-							"id": "31940db0-9dd8-4397-b494-6b065d38fe6d",
+							"id": "410b17ae-74ad-4e4d-adf0-4b262048fa7a",
 							"name": "The 24 solar terms of the year, in chronological order from Li Chun.",
 							"originalRequest": {
 								"url": {
@@ -4450,7 +4450,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "86abcf02-de2c-42a5-8ee4-423f5c121da7",
+							"id": "bdc626df-7249-436c-bc26-60c67fc20fe5",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -4503,12 +4503,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "2b576580-839f-4c09-9e4b-1aa22802736a",
+							"id": "c0bcf18b-f1fd-4e40-aafd-d5eb06967086",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -4566,7 +4566,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "31cef949-1490-4c8b-aabd-1186155e74ef",
+							"id": "da9a619c-5ce5-457a-945e-0061ed1bb043",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -4630,7 +4630,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "b526948b-a046-453b-9777-f0226d30a354",
+							"id": "44c3711f-1165-449b-9614-36c4cef53d94",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -4688,7 +4688,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "9856a89d-bd77-492a-8408-4884feaa7c9b",
+							"id": "d2ffcee7-5a40-43ad-9465-c12690f746d4",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -4752,7 +4752,7 @@
 					}
 				},
 				{
-					"id": "1ed78fcf-ebf7-4b8a-a8ab-e11294ca2830",
+					"id": "79f3d85e-3453-4498-9b15-980861810c03",
 					"name": "Convert lunar and Gregorian dates - Chinese lunisolar calendar API",
 					"request": {
 						"name": "Convert lunar and Gregorian dates - Chinese lunisolar calendar API",
@@ -4818,7 +4818,7 @@
 					},
 					"response": [
 						{
-							"id": "03b05d46-0056-4303-bb26-5b14694b0cda",
+							"id": "92b7145b-ac82-4009-99e3-0877b8c5b6bf",
 							"name": "The converted date, in both calendars.",
 							"originalRequest": {
 								"url": {
@@ -4875,7 +4875,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "5ec7e8b9-4514-488c-aa3a-389829312212",
+							"id": "f1041d30-ca1b-416d-99d7-99d076ec9f6c",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -4927,12 +4927,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "b5b39c09-e20f-4fc6-a9a3-8e80ef764f5f",
+							"id": "bcee2ea4-1d7f-4db6-88a7-de08f98a11fc",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -4989,7 +4989,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "b70b9f45-762a-4e67-b509-b2bc405e9f9d",
+							"id": "79a606aa-c112-495b-aed5-d6ea592b67ec",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -5052,7 +5052,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "8dec5c22-7207-4b18-bac2-d115c6fbdc63",
+							"id": "73503c03-ccae-4328-a72a-12c8d3769d3f",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -5109,7 +5109,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "7607d177-f447-4f2f-be07-df474af7ae51",
+							"id": "12f0423e-fad9-4c65-b4fd-ec22db653ca7",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -5172,7 +5172,7 @@
 					}
 				},
 				{
-					"id": "e3c3f6b2-3b44-4103-8d5c-0ab3a2467eac",
+					"id": "ee615203-039c-4b90-ad2e-ac60f222fba5",
 					"name": "Get the almanac for a day - Tong Shu API with day officers and mansions",
 					"request": {
 						"name": "Get the almanac for a day - Tong Shu API with day officers and mansions",
@@ -5234,7 +5234,7 @@
 					},
 					"response": [
 						{
-							"id": "410554b2-f83b-4397-b8ad-53885df9c1d4",
+							"id": "4f81eaeb-a07c-4385-995f-666dcf4570cc",
 							"name": "The almanac reading for the day.",
 							"originalRequest": {
 								"url": {
@@ -5292,7 +5292,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "240d2375-bd9d-46b9-af21-f89360b3cb1e",
+							"id": "5976239b-36a1-41c7-b935-f9acbafcd9d5",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -5345,12 +5345,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "9bbf50f9-1338-4327-8d7a-f8f860fe3920",
+							"id": "3e8c0e7a-c4c3-48f8-8e29-9e4ec96e29d5",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -5408,7 +5408,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "8178b562-b1b3-48dd-902f-eec88f40858d",
+							"id": "e634aa57-db9a-4757-b908-934d0b24ca31",
 							"name": "The date is outside the supported range.",
 							"originalRequest": {
 								"url": {
@@ -5466,7 +5466,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "d0acc12f-9a6e-41fd-ab6d-7b2876e4795f",
+							"id": "366dfe36-e122-4884-bcf9-069d3c54caa7",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -5530,7 +5530,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "1ede76f7-b7ea-4299-b666-34597fb18a2f",
+							"id": "479147dc-cea9-4c94-a933-9c0c859d1e45",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -5588,7 +5588,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "0279a54e-a68e-46bc-af7f-e0646325eab3",
+							"id": "b1711254-ca33-4aae-b178-aa06b882aec1",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -5652,7 +5652,7 @@
 					}
 				},
 				{
-					"id": "100f8b55-42bf-4c42-b434-06e2f0a61737",
+					"id": "f5996dfb-6edc-431e-95ff-072e7953a66c",
 					"name": "Get a month of almanac days - Chinese calendar month view API",
 					"request": {
 						"name": "Get a month of almanac days - Chinese calendar month view API",
@@ -5717,7 +5717,7 @@
 					},
 					"response": [
 						{
-							"id": "29da0e1c-fa9e-4f22-a420-137d7067c475",
+							"id": "d197affa-c96f-423a-9ce6-700e68ceba35",
 							"name": "Every day of the month, with the solar terms it contains.",
 							"originalRequest": {
 								"url": {
@@ -5774,7 +5774,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "e2c4de20-bcbe-4ca2-bdda-4f2df851963b",
+							"id": "62441c36-2269-4bb1-a978-b1ddef778ff8",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -5826,12 +5826,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "a9b8b67a-8a9c-494a-b0b6-a04f19646250",
+							"id": "52b15bb7-f148-44f4-9a1d-18343d379f90",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -5888,7 +5888,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "1045a870-e1fc-4ba6-8f42-4d9478613b4d",
+							"id": "1e5ec775-1b84-4b8d-af1d-fa1f5557322e",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -5951,7 +5951,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "6a67e4d6-b025-4b87-89f0-72f62d8ae0a8",
+							"id": "cce2c950-756e-4f0b-aff4-9ca3c2135b29",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -6008,7 +6008,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "d76ab874-7050-4556-956b-98ff2372f3dc",
+							"id": "fc6b1087-a707-4d53-aa46-e4162b3a00c6",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -6071,7 +6071,7 @@
 					}
 				},
 				{
-					"id": "86b5f23b-ca4e-4b2e-a2df-623635b46af2",
+					"id": "18c611e0-12fb-421e-90c2-c4613cf45e6d",
 					"name": "Find auspicious days - Chinese date selection API for weddings and openings",
 					"request": {
 						"name": "Find auspicious days - Chinese date selection API for weddings and openings",
@@ -6137,7 +6137,7 @@
 					},
 					"response": [
 						{
-							"id": "2c50d03a-08ca-4f19-b009-1da244ce3c31",
+							"id": "21bcc0ea-fabf-469d-88c0-ea13ca441b34",
 							"name": "The favoured days inside the range.",
 							"originalRequest": {
 								"url": {
@@ -6194,7 +6194,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "bab9504b-150d-49a5-bf3c-e90106ea1591",
+							"id": "bcd15e76-115c-41a7-b49e-ac8417c59e9c",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -6246,12 +6246,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "4a667cdb-ea7d-4c8a-a9ab-9e44598c2e3a",
+							"id": "55269a33-2b28-405c-95fb-fa915f726ea1",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -6308,7 +6308,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "2e10bd8f-9159-48db-8407-d34489ccc070",
+							"id": "7eed6ca0-7187-4462-89fc-e6686ab3b32b",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -6371,7 +6371,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "4184ffe3-24b2-4de1-ab30-70b31a750886",
+							"id": "19e4327a-8823-4a46-9afe-58f0a461c684",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -6428,7 +6428,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "41f7e264-2812-4cc6-8127-ffd5c1e72d3c",
+							"id": "d9afd586-8487-4369-ab7d-45b445e75f4d",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -6491,7 +6491,7 @@
 					}
 				},
 				{
-					"id": "a4f2d67d-113b-41de-91cc-bf96d655170e",
+					"id": "a8abd828-682d-4a09-a756-6ca2d266f199",
 					"name": "List the five elements - Wu Xing API with generating and controlling cycles",
 					"request": {
 						"name": "List the five elements - Wu Xing API with generating and controlling cycles",
@@ -6555,7 +6555,7 @@
 					},
 					"response": [
 						{
-							"id": "1b3879ad-7220-4421-9044-db8c7551c442",
+							"id": "cba57f70-97fa-4679-8ad1-c9f61275af96",
 							"name": "The five phases with both cycles.",
 							"originalRequest": {
 								"url": {
@@ -6611,7 +6611,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "5ab3adc4-1025-48f5-8e0a-c6a82a5237f9",
+							"id": "e6d293b3-19b5-426b-8ea6-d92bd97af4fe",
 							"name": "Validation error. `issues[]` lists every failed field.",
 							"originalRequest": {
 								"url": {
@@ -6662,12 +6662,12 @@
 									"value": "application/json"
 								}
 							],
-							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 9015.426653202532,\n      \"maximum\": 2355.745666809669,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 4491.221410849597,\n      \"maximum\": 350.77626999593826,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
+							"body": "{\n  \"error\": \"string\",\n  \"code\": \"validation_error\",\n  \"doc_url\": \"string\",\n  \"issues\": [\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 854.0152610886087,\n      \"maximum\": 258.88080811361516,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    },\n    {\n      \"path\": \"string\",\n      \"message\": \"string\",\n      \"code\": \"string\",\n      \"expected\": \"string\",\n      \"minimum\": 8653.712636674274,\n      \"maximum\": 5882.464387571686,\n      \"inclusive\": false,\n      \"format\": \"string\",\n      \"pattern\": \"string\"\n    }\n  ]\n}",
 							"cookie": [],
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "aa00d132-8218-4ee1-931a-30f7cfb77765",
+							"id": "f8212b98-da7f-455b-9372-5d626182279e",
 							"name": "Invalid or missing API key",
 							"originalRequest": {
 								"url": {
@@ -6723,7 +6723,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "0a04b351-d5e5-4de6-b0f1-e7a3b69793a0",
+							"id": "4e400d52-2270-4319-bb93-4cb148077984",
 							"name": "Method not allowed. The path exists but only responds to the methods listed in `allow[]` and the `Allow` response header.",
 							"originalRequest": {
 								"url": {
@@ -6785,7 +6785,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "8abeef87-32e1-4711-a807-45adfc65df4b",
+							"id": "7756d87c-6c6f-4b40-a6db-cb06631e1631",
 							"name": "Monthly rate limit exceeded",
 							"originalRequest": {
 								"url": {
@@ -6841,7 +6841,7 @@
 							"_postman_previewlanguage": "json"
 						},
 						{
-							"id": "89f20ad0-0655-4151-b207-f5521e62659b",
+							"id": "406bd318-1407-4b67-8b50-ec6558dae16f",
 							"name": "Internal server error",
 							"originalRequest": {
 								"url": {
@@ -6942,7 +6942,7 @@
 		]
 	},
 	"info": {
-		"_postman_id": "fa89fe69-bf19-4b89-9a28-e1aa6376bb0b",
+		"_postman_id": "44edd791-feef-4e58-bf0e-f49bb4ba7ad4",
 		"name": "Chinese Astrology API",
 		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
 		"description": {
