@@ -2992,6 +2992,26 @@
 			"DivisionalChartResponse": {
 				"type": "object",
 				"properties": {
+					"interpretation": {
+						"type": "object",
+						"properties": {
+							"summary": {
+								"type": "string",
+								"example": "The Dasamsa narrows your birth chart down to career and the role you hold, and here its Lagna is Aquarius. Its lord, Saturn, withdraws to the eighth bhava of hidden depths, which turns the work you are known for inward, toward study, release and reflection.",
+								"description": "The division at a glance in two sentences: the life area this varga reads and the rashi on its Lagna (ascendant), then where the varga Lagna lord sits, by bhava."
+							},
+							"detailed": {
+								"type": "string",
+								"example": "You approach profession and reputation from a thoughtful distance, questioning how things are usually done. Right at the doorway of this area, the Lagna of your Dasamsa has company, as Jupiter adds faith and a generous first word.\n\nSaturn takes the grounded tone of Virgo into the role you play in public, relying on results more than promises. In the rashi of Mercury, a friendly ruler by nature, Saturn meets little resistance in your Dasamsa.\n\nFrom the eleventh bhava of networks and aims, the Sun, the karaka or significator of authority, adds to this area step by step through effort and contacts. Wherever dignity holds in your Dasamsa, this area gains backing: a dignity repeated from birth anchors Mars, and a Vargottama link ties Rahu and Ketu to birth. Mars gives you quick decisive action, so should a role ask more of you than you planned, answer with that.",
+								"description": "The varga read in three paragraphs: how the Lagna rashi meets this life area and each graha on the Lagna; the Lagna lord by the element of its rashi, where that rashi and its bhava pull apart, and its dignity and Vargottama standing in one line; the natural significator (karaka) of the division, or in D2 the Sun and Moon halves, then the other grahas exalted, in own rashi, debilitated or Vargottama here and a bhava holding three or more grahas, closed on the strongest of those facts. Paragraphs, where there is more than one, are separated by a blank line (\\n\\n)."
+							}
+						},
+						"required": [
+							"summary",
+							"detailed"
+						],
+						"description": "Reading of this divisional chart written for this birth: the life area of the division read through its own Lagna, Lagna lord, dignities and Vargottama grahas. Every fact it names is in this response."
+					},
 					"division": {
 						"type": "object",
 						"properties": {
@@ -3296,6 +3316,7 @@
 					}
 				},
 				"required": [
+					"interpretation",
 					"division",
 					"frame",
 					"chart",
@@ -4332,7 +4353,7 @@
 								},
 								"deity": {
 									"type": "string",
-									"example": "Pitris (Ancestors)",
+									"example": "Pitris (ancestral spirits)",
 									"description": "Presiding deity of the nakshatra from Vedic mythology. Influences the spiritual quality and karmic themes of the planet placement."
 								},
 								"symbol": {
@@ -4342,8 +4363,8 @@
 								},
 								"characteristics": {
 									"type": "string",
-									"example": "Magha natives are proud, authoritative, and deeply connected to their heritage. They often find themselves in leadership roles.",
-									"description": "Personality traits and behavioral tendencies when a planet occupies this nakshatra. Used for character analysis and prediction."
+									"example": "Magha, the bountiful, is the star of the Pitris, the ancestral spirits, and its symbol is the royal throne. It is traditionally said to signify dignity, lineage and an authority rooted in what came before, and muhurta texts class it among the fierce stars.",
+									"description": "What the nakshatra traditionally signifies: the meaning of its name, its deity and symbol, its themes in classical Jyotish texts and its muhurta class (light, soft, sharp, fierce, fixed, movable or mixed). The same catalogue text for any graha in this nakshatra."
 								}
 							},
 							"required": [
@@ -4368,16 +4389,16 @@
 								},
 								"energy": {
 									"type": "string",
-									"example": "Masculine, Fire",
-									"description": "Elemental and gender classification of the rashi (Masculine/Feminine, Fire/Earth/Air/Water)."
+									"example": "Aditya Indra",
+									"description": "Aditya (solar deity) governing this rashi in Vedic tradition."
 								},
 								"characteristics": {
 									"type": "string",
-									"example": "Intellectual, able to show restraint, comfortable with power, indulge in political games, manipulative",
-									"description": "Key personality traits and behavioral tendencies of this zodiac sign in Vedic astrology."
+									"example": "Simha, the Lion, is a fixed fire sign ruled by the Sun and named a royal sign in classical texts. Jyotish reads it as the sign of dignity, authority, generosity and the will to lead.",
+									"description": "What the rashi traditionally signifies: its quality (movable, fixed or dual), element and ruling graha, and its themes in classical Jyotish texts. The same catalogue text for any graha in this rashi."
 								}
 							},
-							"description": "Vedic zodiac sign (rashi) details including Sanskrit name, symbol, elemental energy, and personality characteristics. Present when interpretation data is available."
+							"description": "Vedic zodiac sign (rashi) details including Sanskrit name, symbol, governing Aditya, and traditional significations. Present when interpretation data is available."
 						},
 						"isRetrograde": {
 							"type": "boolean",
@@ -4433,7 +4454,7 @@
 							"lord": "Sun",
 							"deity": "Agni (fire god)",
 							"symbol": "Razor or Blade",
-							"characteristics": "Krittika natives are known for their sharp intellect, courage, and independent nature. They possess a fiery determination and often stand out as leaders in their field."
+							"characteristics": "Krittika is the old name of the Pleiades, presided over by Agni, the fire god, and marked by a razor or blade. Classical texts link it with sharp discernment, plain speech and cutting away what is not essential, and muhurta texts rank it as mixed, both soft and sharp."
 						},
 						"isRetrograde": false,
 						"house": 9,
@@ -4444,7 +4465,7 @@
 							"vedicName": "Vrishabha",
 							"symbol": "Bull",
 							"energy": "Aryaman Aditya",
-							"characteristics": "Value family, traditions, distinguished in nature"
+							"characteristics": "Vrishabha, the Bull, is a fixed earth sign ruled by Venus. Jyotish reads it as the sign of steadiness, endurance, comfort and lasting value, slow to change and patient in building."
 						}
 					},
 					"description": "Everything computed for one graha: its rashi, degree in rashi and sidereal longitude, the nakshatra and pada it falls in, its Whole Sign house from the Lagna, retrogression, combustion where the question applies, and the Baladi avastha. Lagna carries the same shape as a planet."
@@ -4467,7 +4488,7 @@
 							"lord": "Sun",
 							"deity": "Agni (fire god)",
 							"symbol": "Razor or Blade",
-							"characteristics": "Krittika natives are known for their sharp intellect, courage, and independent nature. They possess a fiery determination and often stand out as leaders in their field."
+							"characteristics": "Krittika is the old name of the Pleiades, presided over by Agni, the fire god, and marked by a razor or blade. Classical texts link it with sharp discernment, plain speech and cutting away what is not essential, and muhurta texts rank it as mixed, both soft and sharp."
 						},
 						"isRetrograde": false,
 						"house": 9,
@@ -4478,7 +4499,7 @@
 							"vedicName": "Vrishabha",
 							"symbol": "Bull",
 							"energy": "Aryaman Aditya",
-							"characteristics": "Value family, traditions, distinguished in nature"
+							"characteristics": "Vrishabha, the Bull, is a fixed earth sign ruled by Venus. Jyotish reads it as the sign of steadiness, endurance, comfort and lasting value, slow to change and patient in building."
 						}
 					}
 				},
@@ -9366,8 +9387,8 @@
 						},
 						"characteristics": {
 							"type": "string",
-							"example": "Creative, idealistic in nature, headstrong, good leader",
-							"description": "Key personality traits and behavioral tendencies of natives born under this rashi."
+							"example": "Mesha, the Ram, is a movable fire sign ruled by Mars. Classical texts tie it to courage, and Jyotish reads it as the sign of initiative, directness and the first push of any cycle.",
+							"description": "What the rashi traditionally signifies: its quality (movable, fixed or dual), element and ruling graha, and its themes in classical Jyotish texts."
 						}
 					},
 					"required": [
@@ -9416,8 +9437,8 @@
 					},
 					"characteristics": {
 						"type": "string",
-						"example": "Creative, idealistic in nature, headstrong, good leader",
-						"description": "Key personality traits and behavioral tendencies of natives born under this rashi."
+						"example": "Mesha, the Ram, is a movable fire sign ruled by Mars. Classical texts tie it to courage, and Jyotish reads it as the sign of initiative, directness and the first push of any cycle.",
+						"description": "What the rashi traditionally signifies: its quality (movable, fixed or dual), element and ruling graha, and its themes in classical Jyotish texts."
 					}
 				},
 				"required": [
@@ -9467,31 +9488,31 @@
 						},
 						"symbol": {
 							"type": "string",
-							"example": "Horse's Head",
+							"example": "Horse Head",
 							"description": "Traditional symbol representing this nakshatra. Reflects its core nature and energy."
 						},
 						"characteristics": {
 							"type": "string",
-							"example": "Energetic, pioneering, natural problem-solvers.",
-							"description": "Personality traits, behavioral tendencies, and life themes for natives born under this nakshatra."
+							"example": "Ashwini belongs to the Ashwini Kumaras, the horse-headed twin gods, and its symbol is the head of a horse. Tradition reads it as the star of swift starts, quick skill and ready help, and muhurta texts count it among the light stars.",
+							"description": "What the nakshatra traditionally signifies: the meaning of its name, its deity and symbol, its themes in classical Jyotish texts and its muhurta class (light, soft, sharp, fierce, fixed, movable or mixed)."
 						},
 						"remedies": {
 							"type": "object",
 							"properties": {
 								"mantras": {
 									"type": "string",
-									"example": "Mantras to the Ashwini Kumaras are the traditional devotion for this star.",
-									"description": "Recommended mantras for this nakshatra to enhance positive qualities."
+									"example": "Its mantras are traditionally addressed to its presiding deity: Ashwini Kumaras.",
+									"description": "The presiding deity to whom tradition addresses the mantras of this nakshatra."
 								},
 								"gemstones": {
 									"type": "string",
-									"example": "Cat's eye or garnet to harness Ketu's energy.",
-									"description": "Recommended gemstones aligned with the ruling planet of this nakshatra."
+									"example": "The gem traditionally tied to its lord, Ketu, is chrysoberyl cat eye.",
+									"description": "The navaratna gem of the graha that rules this nakshatra."
 								},
 								"rituals": {
 									"type": "string",
-									"example": "Early morning meditation and engaging in acts of charity.",
-									"description": "Spiritual practices and daily rituals beneficial for natives of this nakshatra."
+									"example": "On days when the Moon is in this star, muhurta texts favor learning, the arts, crafts and adornment.",
+									"description": "What muhurta texts favor or set aside on days when the Moon is in this nakshatra, by its muhurta class."
 								}
 							},
 							"required": [
@@ -9550,31 +9571,31 @@
 					},
 					"symbol": {
 						"type": "string",
-						"example": "Horse's Head",
+						"example": "Horse Head",
 						"description": "Traditional symbol representing this nakshatra. Reflects its core nature and energy."
 					},
 					"characteristics": {
 						"type": "string",
-						"example": "Energetic, pioneering, natural problem-solvers.",
-						"description": "Personality traits, behavioral tendencies, and life themes for natives born under this nakshatra."
+						"example": "Ashwini belongs to the Ashwini Kumaras, the horse-headed twin gods, and its symbol is the head of a horse. Tradition reads it as the star of swift starts, quick skill and ready help, and muhurta texts count it among the light stars.",
+						"description": "What the nakshatra traditionally signifies: the meaning of its name, its deity and symbol, its themes in classical Jyotish texts and its muhurta class (light, soft, sharp, fierce, fixed, movable or mixed)."
 					},
 					"remedies": {
 						"type": "object",
 						"properties": {
 							"mantras": {
 								"type": "string",
-								"example": "Mantras to the Ashwini Kumaras are the traditional devotion for this star.",
-								"description": "Recommended mantras for this nakshatra to enhance positive qualities."
+								"example": "Its mantras are traditionally addressed to its presiding deity: Ashwini Kumaras.",
+								"description": "The presiding deity to whom tradition addresses the mantras of this nakshatra."
 							},
 							"gemstones": {
 								"type": "string",
-								"example": "Cat's eye or garnet to harness Ketu's energy.",
-								"description": "Recommended gemstones aligned with the ruling planet of this nakshatra."
+								"example": "The gem traditionally tied to its lord, Ketu, is chrysoberyl cat eye.",
+								"description": "The navaratna gem of the graha that rules this nakshatra."
 							},
 							"rituals": {
 								"type": "string",
-								"example": "Early morning meditation and engaging in acts of charity.",
-								"description": "Spiritual practices and daily rituals beneficial for natives of this nakshatra."
+								"example": "On days when the Moon is in this star, muhurta texts favor learning, the arts, crafts and adornment.",
+								"description": "What muhurta texts favor or set aside on days when the Moon is in this nakshatra, by its muhurta class."
 							}
 						},
 						"required": [
@@ -12220,7 +12241,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "Get divisional chart (Varga) - D2 to D60 Calculator",
-				"description": "Calculate any Vedic divisional chart (Varga) from D2 Hora to D60 Shashtiamsa. Divisional charts divide each zodiac sign into smaller segments to reveal detailed insights about specific life areas: wealth (D2), siblings (D3), property (D4), children (D7), marriage (D9), career (D10), parents (D12), vehicles (D16), spirituality (D20), education (D24), strength (D27), misfortunes (D30), merit (D40), character (D45), and past life karma (D60). Based on Brihat Parashara Hora Shastra (BPHS) Shodasha Varga system. Detects Vargottama planets (same sign in D1 and selected chart).",
+				"description": "Calculate any Vedic divisional chart (Varga) from D2 Hora to D60 Shashtiamsa. Divisional charts divide each zodiac sign into smaller segments to reveal detailed insights about specific life areas: wealth (D2), siblings (D3), property (D4), children (D7), marriage (D9), career (D10), parents (D12), vehicles (D16), spirituality (D20), education (D24), strength (D27), misfortunes (D30), merit (D40), character (D45), and past life karma (D60). Based on Brihat Parashara Hora Shastra (BPHS) Shodasha Varga system. Detects Vargottama planets (same sign in D1 and selected chart). Every chart carries a reading written for this birth: the division read through its own Lagna, Lagna lord, dignities and Vargottama grahas for the life area it serves.",
 				"security": [
 					{
 						"apiKey": []
@@ -34817,7 +34838,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "List all 12 Rashis - Vedic Zodiac Signs Reference",
-				"description": "Get the complete list of 12 rashis (zodiac signs) in Vedic astrology. Returns Sanskrit names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and personality characteristics for each rashi. Reference data for Mesha through Meen. Essential for zodiac sign lookup tables, astrology apps, and rashi-based UI components.",
+				"description": "Get the complete list of 12 rashis (zodiac signs) in Vedic astrology. Returns Sanskrit names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and traditional significations for each rashi. Reference data for Mesha through Meen. Essential for zodiac sign lookup tables, astrology apps, and rashi-based UI components.",
 				"security": [
 					{
 						"apiKey": []
@@ -34851,7 +34872,7 @@
 				],
 				"responses": {
 					"200": {
-						"description": "Array of all 12 Vedic rashis (Mesha through Meen) with Sanskrit names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and personality characteristics.",
+						"description": "Array of all 12 Vedic rashis (Mesha through Meen) with Sanskrit names, Western equivalents, sidereal date ranges, symbols, governing Adityas, and traditional significations.",
 						"content": {
 							"application/json": {
 								"schema": {
@@ -35100,7 +35121,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "Get Rashi by ID - Vedic Zodiac Sign Detail",
-				"description": "Get detailed information for a single rashi (zodiac sign) by its Vedic ID slug. Returns Sanskrit name, Western equivalent, sidereal date range, symbol, governing Aditya, and personality characteristics.",
+				"description": "Get detailed information for a single rashi (zodiac sign) by its Vedic ID slug. Returns Sanskrit name, Western equivalent, sidereal date range, symbol, governing Aditya, and traditional significations.",
 				"security": [
 					{
 						"apiKey": []
@@ -35159,7 +35180,7 @@
 				],
 				"responses": {
 					"200": {
-						"description": "Single rashi with Sanskrit name, Western equivalent, sidereal date range, symbol, governing Aditya, and personality characteristics.",
+						"description": "Single rashi with Sanskrit name, Western equivalent, sidereal date range, symbol, governing Aditya, and traditional significations.",
 						"content": {
 							"application/json": {
 								"schema": {
@@ -35408,7 +35429,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "List all 27 Nakshatras - Lunar Mansions Reference",
-				"description": "Get the complete list of 27 nakshatras (lunar mansions) in Vedic astrology. Returns names, zodiac ranges, ruling planets, presiding deities, symbols, personality characteristics, and traditional remedies (mantras, gemstones, rituals) for each nakshatra from Ashwini to Revati. Essential for nakshatra lookup tables, dasha period calculations, muhurta selection, and astrology app reference data.",
+				"description": "Get the complete list of 27 nakshatras (lunar mansions) in Vedic astrology. Returns names, zodiac ranges, ruling planets, presiding deities, symbols, significations, and traditional remedies (mantras, gemstones, rituals) for each nakshatra from Ashwini to Revati. Essential for nakshatra lookup tables, dasha period calculations, muhurta selection, and astrology app reference data.",
 				"security": [
 					{
 						"apiKey": []
@@ -35442,7 +35463,7 @@
 				],
 				"responses": {
 					"200": {
-						"description": "Array of all 27 nakshatras (Ashwini through Revati) with zodiac ranges, ruling planets, deities, symbols, personality characteristics, and traditional remedies.",
+						"description": "Array of all 27 nakshatras (Ashwini through Revati) with zodiac ranges, ruling planets, deities, symbols, significations, and traditional remedies.",
 						"content": {
 							"application/json": {
 								"schema": {
@@ -35691,7 +35712,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "Get Nakshatra by ID - Lunar Mansion Detail",
-				"description": "Get detailed information for a single nakshatra (lunar mansion) by its ID slug, one of the 27 nakshatras of Vedic astrology. Returns name, zodiac range, ruling planet, presiding deity, symbol, personality characteristics, and traditional remedies including mantras, gemstones, and rituals.",
+				"description": "Get detailed information for a single nakshatra (lunar mansion) by its ID slug, one of the 27 nakshatras of Vedic astrology. Returns name, zodiac range, ruling planet, presiding deity, symbol, significations, and traditional remedies including mantras, gemstones, and rituals.",
 				"security": [
 					{
 						"apiKey": []
@@ -35765,7 +35786,7 @@
 				],
 				"responses": {
 					"200": {
-						"description": "Single nakshatra with zodiac range, ruling planet, presiding deity, symbol, personality characteristics, and traditional remedies (mantras, gemstones, rituals).",
+						"description": "Single nakshatra with zodiac range, ruling planet, presiding deity, symbol, significations, and traditional remedies (mantras, gemstones, rituals).",
 						"content": {
 							"application/json": {
 								"schema": {

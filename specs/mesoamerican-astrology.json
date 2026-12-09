@@ -366,12 +366,12 @@
 											"properties": {
 												"keynote": {
 													"type": "string",
-													"example": "The nawal Ajaw, called AJPUʼ in the highland daykeeping tradition, is the sun at its height, the completed day and the authority that comes with finishing. The sign itself is read as lord, ruler, sun.",
+													"example": "The nawal Ajaw, known as Ajpuʼ to highland daykeepers, is the sun at its height, the completed day and the authority that comes with finishing.",
 													"description": "The sign in one composed sentence: its name in both naming traditions, what it is about, and the glyph reading behind it. Composed per request from the sign components rather than stored whole, which is why it stays consistent with every other reading in the response."
 												},
 												"numberReading": {
 													"type": "string",
-													"example": "The coefficient 4 has no character recorded for it in the sources this API is built on, so no reading is offered for the number alone. The sign carries the day.",
+													"example": "The number 4 is a number of footing, the four sides a thing stands on, and Ajaw takes its pace from it.",
 													"description": "What the coefficient contributes. Nine of the thirteen carry a recorded character, banded as gentle, indifferent or violent; the other four carry none and this field says so rather than inventing one. The band ids are the source vocabulary, so violent names the days reserved for strong ceremony and defence and is not a warning."
 												},
 												"numberBand": {
@@ -385,7 +385,7 @@
 														"type": "string"
 													},
 													"example": [
-														"Finishes what was started and lets the result be seen"
+														"Tends to finish what was started and let the result be seen"
 													],
 													"description": "What the sign does well, as full sentences rather than keywords."
 												},
@@ -395,13 +395,13 @@
 														"type": "string"
 													},
 													"example": [
-														"Needs the light on it and dims when the light moves"
+														"May need the light on it and dim when the light moves"
 													],
 													"description": "Where the same temperament costs the sign something. Each one is the shadow of a strength above rather than an unrelated flaw."
 												},
 												"guidance": {
 													"type": "string",
-													"example": "Give the credit away once today. A sun that shines only on itself lights nothing.",
+													"example": "Give the credit away now and then. A sun that shines only on itself lights nothing.",
 													"description": "The one thing worth doing differently under this sign."
 												}
 											},
@@ -768,6 +768,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"interpretation": {
+											"type": "object",
+											"properties": {
+												"summary": {
+													"type": "string",
+													"example": "In the daykeeping of the Guatemalan highlands, your birth day 4 Ajaw carries the nawal they call Ajpuʼ. Light is perhaps your element, and others find their way by it. Your birth carries 4, a number of footing, the four sides a thing stands on, which colors how this nawal speaks in you. Try asking whether a challenge needs conquering or simply waiting through.",
+													"description": "The birth day in a few sentences: the nawal by its Kʼicheʼ name, what it gives you, how its number sets the pitch, and one possibility to try."
+												},
+												"detailed": {
+													"type": "string",
+													"example": "Read through the sun at its height, Ajaw gives you a strength and a matching blind spot. Others facing a trial often take heart from watching how you carry yours. Taking every trial head on can become a reflex, and some passages ask only for patience.\n\nInside the thirteen opened by 1 Kabʼan, the moving earth and the idea, your birth takes step 4, under that opening tone. Fresh thinking that shifts an old assumption is what the earth in motion brings.\n\nDaykeepers draw a cross of five days through 4 Ajaw, two behind it, two ahead and your own in the middle. Behind you by eight days lies 9 Ebʼ, the long road, the arm that tells of your origins. Generosity given without counting is carried in by the long road. Eight days after your birth comes 12 Lamat, the ripe seed and the bright star, read as the direction your life leans toward. From the seed comes a knack for helping small beginnings take hold. Flanking you are 11 Ix, the jaguar of the mountain altars, before, and 10 Kimi, the crossing at an ending, after, each a strength kept within reach.\n\nYour place in the solar year is 3 Kʼankʼin, where the yellow sun gives the period its name. The night you arrived was watched by G9, the ninth of the nine, the night that closes their round and the one the era itself began under, with the great count at 13.0.0.0.0. Seated at the start of Pop by the Classic set, 1 Kabʼan bore the year you arrived. Creativity and careful thinking shape the stretch that follows.\n\nLet Ajaw find its own voice in you, plainly and without hurry.",
+													"description": "The full reading: the gift and the blind spot of the nawal, the trecena and the day that opens it, the four arms of the cross around the birth day, the Haab date, the night lord, the Long Count and the year bearer under the requested school, then a close. Paragraphs, where there is more than one, are separated by a blank line (\\n\\n)."
+												}
+											},
+											"required": [
+												"summary",
+												"detailed"
+											],
+											"description": "A reading of the whole chart written to the person born on this date, in the voice of the highland daykeeping tradition. Every day sign, number, date and convention it names is one this response returns; one date and one pair of conventions read one text on every call."
+										},
 										"date": {
 											"type": "string",
 											"example": "2012-12-21",
@@ -838,12 +858,12 @@
 													"properties": {
 														"keynote": {
 															"type": "string",
-															"example": "The nawal Ajaw, called AJPUʼ in the highland daykeeping tradition, is the sun at its height, the completed day and the authority that comes with finishing. The sign itself is read as lord, ruler, sun.",
+															"example": "The nawal Ajaw, known as Ajpuʼ to highland daykeepers, is the sun at its height, the completed day and the authority that comes with finishing.",
 															"description": "The sign in one composed sentence: its name in both naming traditions, what it is about, and the glyph reading behind it. Composed per request from the sign components rather than stored whole, which is why it stays consistent with every other reading in the response."
 														},
 														"numberReading": {
 															"type": "string",
-															"example": "The coefficient 4 has no character recorded for it in the sources this API is built on, so no reading is offered for the number alone. The sign carries the day.",
+															"example": "The number 4 is a number of footing, the four sides a thing stands on, and Ajaw takes its pace from it.",
 															"description": "What the coefficient contributes. Nine of the thirteen carry a recorded character, banded as gentle, indifferent or violent; the other four carry none and this field says so rather than inventing one. The band ids are the source vocabulary, so violent names the days reserved for strong ceremony and defence and is not a warning."
 														},
 														"numberBand": {
@@ -857,7 +877,7 @@
 																"type": "string"
 															},
 															"example": [
-																"Finishes what was started and lets the result be seen"
+																"Tends to finish what was started and let the result be seen"
 															],
 															"description": "What the sign does well, as full sentences rather than keywords."
 														},
@@ -867,13 +887,13 @@
 																"type": "string"
 															},
 															"example": [
-																"Needs the light on it and dims when the light moves"
+																"May need the light on it and dim when the light moves"
 															],
 															"description": "Where the same temperament costs the sign something. Each one is the shadow of a strength above rather than an unrelated flaw."
 														},
 														"guidance": {
 															"type": "string",
-															"example": "Give the credit away once today. A sun that shines only on itself lights nothing.",
+															"example": "Give the credit away now and then. A sun that shines only on itself lights nothing.",
 															"description": "The one thing worth doing differently under this sign."
 														}
 													},
@@ -928,7 +948,7 @@
 												},
 												"reading": {
 													"type": "string",
-													"example": "The Haab date is 3 Kʼankʼin, inside a period read this way: The yellow sun, ripening light, where the year turns toward its harvest.",
+													"example": "On the 365-day Haab this is 3 Kʼankʼin. Under the yellow sun the light ripens and the year turns toward its harvest.",
 													"description": "Composed reading of the Haab date, which reads differently on the seating day of a period."
 												}
 											},
@@ -1013,7 +1033,7 @@
 												},
 												"reading": {
 													"type": "string",
-													"example": "The night belongs to G9 of the nine, a cycle that turns one step every day and closes every nine. The Maya names for the nine were never recorded, so the cycle is published by its glyph labels alone.",
+													"example": "The night belongs to G9, the ninth of the nine, the night that closes their round and the one the era itself began under. Each of the nine holds one whole night in turn, and only their glyph labels survive.",
 													"description": "One line on the night lord, including why the nine carry labels rather than names."
 												}
 											},
@@ -1043,7 +1063,7 @@
 												},
 												"reading": {
 													"type": "string",
-													"example": "The Haab year is carried by 5 Kabʼan, read at the seating of Pop. This is the Classic set, and it is the one highland daykeepers still run today.",
+													"example": "This Haab year is carried by 1 Kabʼan, read at the seating of Pop under the Classic set, the set highland daykeepers still keep.",
 													"description": "One line on the year bearer that names the school it was read under, because the three schools name three different bearers for the same year."
 												}
 											},
@@ -1072,17 +1092,17 @@
 													},
 													"daySign": {
 														"type": "string",
-														"example": "chikchan",
+														"example": "eb",
 														"description": "Machine identifier of the day sign standing at this point."
 													},
 													"daySignName": {
 														"type": "string",
-														"example": "Chikchan",
+														"example": "Ebʼ",
 														"description": "Display name of the sign at this point. A proper noun carried as data."
 													},
 													"daySignKiche": {
 														"type": "string",
-														"example": "KAN",
+														"example": "E",
 														"description": "Kʼicheʼ name of the same sign, which is the vocabulary a cross is normally read in."
 													},
 													"number": {
@@ -1092,7 +1112,7 @@
 													},
 													"reading": {
 														"type": "string",
-														"example": "The conception arm, eight days before the birth day, is 9 Chikchan. It is read as the root the life is drawn from.",
+														"example": "Eight days before the birth day lies 9 Ebʼ, the conception arm, read as the root a life is drawn from.",
 														"description": "One line on what this point of the cross is read as."
 													}
 												},
@@ -1110,7 +1130,7 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "This day is 4 Ajaw 3 Kʼankʼin, Long Count 13.0.0.0.0. The nawal is Ajaw, the sun at its height, the completed day and the authority that comes with finishing, carried on the coefficient 4.",
+											"example": "Born on 4 Ajaw 3 Kʼankʼin, Long Count 13.0.0.0.0: 4 Ajaw in the thirteen opened by 1 Kabʼan, with G9 holding the night and 1 Kabʼan carrying the year.",
 											"description": "One composed sentence placing the day in all three calendars, for a card headline or a chat reply."
 										},
 										"conventions": {
@@ -1135,6 +1155,7 @@
 										}
 									},
 									"required": [
+										"interpretation",
 										"date",
 										"tzolkin",
 										"haab",
@@ -1923,12 +1944,12 @@
 											"properties": {
 												"keynote": {
 													"type": "string",
-													"example": "The nawal Ajaw, called AJPUʼ in the highland daykeeping tradition, is the sun at its height, the completed day and the authority that comes with finishing. The sign itself is read as lord, ruler, sun.",
+													"example": "The nawal Ajaw, known as Ajpuʼ to highland daykeepers, is the sun at its height, the completed day and the authority that comes with finishing.",
 													"description": "The sign in one composed sentence: its name in both naming traditions, what it is about, and the glyph reading behind it. Composed per request from the sign components rather than stored whole, which is why it stays consistent with every other reading in the response."
 												},
 												"numberReading": {
 													"type": "string",
-													"example": "The coefficient 4 has no character recorded for it in the sources this API is built on, so no reading is offered for the number alone. The sign carries the day.",
+													"example": "The number 4 is a number of footing, the four sides a thing stands on, and Ajaw takes its pace from it.",
 													"description": "What the coefficient contributes. Nine of the thirteen carry a recorded character, banded as gentle, indifferent or violent; the other four carry none and this field says so rather than inventing one. The band ids are the source vocabulary, so violent names the days reserved for strong ceremony and defence and is not a warning."
 												},
 												"numberBand": {
@@ -1942,7 +1963,7 @@
 														"type": "string"
 													},
 													"example": [
-														"Finishes what was started and lets the result be seen"
+														"Tends to finish what was started and let the result be seen"
 													],
 													"description": "What the sign does well, as full sentences rather than keywords."
 												},
@@ -1952,13 +1973,13 @@
 														"type": "string"
 													},
 													"example": [
-														"Needs the light on it and dims when the light moves"
+														"May need the light on it and dim when the light moves"
 													],
 													"description": "Where the same temperament costs the sign something. Each one is the shadow of a strength above rather than an unrelated flaw."
 												},
 												"guidance": {
 													"type": "string",
-													"example": "Give the credit away once today. A sun that shines only on itself lights nothing.",
+													"example": "Give the credit away now and then. A sun that shines only on itself lights nothing.",
 													"description": "The one thing worth doing differently under this sign."
 												}
 											},
@@ -2768,6 +2789,26 @@
 								"schema": {
 									"type": "object",
 									"properties": {
+										"interpretation": {
+											"type": "object",
+											"properties": {
+												"summary": {
+													"type": "string",
+													"example": "Daykeepers would read this bond through 8 Men and 5 Ajaw, and through what each of those days brings. You can lift the bond out of small worries with a wider view. Their pride in a task finished often spills over into the bond, warming you both. Next to each other in the round of directions, your Men holds a vision of what the two of you could become while their Ajaw holds nerve for a hard passage, which may feel more like a relay than a mirror.",
+													"description": "The pair in a few sentences: both birth days by name, what each nawal brings to a close bond, and one line on the structural ties between the days, or on their absence."
+												},
+												"detailed": {
+													"type": "string",
+													"example": "Nothing in the structure of the count binds Men to Ajaw, which keeps the reading on who you each are. Between your birth days lie 55 days of the count, a middle distance where difference can be interesting rather than difficult.\n\nThe numbers differ: yours is 8, a number of doubling, strength that builds on itself, and theirs is 5, the center of the four sides, where effort meets resistance. Your thirteen opens on 1 Lamat, the ripe seed and the bright star, and theirs on 1 Kibʼ, the owl and the pardon, two backdrops that color how each of you starts. Consider asking which part of 5 Ajaw you recognize in them, and let them name what they see of 8 Men in you.",
+													"description": "The ties read one by one with what each names (the shared nawal, trecena, number, cross arm or world direction), or the open ground when none holds; then the pitch of the two numbers, the two trecena backdrops and a close. Written to person A as you, with person B as they; one pair reads one take in either order. Paragraphs, where there is more than one, are separated by a blank line (\\n\\n)."
+												}
+											},
+											"required": [
+												"summary",
+												"detailed"
+											],
+											"description": "A reading of the two birth days together in the voice of the highland daykeeping tradition. It names only ties this response returns and never reads the score as a verdict; any close bond, with no romance, household or work assumed."
+										},
 										"personA": {
 											"type": "object",
 											"properties": {
@@ -2924,7 +2965,7 @@
 										},
 										"daysApart": {
 											"type": "number",
-											"example": 47,
+											"example": 55,
 											"description": "How far apart the two days sit in the 260 day round, taken the short way round, so the value never exceeds 130. Two people on the same nawal are 0 apart."
 										},
 										"components": {
@@ -2949,7 +2990,7 @@
 													},
 													"reading": {
 														"type": "string",
-														"example": "Both days fall inside the same trecena, so the two lives are coloured by one ruling sign.",
+														"example": "Both days fall in one trecena, so a single opening day colors both lives.",
 														"description": "One line on what this tie means. Present ONLY when the tie holds, so a caller can render the hits without filtering and a miss carries no sentence to explain away."
 													}
 												},
@@ -2963,17 +3004,17 @@
 										},
 										"score": {
 											"type": "number",
-											"example": 65,
+											"example": 45,
 											"description": "A RoxyAPI COMPOSITE, not a traditional rating. No classical source rates a pair of Tzolkin days, so this number is a floor of 45 plus the weight of every tie that holds, capped at 100. The components above are what is sourced; this is what we built out of them, and it is labelled so that nobody cites it as tradition."
 										},
 										"verdict": {
 											"type": "string",
-											"example": "workable",
+											"example": "reserved",
 											"description": "Coarse band the composite score falls in: excellent, strong, workable or reserved. Built for badges and filters that should not hard code a threshold against a number whose weighting may be tuned."
 										},
 										"summary": {
 											"type": "string",
-											"example": "The pair sets Lamat against Ajaw, 47 days apart in the 260 day count.",
+											"example": "This pair brings Men together with Ajaw, a gap of 55 days on the 260-day count. No formal tie holds between these two days, which is the common case: most pairs of the 260 share nothing but the count itself.",
 											"description": "One composed sentence naming both nawals and the distance between them, for a headline above the component list. When no tie holds at all it says so, because that is the common case and a blank component list is not self explanatory."
 										},
 										"conventions": {
@@ -2998,6 +3039,7 @@
 										}
 									},
 									"required": [
+										"interpretation",
 										"personA",
 										"personB",
 										"daysApart",
