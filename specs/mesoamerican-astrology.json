@@ -2681,7 +2681,7 @@
 					"Mesoamerican Astrology"
 				],
 				"summary": "Mayan nawal compatibility - Tzolkin pair analysis API",
-				"description": "Mayan compatibility between two birth dates, published as its parts rather than as a verdict: both nawals with their coefficients and trecenas, the five structural ties the pair either has or does not, the weight each tie carries, and a composite score built from them. Built for matchmaking features, relationship reports and compatibility widgets that need to show their working. The scoring weights are stated on every response so a caller can re-derive the number or replace it.",
+				"description": "Mayan compatibility between two birth dates, published as its parts rather than as a verdict: both nawals with their coefficients and trecenas, the five structural ties and the one contrast the pair either has or does not, the weight each carries, and a composite score built from them. Built for matchmaking features, relationship reports and compatibility widgets that need to show their working. The scoring weights are stated on every response so a caller can re-derive the number or replace it.",
 				"security": [
 					{
 						"apiKey": []
@@ -2976,22 +2976,22 @@
 													"id": {
 														"type": "string",
 														"example": "same-trecena",
-														"description": "Which tie this row reports: same-sign, same-trecena, same-number, cross-partner or shared-direction. Always English so it stays safe to switch on."
+														"description": "Which component this row reports: the ties same-sign, same-trecena, same-number, cross-partner and shared-direction, or the contrast facing-direction (the two signs in opposite world quarters). Always English so it stays safe to switch on."
 													},
 													"holds": {
 														"type": "boolean",
 														"example": true,
-														"description": "Whether this tie holds for the pair. Every component is returned whether it holds or not, so a caller can render the misses as well as the hits."
+														"description": "Whether this component holds for the pair. Every component is returned whether it holds or not, so a caller can render the misses as well as the hits."
 													},
 													"weight": {
 														"type": "number",
 														"example": 20,
-														"description": "Points this tie contributes to the score when it holds, and nothing when it does not. The weights are published rather than hidden precisely because the weighting is ours rather than traditional."
+														"description": "Points this component adds to the score when it holds, and nothing when it does not; negative for the facing-direction contrast. The weights are published rather than hidden precisely because the weighting is ours rather than traditional."
 													},
 													"reading": {
 														"type": "string",
 														"example": "Both days fall in one trecena, so a single opening day colors both lives.",
-														"description": "One line on what this tie means. Present ONLY when the tie holds, so a caller can render the hits without filtering and a miss carries no sentence to explain away."
+														"description": "One line on what this component means. Present ONLY when it holds, so a caller can render the hits without filtering and a miss carries no sentence to explain away."
 													}
 												},
 												"required": [
@@ -3000,17 +3000,17 @@
 													"weight"
 												]
 											},
-											"description": "The five structural ties, in a fixed order, each either holding or not. Every one of them is a property of the count itself or of the measured daykeeper cross convention; what is ours is only the decision to weigh them together."
+											"description": "The five structural ties and the one contrast, in a fixed order, each either holding or not. Every one of them is a property of the count itself, of the four world quarters or of the measured daykeeper cross convention; what is ours is only the decision to weigh them together."
 										},
 										"score": {
 											"type": "number",
-											"example": 45,
-											"description": "A RoxyAPI COMPOSITE, not a traditional rating. No classical source rates a pair of Tzolkin days, so this number is a floor of 45 plus the weight of every tie that holds, capped at 100. The components above are what is sourced; this is what we built out of them, and it is labelled so that nobody cites it as tradition."
+											"example": 50,
+											"description": "A RoxyAPI COMPOSITE, not a traditional rating. No classical source rates a pair of Tzolkin days, so this number is a neutral 50 plus the weight of every component that holds, capped at 100: a pair with no tie reads 50, and only facing quarters take it below. The components above are what is sourced; this is what we built out of them, and it is labelled so that nobody cites it as tradition."
 										},
 										"verdict": {
 											"type": "string",
-											"example": "reserved",
-											"description": "Coarse band the composite score falls in: excellent, strong, workable or reserved. Built for badges and filters that should not hard code a threshold against a number whose weighting may be tuned."
+											"example": "workable",
+											"description": "Coarse band the composite score falls in: excellent (80 and up, the structure of a shared nawal), strong (60 and up, at least one tie net of any contrast), workable (50 and up, the neutral pair) or reserved (below 50, facing quarters with no tie). Built for badges and filters that should not hard code a threshold against a number whose weighting may be tuned."
 										},
 										"summary": {
 											"type": "string",
@@ -3035,7 +3035,7 @@
 												"correlation",
 												"directionScheme"
 											],
-											"description": "The conventions this comparison was computed under. The direction scheme is echoed because one of the five ties is read off the world directions, which the two schemes assign differently."
+											"description": "The conventions this comparison was computed under. The direction scheme is echoed because two components are read off the world directions, which the two schemes assign differently."
 										}
 									},
 									"required": [

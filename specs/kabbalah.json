@@ -5747,7 +5747,7 @@
 					"Kabbalah"
 				],
 				"summary": "Compare two names - gematria name compatibility API with every component published",
-				"description": "Score two names against each other in gematria and return both profiles, the ciphers they agree on, and a composite with every component and its maximum published beside it. Equal value under the standard reading is the one relation the classical method actually works with and it carries the largest weight; the rest of the composite is ours and the response says so, so a caller can recompute or ignore it. Built for name compatibility features, relationship content and any product that wants a number it can show the arithmetic for.",
+				"description": "Score two names against each other in gematria and return both profiles, the ciphers they agree on, and a composite with every component and its maximum published beside it. Equal value under the standard reading is the one relation the classical method actually works with and it carries the largest weight; the rest of the composite, read from the sephirah each value points at and the pillars of the Tree of Life, is ours and the response says so, so a caller can recompute or ignore it. Built for name compatibility features, relationship content and any product that wants a number it can show the arithmetic for.",
 				"security": [
 					{
 						"apiKey": []
@@ -6011,13 +6011,13 @@
 										},
 										"score": {
 											"type": "number",
-											"example": 45,
-											"description": "The composite, 0 to 100. A RoxyAPI composite, not a classical measure: no source scores two names against each other, so the components below are published and the number is derivable from them."
+											"example": 51,
+											"description": "The composite, 0 to 100. A RoxyAPI composite, not a classical measure: no source scores two names against each other, so the components below are published and the number is 50 plus their points. Two names with nothing in common read 50, the ordinary case."
 										},
 										"band": {
 											"type": "string",
 											"example": "moderate",
-											"description": "Which band the composite falls in: high, moderate or low. Derived from the score, always English."
+											"description": "Which band the composite falls in: high (60 and up), moderate (50 and up) or low (below 50, reached only when the two sephirot face each other across the side pillars with no path between them). Derived from the score, always English."
 										},
 										"components": {
 											"type": "array",
@@ -6027,22 +6027,22 @@
 													"id": {
 														"type": "string",
 														"example": "equalStandardValue",
-														"description": "Machine identifier of the component."
+														"description": "Machine identifier of the component: equalStandardValue, sameSephirah, pillarRelation or sharedLetters."
 													},
 													"points": {
 														"type": "number",
-														"example": 35,
-														"description": "What this component contributed."
+														"example": 20,
+														"description": "What this component contributed. Below zero only for pillarRelation, when the two sephirot sit on the facing side pillars, Mercy and Severity, with no path between them."
 													},
 													"maximum": {
 														"type": "number",
-														"example": 35,
-														"description": "The most it can contribute. The four maxima sum to 100, so the weighting is visible rather than implied."
+														"example": 20,
+														"description": "The most it can contribute. The base of 50 plus the four maxima is 100, so the weighting is visible rather than implied."
 													},
 													"matched": {
 														"type": "boolean",
 														"example": true,
-														"description": "Whether the component found anything at all."
+														"description": "Whether the component found a tie. False for a pillarRelation contrast, whose points are below zero."
 													}
 												},
 												"required": [

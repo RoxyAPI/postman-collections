@@ -9423,8 +9423,8 @@
 										},
 										"compatibilityScore": {
 											"type": "number",
-											"example": 78,
-											"description": "Overall compatibility score (0-100). Calculated from the balance of harmonious vs challenging inter-chart aspects weighted by planet importance."
+											"example": 59,
+											"description": "Overall compatibility score (0-100, integer): the mean of the romantic, emotional, intellectual, physical and spiritual life-area scores. The same value as overallScore on compatibility-score for the same pair."
 										},
 										"interAspects": {
 											"type": "array",
@@ -16977,8 +16977,8 @@
 											"type": "number",
 											"minimum": 0,
 											"maximum": 100,
-											"example": 72,
-											"description": "Overall compatibility score (0-100). Weighted average across romantic, emotional, intellectual, physical, and spiritual categories."
+											"example": 59,
+											"description": "Overall compatibility score (0-100, integer): the mean of the romantic, emotional, intellectual, physical and spiritual category scores. The same value as compatibilityScore on synastry for the same pair."
 										},
 										"categories": {
 											"type": "object",
@@ -16987,35 +16987,35 @@
 													"type": "number",
 													"minimum": 0,
 													"maximum": 100,
-													"example": 78,
+													"example": 49,
 													"description": "Romantic compatibility score based on Sun-Moon, Venus-Mars, and Sun-Venus inter-aspects."
 												},
 												"emotional": {
 													"type": "number",
 													"minimum": 0,
 													"maximum": 100,
-													"example": 65,
+													"example": 54,
 													"description": "Emotional compatibility score based on Moon-Moon and Moon-Venus inter-aspects."
 												},
 												"intellectual": {
 													"type": "number",
 													"minimum": 0,
 													"maximum": 100,
-													"example": 70,
+													"example": 76,
 													"description": "Intellectual compatibility score based on Mercury-Mercury and Sun-Mercury inter-aspects."
 												},
 												"physical": {
 													"type": "number",
 													"minimum": 0,
 													"maximum": 100,
-													"example": 80,
+													"example": 56,
 													"description": "Physical compatibility score based on Mars-Mars and Mars-Sun inter-aspects."
 												},
 												"spiritual": {
 													"type": "number",
 													"minimum": 0,
 													"maximum": 100,
-													"example": 60,
+													"example": 58,
 													"description": "Spiritual compatibility score based on Jupiter-Sun and Jupiter-Jupiter inter-aspects."
 												}
 											},
@@ -17026,7 +17026,7 @@
 												"physical",
 												"spiritual"
 											],
-											"description": "Compatibility breakdown by life area. Each category evaluates specific planetary pair interactions that govern that domain."
+											"description": "Compatibility breakdown by life area. Each category weighs the major inter-aspects between the planets that govern it, tighter contacts counting more; a category with no such contact reads the overall balance of the two charts."
 										},
 										"persons": {
 											"type": "object",
@@ -17347,22 +17347,22 @@
 														"fire": {
 															"type": "number",
 															"example": 3,
-															"description": "Count of planets in fire signs (Aries, Leo, Sagittarius)."
+															"description": "Count of the ten planets, Sun through Pluto, in fire signs (Aries, Leo, Sagittarius)."
 														},
 														"earth": {
 															"type": "number",
 															"example": 2,
-															"description": "Count of planets in earth signs (Taurus, Virgo, Capricorn)."
+															"description": "Count of the ten planets, Sun through Pluto, in earth signs (Taurus, Virgo, Capricorn)."
 														},
 														"air": {
 															"type": "number",
-															"example": 4,
-															"description": "Count of planets in air signs (Gemini, Libra, Aquarius)."
+															"example": 3,
+															"description": "Count of the ten planets, Sun through Pluto, in air signs (Gemini, Libra, Aquarius)."
 														},
 														"water": {
 															"type": "number",
-															"example": 3,
-															"description": "Count of planets in water signs (Cancer, Scorpio, Pisces)."
+															"example": 2,
+															"description": "Count of the ten planets, Sun through Pluto, in water signs (Cancer, Scorpio, Pisces)."
 														}
 													},
 													"required": [
@@ -17371,7 +17371,7 @@
 														"air",
 														"water"
 													],
-													"description": "Element distribution across person 1 natal planets."
+													"description": "Element distribution of person 1, the same counts as elementDistribution on natal-chart."
 												},
 												"person2": {
 													"type": "object",
@@ -17379,22 +17379,22 @@
 														"fire": {
 															"type": "number",
 															"example": 3,
-															"description": "Count of planets in fire signs (Aries, Leo, Sagittarius)."
+															"description": "Count of the ten planets, Sun through Pluto, in fire signs (Aries, Leo, Sagittarius)."
 														},
 														"earth": {
 															"type": "number",
 															"example": 2,
-															"description": "Count of planets in earth signs (Taurus, Virgo, Capricorn)."
+															"description": "Count of the ten planets, Sun through Pluto, in earth signs (Taurus, Virgo, Capricorn)."
 														},
 														"air": {
 															"type": "number",
-															"example": 4,
-															"description": "Count of planets in air signs (Gemini, Libra, Aquarius)."
+															"example": 3,
+															"description": "Count of the ten planets, Sun through Pluto, in air signs (Gemini, Libra, Aquarius)."
 														},
 														"water": {
 															"type": "number",
-															"example": 3,
-															"description": "Count of planets in water signs (Cancer, Scorpio, Pisces)."
+															"example": 2,
+															"description": "Count of the ten planets, Sun through Pluto, in water signs (Cancer, Scorpio, Pisces)."
 														}
 													},
 													"required": [
@@ -17403,7 +17403,7 @@
 														"air",
 														"water"
 													],
-													"description": "Element distribution across person 2 natal planets."
+													"description": "Element distribution of person 2, the same counts as elementDistribution on natal-chart."
 												},
 												"sharedElement": {
 													"type": [
@@ -17475,12 +17475,12 @@
 										},
 										"summary": {
 											"type": "string",
-											"example": "Compatibility score: 72/100 (very good). The 18 aspects between your charts reveal 8 harmonious connections and 6 challenging dynamics.",
+											"example": "Compatibility score: 59/100 (good). The 93 aspects between your charts reveal 26 harmonious connections and 44 challenging dynamics.",
 											"description": "Narrative overview of the relationship compatibility, highlighting the dominant themes."
 										},
 										"interpretation": {
 											"type": "string",
-											"example": "This relationship shows strong compatibility with genuine potential for lasting partnership. Most interactions feel natural and supportive, with a healthy mix of comfort and growth. Where challenges arise, both partners have the tools to work through them constructively. The overall energy favors building something meaningful together.",
+											"example": "This pairing has solid compatibility with a productive balance of harmony and creative tension. The relationship requires active effort in some areas but rewards that investment generously. Strengths in certain categories compensate for friction in others, creating a dynamic that keeps both partners engaged and growing.",
 											"description": "Detailed compatibility interpretation analyzing the synastry aspect patterns between both charts."
 										},
 										"aspectBreakdown": {
@@ -17488,22 +17488,22 @@
 											"properties": {
 												"total": {
 													"type": "number",
-													"example": 18,
+													"example": 93,
 													"description": "Total number of inter-chart aspects found between the two natal charts."
 												},
 												"harmonious": {
 													"type": "number",
-													"example": 8,
+													"example": 26,
 													"description": "Count of harmonious aspects (trine, sextile). These indicate natural ease and flow."
 												},
 												"challenging": {
 													"type": "number",
-													"example": 6,
+													"example": 44,
 													"description": "Count of challenging aspects (square, opposition). These create dynamic tension and growth."
 												},
 												"neutral": {
 													"type": "number",
-													"example": 4,
+													"example": 23,
 													"description": "Count of neutral aspects (conjunction). Outcome depends on the planets involved."
 												}
 											},
