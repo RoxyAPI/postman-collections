@@ -18,6 +18,8 @@ Ready to run Postman collections for the full RoxyAPI catalog: Western and Vedic
 
 These collections track the live RoxyAPI catalog, so they stay current as the API grows.
 
+A free daily allowance, no account needed; plans from $39 a month for every domain. 231 of 231 planet positions verified against NASA JPL Horizons ([benchmark](https://roxyapi.github.io/astrology-api-benchmark/)).
+
 ## Use it
 
 Open the public workspace and fork any collection into your own:

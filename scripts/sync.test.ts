@@ -30,7 +30,7 @@ describe('fingerprint', () => {
 
 	test('changes when only info.description changes and paths/components are identical', () => {
 		const before = spec({ description: '14 domains, 209+ endpoints.' });
-		const after = spec({ description: '18 domains, 258+ endpoints.' });
+		const after = spec({ description: '18 domains, 261+ endpoints.' });
 		expect(fingerprint(before)).not.toBe(fingerprint(after));
 	});
 
