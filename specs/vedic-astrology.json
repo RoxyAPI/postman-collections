@@ -3424,7 +3424,7 @@
 					},
 					"total": {
 						"type": "number",
-						"example": 24.5,
+						"example": 17,
 						"description": "Total Ashtakoot Gun Milan score out of 36. Scores above 18 are considered compatible for marriage. Higher scores indicate stronger marital harmony."
 					},
 					"maxScore": {
@@ -3434,25 +3434,33 @@
 					},
 					"percentage": {
 						"type": "number",
-						"example": 68.1,
+						"example": 47.22222222222222,
 						"description": "Compatibility percentage derived from total/maxScore. Above 50% (18/36) is the traditional minimum threshold for marriage compatibility."
 					},
 					"isCompatible": {
 						"type": "boolean",
-						"example": true,
+						"example": false,
 						"description": "True when percentage >= 50% (18/36 minimum). Based on the traditional Ashtakoot Gun Milan threshold used by Vedic astrologers for kundli matching."
 					},
 					"recommendation": {
 						"type": "string",
-						"example": "Union is recommended",
-						"description": "Human-readable marriage recommendation based on overall score and dosha analysis. Indicates whether the union is recommended, and if not, specifies the reason (e.g. Nadi Dosha, Bhakoot Dosha, low overall score)."
+						"example": "Union is not recommended due to Nadi Dosha and Bhakoot Dosha",
+						"description": "Short marriage verdict based on overall score and dosha analysis, sized for a badge. Indicates whether the union is recommended, and if not, specifies the reason (e.g. Nadi Dosha, Bhakoot Dosha, low overall score)."
+					},
+					"interpretation": {
+						"type": "string",
+						"example": "The clearest strength of the sheet lies in Gana, where you share a soft touch, preferring patience to force. Your total reaches 17 of 36, below the halfway line Gun Milan sets. Your stars meet in the Madhya nadi, which raises a Nadi Dosha that none of its exceptions removes. The count between Vrishchika and Karka forms a Bhakoot Dosha, a caution tradition asks you to weigh, and nothing in the sign lords lifts it. Yoni gives 2 of 4, and learning how the other likes to be cared for closes much of the gap. A standing dosha weighs more than any total, so matchmakers turn to both full charts before saying more.",
+						"description": "Whole-match Gun Milan reading in one paragraph, addressed to the couple: the score band, the kootas at full marks and what the heaviest of them carries, each Nadi or Bhakoot dosha with the classical rule that cancels it, the koota furthest from full, and a closing note that follows the verdict. Deterministic: the same two births always read the same text."
 					},
 					"doshas": {
 						"type": "array",
 						"items": {
 							"type": "string"
 						},
-						"example": [],
+						"example": [
+							"Nadi Dosha",
+							"Bhakoot Dosha"
+						],
 						"description": "List of active (uncancelled) doshas in the matching. Doshas that meet classical cancellation conditions from Muhurta Martanda or BPHS are excluded from this array and appear in doshaCancellations instead. Common doshas: Nadi Dosha (same Nadi type, 0/8 points), Bhakoot Dosha (inauspicious Moon sign distance, 0/7 points). Empty array when no doshas are present or all detected doshas are cancelled."
 					},
 					"doshaCancellations": {
@@ -3500,18 +3508,18 @@
 								},
 								"person1": {
 									"type": "string",
-									"example": "Vaishya",
+									"example": "Brahmin",
 									"description": "Classification of person 1 for this koota (e.g. Vaishya for Varna, Chatushpada for Vashya, Sheep for Yoni)."
 								},
 								"person2": {
 									"type": "string",
-									"example": "Shudra",
+									"example": "Brahmin",
 									"description": "Classification of person 2 for this koota."
 								},
 								"description": {
 									"type": "string",
-									"example": "Spiritual compatibility and mutual respect",
-									"description": "Human-readable explanation of what this koota category evaluates."
+									"example": "With Brahmin as the varna you share, your inner callings run along matching lines, worth the only point this measure holds.",
+									"description": "Reading of this koota for the couple: both classes (person1 and person2) named, how the tradition relates them, and what the points they earn mean in daily life. Directional kootas count from the first or second birth star."
 								}
 							},
 							"required": [
@@ -3523,7 +3531,7 @@
 								"description"
 							]
 						},
-						"description": "Detailed breakdown of compatibility scores across all 8 Ashtakoot kootas. Each category evaluates a different aspect of marital compatibility: temperament, physical, mental, financial, and health."
+						"description": "Breakdown of all 8 Ashtakoot kootas in sheet order, each scored and read for the couple. Each koota weighs a different side of the match: shared purpose, mutual influence, daily rhythm, instinct, outlook, temperament, the shared home, and the nadi channel."
 					}
 				},
 				"required": [
@@ -3533,6 +3541,7 @@
 					"percentage",
 					"isCompatible",
 					"recommendation",
+					"interpretation",
 					"doshas",
 					"doshaCancellations",
 					"breakdown"
@@ -12533,7 +12542,7 @@
 					"Vedic Astrology"
 				],
 				"summary": "Calculate compatibility score - Gun Milan API (Ashtakoot Matching)",
-				"description": "Calculate detailed Ashtakoot compatibility (Gun Milan) for kundli matching between two people. Returns accurate 36-point Guna Milan scale with breakdown across all 8 kootas (Varna, Vashya, Tara, Yoni, Graha Maitri, Gana, Bhakoot, Nadi), Nadi and Bhakoot dosha detection with classical cancellation analysis per Muhurta Martanda and BPHS rules, and marriage recommendation. Perfect for kundli matching for marriage, matrimonial platforms, horoscope compatibility, and Vedic matchmaking services.",
+				"description": "Calculate detailed Ashtakoot compatibility (Gun Milan) for kundli matching between two people. Returns accurate 36-point Guna Milan scale with breakdown across all 8 kootas (Varna, Vashya, Tara, Yoni, Graha Maitri, Gana, Bhakoot, Nadi), each read for the couple, a whole-match interpretation, Nadi and Bhakoot dosha detection with classical cancellation analysis per Muhurta Martanda and BPHS rules, and marriage recommendation. Perfect for kundli matching for marriage, matrimonial platforms, horoscope compatibility, and Vedic matchmaking services.",
 				"security": [
 					{
 						"apiKey": []
@@ -12576,7 +12585,7 @@
 				},
 				"responses": {
 					"200": {
-						"description": "Ashtakoot Gun Milan result with total score out of 36, percentage, compatibility verdict, detected doshas (Nadi/Bhakoot) with cancellation analysis, dosha cancellation reasons when applicable, recommendation, and detailed breakdown of all 8 kootas.",
+						"description": "Ashtakoot Gun Milan result with total score out of 36, percentage, compatibility verdict, recommendation, whole-match interpretation, detected doshas (Nadi/Bhakoot) with cancellation analysis, dosha cancellation reasons when applicable, and a breakdown of all 8 kootas, each read for the couple.",
 						"content": {
 							"application/json": {
 								"schema": {
