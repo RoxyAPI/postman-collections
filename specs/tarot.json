@@ -1692,7 +1692,7 @@
 									"seed": {
 										"type": "string",
 										"example": "user123",
-										"description": "Optional seed for reproducible readings. Same seed + same date = same card every time. Pass any unique identifier (userId, email hash, session token) to give each user their own card for the day. Without a seed every caller receives the same shared card of the day."
+										"description": "Pass a per-user id (userId, email hash, session token) so each user gets their own card of the day; without one every caller shares the same card. Same seed + same date = same card every time."
 									},
 									"date": {
 										"type": "string",
@@ -2029,7 +2029,7 @@
 									"seed": {
 										"type": "string",
 										"example": "reading-2f9c1a",
-										"description": "Optional seed for reproducible results. The same seed always draws the same card, whatever the question, so build it from your user and the question (for example `user-42:` plus a hash of the question) to give each question one answer. Useful for testing, sharing readings, or ensuring consistency. Omit for random draws each time."
+										"description": "Optional seed. One seed draws the same card whatever the question, so build it from the user and the question (`user-42:` plus a hash of the question) to give each question one answer. Omit for a random draw."
 									}
 								}
 							}

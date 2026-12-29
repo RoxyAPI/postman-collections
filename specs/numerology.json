@@ -736,7 +736,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name (first, middle, last). A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name (first, middle, last). Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
@@ -1187,7 +1187,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name as it appears on the birth certificate, first, middle and last names separated by spaces. Used to calculate the Expression, Soul Urge and Personality numbers. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name as it appears on the birth certificate, first, middle and last names separated by spaces. Used to calculate the Expression, Soul Urge and Personality numbers. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									},
 									"year": {
 										"type": "integer",
@@ -1771,7 +1771,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name. Its vowels A, E, I, O and U give the Soul Urge, so a name with none is refused. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name. Its vowels A, E, I, O and U give the Soul Urge, so a name with none is refused. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
@@ -2222,7 +2222,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name. Its consonants give the Personality number, so a name with none is refused. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name. Its consonants give the Personality number, so a name with none is refused. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
@@ -3138,7 +3138,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name to calculate the Expression number automatically. Use instead of passing expression directly. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name to calculate the Expression number automatically. Use instead of passing expression directly. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									},
 									"year": {
 										"type": "integer",
@@ -3629,7 +3629,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name to analyze for missing numbers. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name to analyze for missing numbers. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
@@ -4025,7 +4025,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name (checks Expression, Soul Urge, Personality). A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name (checks Expression, Soul Urge, Personality). Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"x-required-any-of": [
@@ -6096,7 +6096,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "John William Smith",
-										"description": "Full birth name as it appears on the birth certificate. Used for every letter-based number in the chart: Expression, Soul Urge, Personality, Karmic Lessons, Hidden Passion, Subconscious Self and the special letters. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "Full birth name as it appears on the birth certificate. Used for every letter-based number in the chart: Expression, Soul Urge, Personality, Karmic Lessons, Hidden Passion, Subconscious Self and the special letters. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									},
 									"year": {
 										"type": "integer",
@@ -8419,7 +8419,7 @@
 									"seed": {
 										"type": "string",
 										"example": "user123",
-										"description": "Optional seed for reproducible readings. Same seed + same date = same number every time. Pass any unique identifier (userId, email hash, session token) to give each user their own number for the day. Without a seed every caller receives the same shared number of the day."
+										"description": "Pass a per-user id (userId, email hash, session token) so each user gets their own number of the day; without one every caller shares the same number. Same seed + same date = same number every time."
 									},
 									"date": {
 										"type": "string",
@@ -8843,7 +8843,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "Helen",
-										"description": "The name to analyze. Chaldean tradition uses the name a person is most known by, not necessarily the full legal birth name. It needs at least one vowel (A, E, I, O, U) and one consonant, since the Soul Urge is read from the vowels and the Personality from the consonants; Y counts as a consonant. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "The name to analyze. Chaldean tradition uses the name a person is most known by, not necessarily the full legal birth name. It needs at least one vowel (A, E, I, O, U) and one consonant, since the Soul Urge is read from the vowels and the Personality from the consonants; Y counts as a consonant. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
@@ -9819,7 +9819,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "David",
-										"description": "The name to analyze in both systems. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "The name to analyze in both systems. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
@@ -10298,7 +10298,7 @@
 										"minLength": 1,
 										"maxLength": 200,
 										"example": "Ford",
-										"description": "The business or brand name to evaluate. A name in any script is converted to Latin letters before it is counted, Cyrillic and Greek as the passport spelling and accents folded to the base letter, and the calculation lists the letters counted. For a script that does not write its vowels, send the Latin spelling the person uses."
+										"description": "The business or brand name to evaluate. Any script is read; for one that does not write its vowels, send the Latin spelling the person uses. Cyrillic and Greek are converted as the passport spelling, accents fold to the base letter, and the calculation lists the letters counted."
 									}
 								},
 								"required": [
